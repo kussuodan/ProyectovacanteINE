@@ -1,0 +1,275 @@
+fuente,fila,clave,regla
+electoral,5,2018 / 02-01,Categoría vacía
+electoral,8,2018 / 02-04,Cantidad negativa
+electoral,94,2018 / 24-02,Categoría vacía
+electoral,145,2021 / 05-01,Cantidad negativa
+electoral,183,2021 / 14-03,Categoría vacía
+electoral,272,2024 / 04-04,Categoría vacía
+electoral,282,2024 / 07-02,Cantidad negativa
+electoral,361,2024 / 27-01,Categoría vacía
+electoral,385,2018 / 01-01,Clave repetida
+electoral,386,2021 / 12-02,Clave repetida
+electoral,387,2024 / 23-03,Clave repetida
+capacitacion,5,2026-01-01 / Baja California Sur / ,Categoría vacía
+capacitacion,8,2026-01-01 / Campeche / En línea,Cantidad negativa
+capacitacion,94,2026-02-01 / Jalisco / ,Categoría vacía
+capacitacion,145,2026-03-01 / Colima / Presencial,Cantidad negativa
+capacitacion,183,2026-03-01 / Tamaulipas / ,Categoría vacía
+capacitacion,272,2026-05-01 / Coahuila / ,Categoría vacía
+capacitacion,282,2026-05-01 / Guerrero / En línea,Cantidad negativa
+capacitacion,361,2026-06-01 / Puebla / ,Categoría vacía
+capacitacion,419,2026-07-01 / Nayarit / Presencial,Cantidad negativa
+capacitacion,450,2026-08-01 / Aguascalientes / ,Categoría vacía
+capacitacion,539,2026-09-01 / Hidalgo / ,Categoría vacía
+capacitacion,556,2026-09-01 / Querétaro / En línea,Cantidad negativa
+capacitacion,628,2026-10-01 / Sonora / ,Categoría vacía
+capacitacion,693,2026-11-01 / Tabasco / Presencial,Cantidad negativa
+capacitacion,705,2026-01-01 / Aguascalientes / Presencial,Clave repetida
+capacitacion,706,2026-03-01 / Quintana Roo / En línea,Clave repetida
+capacitacion,707,2026-06-01 / Hidalgo / Presencial,Clave repetida
+capacitacion,708,2026-09-01 / Campeche / En línea,Clave repetida
+capacitacion,709,2026-11-01 / Tabasco / Presencial,Clave repetida
+capacitacion,709,2026-11-01 / Tabasco / Presencial,Cantidad negativa
+combustible,5,2026-06-08 / E02 / ,Categoría vacía
+combustible,8,2026-06-08 / E03 / Premium,Cantidad negativa
+combustible,94,2026-06-10 / E08 / ,Categoría vacía
+combustible,145,2026-06-12 / E01 / Regular,Cantidad negativa
+combustible,183,2026-06-13 / E01 / ,Categoría vacía
+combustible,272,2026-06-15 / E07 / ,Categoría vacía
+combustible,282,2026-06-15 / E10 / Diesel,Cantidad negativa
+combustible,361,2026-06-18 / E01 / ,Categoría vacía
+combustible,419,2026-06-19 / E08 / Premium,Cantidad negativa
+combustible,450,2026-06-20 / E06 / ,Categoría vacía
+combustible,539,2026-06-22 / E12 / ,Categoría vacía
+combustible,556,2026-06-23 / E06 / Regular,Cantidad negativa
+combustible,628,2026-06-25 / E06 / ,Categoría vacía
+combustible,693,2026-06-27 / E03 / Diesel,Cantidad negativa
+combustible,717,2026-06-27 / E11 / ,Categoría vacía
+combustible,806,2026-06-30 / E05 / ,Categoría vacía
+combustible,830,2026-07-01 / E01 / Premium,Cantidad negativa
+combustible,895,2026-07-02 / E11 / ,Categoría vacía
+combustible,967,2026-07-04 / E11 / Regular,Cantidad negativa
+combustible,984,2026-07-05 / E04 / ,Categoría vacía
+combustible,1073,2026-07-07 / E10 / ,Categoría vacía
+combustible,1104,2026-07-08 / E08 / Diesel,Cantidad negativa
+combustible,1162,2026-07-10 / E04 / ,Categoría vacía
+combustible,1241,2026-07-12 / E06 / Premium,Cantidad negativa
+combustible,1251,2026-07-12 / E09 / ,Categoría vacía
+combustible,1340,2026-07-15 / E03 / ,Categoría vacía
+combustible,1378,2026-07-16 / E04 / Regular,Cantidad negativa
+combustible,1429,2026-07-17 / E09 / ,Categoría vacía
+combustible,1515,2026-07-20 / E01 / Diesel,Cantidad negativa
+combustible,1518,2026-07-20 / E02 / ,Categoría vacía
+combustible,1607,2026-07-22 / E08 / ,Categoría vacía
+combustible,1652,2026-07-23 / E11 / Premium,Cantidad negativa
+combustible,1696,2026-07-25 / E02 / ,Categoría vacía
+combustible,1785,2026-07-27 / E07 / ,Categoría vacía
+combustible,1789,2026-07-27 / E09 / Regular,Cantidad negativa
+combustible,1874,2026-07-30 / E01 / ,Categoría vacía
+combustible,1926,2026-07-31 / E06 / Diesel,Cantidad negativa
+combustible,1963,2026-08-01 / E07 / ,Categoría vacía
+combustible,2052,2026-08-03 / E12 / ,Categoría vacía
+combustible,2063,2026-08-04 / E04 / Premium,Cantidad negativa
+combustible,2141,2026-08-06 / E06 / ,Categoría vacía
+combustible,2200,2026-08-08 / E02 / Regular,Cantidad negativa
+combustible,2230,2026-08-08 / E12 / ,Categoría vacía
+combustible,2319,2026-08-11 / E05 / ,Categoría vacía
+combustible,2337,2026-08-11 / E11 / Diesel,Cantidad negativa
+combustible,2408,2026-08-13 / E11 / ,Categoría vacía
+combustible,2474,2026-08-15 / E09 / Premium,Cantidad negativa
+combustible,2497,2026-08-16 / E05 / ,Categoría vacía
+combustible,2586,2026-08-18 / E10 / ,Categoría vacía
+combustible,2611,2026-08-19 / E07 / Regular,Cantidad negativa
+combustible,2675,2026-08-21 / E04 / ,Categoría vacía
+combustible,2748,2026-08-23 / E04 / Diesel,Cantidad negativa
+combustible,2764,2026-08-23 / E10 / ,Categoría vacía
+combustible,2853,2026-08-26 / E03 / ,Categoría vacía
+combustible,2885,2026-08-27 / E02 / Premium,Cantidad negativa
+combustible,2942,2026-08-28 / E09 / ,Categoría vacía
+combustible,3022,2026-08-30 / E12 / Regular,Cantidad negativa
+combustible,3031,2026-08-31 / E03 / ,Categoría vacía
+combustible,3120,2026-09-02 / E08 / ,Categoría vacía
+combustible,3159,2026-09-03 / E09 / Diesel,Cantidad negativa
+combustible,3209,2026-09-05 / E02 / ,Categoría vacía
+combustible,3296,2026-09-07 / E07 / Premium,Cantidad negativa
+combustible,3298,2026-09-07 / E08 / ,Categoría vacía
+combustible,3387,2026-09-10 / E01 / ,Categoría vacía
+combustible,3433,2026-09-11 / E05 / Regular,Cantidad negativa
+combustible,3476,2026-09-12 / E07 / ,Categoría vacía
+combustible,3565,2026-09-15 / E01 / ,Categoría vacía
+combustible,3570,2026-09-15 / E02 / Diesel,Cantidad negativa
+combustible,3654,2026-09-17 / E06 / ,Categoría vacía
+combustible,3707,2026-09-18 / E12 / Premium,Cantidad negativa
+combustible,3743,2026-09-19 / E12 / ,Categoría vacía
+combustible,3832,2026-09-22 / E06 / ,Categoría vacía
+combustible,3844,2026-09-22 / E10 / Regular,Cantidad negativa
+combustible,3921,2026-09-24 / E11 / ,Categoría vacía
+combustible,3981,2026-09-26 / E07 / Diesel,Cantidad negativa
+combustible,4010,2026-09-27 / E05 / ,Categoría vacía
+combustible,4099,2026-09-29 / E11 / ,Categoría vacía
+combustible,4118,2026-09-30 / E05 / Premium,Cantidad negativa
+combustible,4188,2026-10-02 / E04 / ,Categoría vacía
+combustible,4255,2026-10-04 / E03 / Regular,Cantidad negativa
+combustible,4277,2026-10-04 / E10 / ,Categoría vacía
+combustible,4366,2026-10-07 / E04 / ,Categoría vacía
+combustible,4392,2026-10-07 / E12 / Diesel,Cantidad negativa
+combustible,4455,2026-10-09 / E09 / ,Categoría vacía
+combustible,4529,2026-10-11 / E10 / Premium,Cantidad negativa
+combustible,4544,2026-10-12 / E03 / ,Categoría vacía
+combustible,4633,2026-10-14 / E09 / ,Categoría vacía
+combustible,4666,2026-10-15 / E08 / Regular,Cantidad negativa
+combustible,4722,2026-10-17 / E02 / ,Categoría vacía
+combustible,4803,2026-10-19 / E05 / Diesel,Cantidad negativa
+combustible,4811,2026-10-19 / E08 / ,Categoría vacía
+combustible,4900,2026-10-22 / E02 / ,Categoría vacía
+combustible,4940,2026-10-23 / E03 / Premium,Cantidad negativa
+combustible,4989,2026-10-24 / E07 / ,Categoría vacía
+combustible,5077,2026-10-27 / E01 / Regular,Cantidad negativa
+combustible,5078,2026-10-27 / E01 / ,Categoría vacía
+combustible,5167,2026-10-29 / E07 / ,Categoría vacía
+combustible,5214,2026-10-30 / E10 / Diesel,Cantidad negativa
+combustible,5256,2026-10-31 / E12 / ,Categoría vacía
+combustible,5345,2026-11-03 / E06 / ,Categoría vacía
+combustible,5351,2026-11-03 / E08 / Premium,Cantidad negativa
+combustible,5434,2026-11-05 / E12 / ,Categoría vacía
+combustible,5488,2026-11-07 / E06 / Regular,Cantidad negativa
+combustible,5523,2026-11-08 / E05 / ,Categoría vacía
+combustible,5612,2026-11-10 / E11 / ,Categoría vacía
+combustible,5625,2026-11-11 / E03 / Diesel,Cantidad negativa
+combustible,5701,2026-11-13 / E05 / ,Categoría vacía
+combustible,5762,2026-11-15 / E01 / Premium,Cantidad negativa
+combustible,5790,2026-11-15 / E10 / ,Categoría vacía
+combustible,5879,2026-11-18 / E04 / ,Categoría vacía
+combustible,5899,2026-11-18 / E11 / Regular,Cantidad negativa
+combustible,5968,2026-11-20 / E10 / ,Categoría vacía
+combustible,6036,2026-11-22 / E08 / Diesel,Cantidad negativa
+combustible,6057,2026-11-23 / E03 / ,Categoría vacía
+combustible,6146,2026-11-25 / E09 / ,Categoría vacía
+combustible,6173,2026-11-26 / E06 / Premium,Cantidad negativa
+combustible,6229,2026-06-08 / E01 / Regular,Clave repetida
+combustible,6230,2026-06-12 / E10 / Diesel,Clave repetida
+combustible,6231,2026-06-17 / E08 / Premium,Clave repetida
+combustible,6232,2026-06-22 / E06 / Regular,Clave repetida
+combustible,6233,2026-06-27 / E03 / Diesel,Clave repetida
+combustible,6233,2026-06-27 / E03 / Diesel,Cantidad negativa
+combustible,6234,2026-07-02 / E01 / Premium,Clave repetida
+combustible,6235,2026-07-06 / E11 / Regular,Clave repetida
+combustible,6236,2026-07-11 / E08 / Diesel,Clave repetida
+combustible,6237,2026-07-16 / E06 / Premium,Clave repetida
+combustible,6238,2026-07-21 / E04 / Regular,Clave repetida
+combustible,6239,2026-07-26 / E01 / Diesel,Clave repetida
+combustible,6240,2026-07-30 / E11 / Premium,Clave repetida
+combustible,6241,2026-08-04 / E09 / Regular,Clave repetida
+combustible,6242,2026-08-09 / E06 / Diesel,Clave repetida
+combustible,6243,2026-08-14 / E04 / Premium,Clave repetida
+combustible,6244,2026-08-19 / E02 / Regular,Clave repetida
+combustible,6245,2026-08-23 / E11 / Diesel,Clave repetida
+combustible,6246,2026-08-28 / E09 / ,Clave repetida
+combustible,6246,2026-08-28 / E09 / ,Categoría vacía
+combustible,6247,2026-09-02 / E07 / Regular,Clave repetida
+combustible,6248,2026-09-07 / E04 / Diesel,Clave repetida
+combustible,6249,2026-09-12 / E02 / Premium,Clave repetida
+combustible,6250,2026-09-16 / E12 / Regular,Clave repetida
+combustible,6251,2026-09-21 / E09 / Diesel,Clave repetida
+combustible,6252,2026-09-26 / E07 / Premium,Clave repetida
+combustible,6253,2026-10-01 / E05 / Regular,Clave repetida
+combustible,6254,2026-10-06 / E02 / Diesel,Clave repetida
+combustible,6255,2026-10-10 / E12 / Premium,Clave repetida
+combustible,6256,2026-10-15 / E10 / Regular,Clave repetida
+combustible,6257,2026-10-20 / E07 / Diesel,Clave repetida
+combustible,6258,2026-10-25 / E05 / Premium,Clave repetida
+combustible,6259,2026-10-30 / E03 / Regular,Clave repetida
+combustible,6260,2026-11-03 / E12 / Diesel,Clave repetida
+combustible,6261,2026-11-08 / E10 / Premium,Clave repetida
+combustible,6262,2026-11-13 / E08 / Regular,Clave repetida
+combustible,6263,2026-11-18 / E05 / Diesel,Clave repetida
+combustible,6264,2026-11-23 / E03 / Premium,Clave repetida
+cartera,5,2026-11-30 / C00005,Categoría vacía
+cartera,8,2026-11-30 / C00008,Cantidad negativa
+cartera,94,2026-11-30 / C00094,Categoría vacía
+cartera,145,2026-11-30 / C00145,Cantidad negativa
+cartera,183,2026-11-30 / C00183,Categoría vacía
+cartera,272,2026-11-30 / C00272,Categoría vacía
+cartera,282,2026-11-30 / C00282,Cantidad negativa
+cartera,361,2026-11-30 / C00361,Categoría vacía
+cartera,419,2026-11-30 / C00419,Cantidad negativa
+cartera,450,2026-11-30 / C00450,Categoría vacía
+cartera,539,2026-11-30 / C00539,Categoría vacía
+cartera,556,2026-11-30 / C00556,Cantidad negativa
+cartera,628,2026-11-30 / C00628,Categoría vacía
+cartera,693,2026-11-30 / C00693,Cantidad negativa
+cartera,717,2026-11-30 / C00717,Categoría vacía
+cartera,806,2026-11-30 / C00806,Categoría vacía
+cartera,830,2026-11-30 / C00830,Cantidad negativa
+cartera,895,2026-11-30 / C00895,Categoría vacía
+cartera,967,2026-11-30 / C00967,Cantidad negativa
+cartera,984,2026-11-30 / C00984,Categoría vacía
+cartera,1073,2026-11-30 / C01073,Categoría vacía
+cartera,1104,2026-11-30 / C01104,Cantidad negativa
+cartera,1162,2026-11-30 / C01162,Categoría vacía
+cartera,1241,2026-11-30 / C01241,Cantidad negativa
+cartera,1251,2026-11-30 / C01251,Categoría vacía
+cartera,1340,2026-11-30 / C01340,Categoría vacía
+cartera,1378,2026-11-30 / C01378,Cantidad negativa
+cartera,1429,2026-11-30 / C01429,Categoría vacía
+cartera,1515,2026-11-30 / C01515,Cantidad negativa
+cartera,1518,2026-11-30 / C01518,Categoría vacía
+cartera,1607,2026-11-30 / C01607,Categoría vacía
+cartera,1652,2026-11-30 / C01652,Cantidad negativa
+cartera,1696,2026-11-30 / C01696,Categoría vacía
+cartera,1785,2026-11-30 / C01785,Categoría vacía
+cartera,1789,2026-11-30 / C01789,Cantidad negativa
+cartera,1874,2026-11-30 / C01874,Categoría vacía
+cartera,1926,2026-11-30 / C01926,Cantidad negativa
+cartera,1963,2026-11-30 / C01963,Categoría vacía
+cartera,2052,2026-11-30 / C02052,Categoría vacía
+cartera,2063,2026-11-30 / C02063,Cantidad negativa
+cartera,2141,2026-11-30 / C02141,Categoría vacía
+cartera,2200,2026-11-30 / C02200,Cantidad negativa
+cartera,2230,2026-11-30 / C02230,Categoría vacía
+cartera,2319,2026-11-30 / C02319,Categoría vacía
+cartera,2337,2026-11-30 / C02337,Cantidad negativa
+cartera,2408,2026-11-30 / C02408,Categoría vacía
+cartera,2474,2026-11-30 / C02474,Cantidad negativa
+cartera,2497,2026-11-30 / C02497,Categoría vacía
+cartera,2586,2026-11-30 / C02586,Categoría vacía
+cartera,2611,2026-11-30 / C02611,Cantidad negativa
+cartera,2675,2026-11-30 / C02675,Categoría vacía
+cartera,2748,2026-11-30 / C02748,Cantidad negativa
+cartera,2764,2026-11-30 / C02764,Categoría vacía
+cartera,2853,2026-11-30 / C02853,Categoría vacía
+cartera,2885,2026-11-30 / C02885,Cantidad negativa
+cartera,2942,2026-11-30 / C02942,Categoría vacía
+cartera,3022,2026-11-30 / C03022,Cantidad negativa
+cartera,3031,2026-11-30 / C03031,Categoría vacía
+cartera,3120,2026-11-30 / C03120,Categoría vacía
+cartera,3159,2026-11-30 / C03159,Cantidad negativa
+cartera,3209,2026-11-30 / C03209,Categoría vacía
+cartera,3296,2026-11-30 / C03296,Cantidad negativa
+cartera,3298,2026-11-30 / C03298,Categoría vacía
+cartera,3387,2026-11-30 / C03387,Categoría vacía
+cartera,3433,2026-11-30 / C03433,Cantidad negativa
+cartera,3476,2026-11-30 / C03476,Categoría vacía
+cartera,3501,2026-11-30 / C00001,Clave repetida
+cartera,3502,2026-11-30 / C00174,Clave repetida
+cartera,3503,2026-11-30 / C00347,Clave repetida
+cartera,3504,2026-11-30 / C00520,Clave repetida
+cartera,3505,2026-11-30 / C00693,Clave repetida
+cartera,3505,2026-11-30 / C00693,Cantidad negativa
+cartera,3506,2026-11-30 / C00866,Clave repetida
+cartera,3507,2026-11-30 / C01039,Clave repetida
+cartera,3508,2026-11-30 / C01212,Clave repetida
+cartera,3509,2026-11-30 / C01385,Clave repetida
+cartera,3510,2026-11-30 / C01558,Clave repetida
+cartera,3511,2026-11-30 / C01731,Clave repetida
+cartera,3512,2026-11-30 / C01904,Clave repetida
+cartera,3513,2026-11-30 / C02077,Clave repetida
+cartera,3514,2026-11-30 / C02250,Clave repetida
+cartera,3515,2026-11-30 / C02423,Clave repetida
+cartera,3516,2026-11-30 / C02596,Clave repetida
+cartera,3517,2026-11-30 / C02769,Clave repetida
+cartera,3518,2026-11-30 / C02942,Clave repetida
+cartera,3518,2026-11-30 / C02942,Categoría vacía
+cartera,3519,2026-11-30 / C03115,Clave repetida
+cartera,3520,2026-11-30 / C03288,Clave repetida
+cartera,3521,2026-11-30 / C03461,Clave repetida

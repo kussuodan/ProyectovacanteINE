@@ -1,0 +1,171 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "46e82a77a2c7323ccadb",
+  "position": {
+    "x": 630,
+    "y": 261,
+    "width": 622,
+    "height": 425,
+    "z": 5,
+    "tabOrder": 5
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Auditoría"
+                    }
+                  },
+                  "Property": "Fuente"
+                }
+              },
+              "queryRef": "Auditoría.Fuente",
+              "nativeQueryRef": "Fuente"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Auditoría"
+                    }
+                  },
+                  "Property": "Regla"
+                }
+              },
+              "queryRef": "Auditoría.Regla",
+              "nativeQueryRef": "Regla"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Auditoría"
+                    }
+                  },
+                  "Property": "Controles aplicados"
+                }
+              },
+              "queryRef": "Auditoría.Controles aplicados",
+              "nativeQueryRef": "Controles aplicados"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Auditoría"
+                    }
+                  },
+                  "Property": "Controles fallidos"
+                }
+              },
+              "queryRef": "Auditoría.Controles fallidos",
+              "nativeQueryRef": "Controles fallidos"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Auditoría"
+                    }
+                  },
+                  "Property": "Tasa de incidencias"
+                }
+              },
+              "queryRef": "Auditoría.Tasa de incidencias",
+              "nativeQueryRef": "Tasa de incidencias"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Pruebas sobre cada fuente'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "15D"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#173B44'"
+                    }
+                  }
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,16 @@
+name: verificar
+on: [push, pull_request]
+jobs:
+  datos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python python/preparar.py
+      - run: python python/exportar_sql.py
+      - run: python python/verificar.py
+      - run: python python/baseline.py
+      - name: Los datos regenerados deben coincidir con los publicados
+        run: git diff --exit-code -- data docs/datos.js sql/02_carga.sql metodologia/Baseline.md

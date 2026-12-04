@@ -1,0 +1,13 @@
+fuente,regla,evaluados,incidencias
+electoral,Clave repetida,387,3
+electoral,Categoría vacía,387,5
+electoral,Cantidad negativa,387,3
+capacitacion,Clave repetida,709,5
+capacitacion,Categoría vacía,709,8
+capacitacion,Cantidad negativa,709,7
+combustible,Clave repetida,6264,36
+combustible,Categoría vacía,6264,71
+combustible,Cantidad negativa,6264,47
+cartera,Clave repetida,3521,21
+cartera,Categoría vacía,3521,41
+cartera,Cantidad negativa,3521,27

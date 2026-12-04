@@ -1,0 +1,705 @@
+mes,entidad,modalidad,convocados,asistentes,acreditados
+2026-01-01,Aguascalientes,Presencial,192,164,139
+2026-01-01,Aguascalientes,En línea,156,138,110
+2026-01-01,Baja California,Presencial,112,91,86
+2026-01-01,Baja California,En línea,80,68,57
+2026-01-01,Baja California Sur,Presencial,205,163,147
+2026-01-01,Baja California Sur,En línea,217,188,170
+2026-01-01,Campeche,Presencial,211,195,181
+2026-01-01,Campeche,En línea,79,74,60
+2026-01-01,Chiapas,Presencial,217,174,154
+2026-01-01,Chiapas,En línea,76,66,58
+2026-01-01,Chihuahua,Presencial,88,71,66
+2026-01-01,Chihuahua,En línea,71,56,47
+2026-01-01,Ciudad de México,Presencial,181,166,145
+2026-01-01,Ciudad de México,En línea,156,137,114
+2026-01-01,Coahuila,Presencial,190,155,136
+2026-01-01,Coahuila,En línea,213,192,166
+2026-01-01,Colima,Presencial,169,126,107
+2026-01-01,Colima,En línea,202,182,151
+2026-01-01,Durango,Presencial,104,84,75
+2026-01-01,Durango,En línea,95,75,61
+2026-01-01,Estado de México,Presencial,108,92,80
+2026-01-01,Estado de México,En línea,215,168,139
+2026-01-01,Guanajuato,Presencial,114,89,82
+2026-01-01,Guanajuato,En línea,192,150,127
+2026-01-01,Guerrero,Presencial,149,134,128
+2026-01-01,Guerrero,En línea,122,95,79
+2026-01-01,Hidalgo,Presencial,137,103,95
+2026-01-01,Hidalgo,En línea,83,67,58
+2026-01-01,Jalisco,Presencial,77,60,58
+2026-01-01,Jalisco,En línea,138,127,116
+2026-01-01,Michoacán,Presencial,122,102,92
+2026-01-01,Michoacán,En línea,73,69,63
+2026-01-01,Morelos,Presencial,195,161,139
+2026-01-01,Morelos,En línea,169,131,109
+2026-01-01,Nayarit,Presencial,133,104,91
+2026-01-01,Nayarit,En línea,74,61,52
+2026-01-01,Nuevo León,Presencial,112,88,84
+2026-01-01,Nuevo León,En línea,181,142,130
+2026-01-01,Oaxaca,Presencial,188,174,148
+2026-01-01,Oaxaca,En línea,111,88,79
+2026-01-01,Puebla,Presencial,188,151,126
+2026-01-01,Puebla,En línea,107,90,72
+2026-01-01,Querétaro,Presencial,161,139,117
+2026-01-01,Querétaro,En línea,83,70,57
+2026-01-01,Quintana Roo,Presencial,116,94,79
+2026-01-01,Quintana Roo,En línea,202,174,144
+2026-01-01,San Luis Potosí,Presencial,169,150,142
+2026-01-01,San Luis Potosí,En línea,169,141,125
+2026-01-01,Sinaloa,Presencial,213,166,156
+2026-01-01,Sinaloa,En línea,123,97,89
+2026-01-01,Sonora,Presencial,196,153,130
+2026-01-01,Sonora,En línea,168,152,122
+2026-01-01,Tabasco,Presencial,99,82,72
+2026-01-01,Tabasco,En línea,167,150,124
+2026-01-01,Tamaulipas,Presencial,148,125,118
+2026-01-01,Tamaulipas,En línea,70,61,55
+2026-01-01,Tlaxcala,Presencial,169,151,144
+2026-01-01,Tlaxcala,En línea,95,76,68
+2026-01-01,Veracruz,Presencial,217,196,164
+2026-01-01,Veracruz,En línea,107,91,77
+2026-01-01,Yucatán,Presencial,122,94,90
+2026-01-01,Yucatán,En línea,146,117,95
+2026-01-01,Zacatecas,Presencial,158,148,143
+2026-01-01,Zacatecas,En línea,117,102,84
+2026-02-01,Aguascalientes,Presencial,213,180,173
+2026-02-01,Aguascalientes,En línea,78,62,55
+2026-02-01,Baja California,Presencial,160,145,129
+2026-02-01,Baja California,En línea,218,171,147
+2026-02-01,Baja California Sur,Presencial,117,95,87
+2026-02-01,Baja California Sur,En línea,213,179,141
+2026-02-01,Campeche,Presencial,180,170,142
+2026-02-01,Campeche,En línea,122,97,89
+2026-02-01,Chiapas,Presencial,162,127,113
+2026-02-01,Chiapas,En línea,73,62,49
+2026-02-01,Chihuahua,Presencial,128,109,98
+2026-02-01,Chihuahua,En línea,209,191,151
+2026-02-01,Ciudad de México,Presencial,73,63,56
+2026-02-01,Ciudad de México,En línea,194,174,151
+2026-02-01,Coahuila,Presencial,149,140,121
+2026-02-01,Coahuila,En línea,187,146,122
+2026-02-01,Colima,Presencial,151,128,118
+2026-02-01,Colima,En línea,92,71,63
+2026-02-01,Durango,Presencial,185,169,149
+2026-02-01,Durango,En línea,70,62,56
+2026-02-01,Estado de México,Presencial,86,66,58
+2026-02-01,Estado de México,En línea,161,131,105
+2026-02-01,Guanajuato,Presencial,164,136,129
+2026-02-01,Guanajuato,En línea,174,159,139
+2026-02-01,Guerrero,Presencial,177,144,136
+2026-02-01,Guerrero,En línea,181,164,134
+2026-02-01,Hidalgo,Presencial,194,169,149
+2026-02-01,Hidalgo,En línea,181,136,121
+2026-02-01,Jalisco,Presencial,105,83,74
+2026-02-01,Jalisco,En línea,170,137,113
+2026-02-01,Michoacán,Presencial,194,182,158
+2026-02-01,Michoacán,En línea,130,115,97
+2026-02-01,Morelos,Presencial,142,114,103
+2026-02-01,Morelos,En línea,172,154,124
+2026-02-01,Nayarit,Presencial,142,118,107
+2026-02-01,Nayarit,En línea,219,188,160
+2026-02-01,Nuevo León,Presencial,96,79,76
+2026-02-01,Nuevo León,En línea,165,149,128
+2026-02-01,Oaxaca,Presencial,192,171,149
+2026-02-01,Oaxaca,En línea,185,172,146
+2026-02-01,Puebla,Presencial,73,65,63
+2026-02-01,Puebla,En línea,182,158,142
+2026-02-01,Querétaro,Presencial,211,180,164
+2026-02-01,Querétaro,En línea,210,169,144
+2026-02-01,Quintana Roo,Presencial,200,158,142
+2026-02-01,Quintana Roo,En línea,202,162,148
+2026-02-01,San Luis Potosí,Presencial,86,72,62
+2026-02-01,San Luis Potosí,En línea,149,122,107
+2026-02-01,Sinaloa,Presencial,199,179,172
+2026-02-01,Sinaloa,En línea,112,93,78
+2026-02-01,Sonora,Presencial,84,66,57
+2026-02-01,Sonora,En línea,220,175,141
+2026-02-01,Tabasco,Presencial,85,66,60
+2026-02-01,Tabasco,En línea,128,101,93
+2026-02-01,Tamaulipas,Presencial,153,129,119
+2026-02-01,Tamaulipas,En línea,105,95,78
+2026-02-01,Tlaxcala,Presencial,70,60,53
+2026-02-01,Tlaxcala,En línea,200,149,134
+2026-02-01,Veracruz,Presencial,105,81,78
+2026-02-01,Veracruz,En línea,216,167,154
+2026-02-01,Yucatán,Presencial,85,66,60
+2026-02-01,Yucatán,En línea,106,94,74
+2026-02-01,Zacatecas,Presencial,124,98,85
+2026-02-01,Zacatecas,En línea,114,106,87
+2026-03-01,Aguascalientes,Presencial,91,71,67
+2026-03-01,Aguascalientes,En línea,126,110,88
+2026-03-01,Baja California,Presencial,172,141,126
+2026-03-01,Baja California,En línea,73,55,50
+2026-03-01,Baja California Sur,Presencial,77,67,64
+2026-03-01,Baja California Sur,En línea,188,154,128
+2026-03-01,Campeche,Presencial,87,79,68
+2026-03-01,Campeche,En línea,178,165,140
+2026-03-01,Chiapas,Presencial,199,180,160
+2026-03-01,Chiapas,En línea,116,91,80
+2026-03-01,Chihuahua,Presencial,185,165,145
+2026-03-01,Chihuahua,En línea,149,137,119
+2026-03-01,Ciudad de México,Presencial,155,125,117
+2026-03-01,Ciudad de México,En línea,205,166,136
+2026-03-01,Coahuila,Presencial,93,75,65
+2026-03-01,Coahuila,En línea,158,128,105
+2026-03-01,Colima,Presencial,139,111,103
+2026-03-01,Colima,En línea,94,78,63
+2026-03-01,Durango,Presencial,161,142,132
+2026-03-01,Durango,En línea,107,98,81
+2026-03-01,Estado de México,Presencial,205,168,156
+2026-03-01,Estado de México,En línea,118,97,79
+2026-03-01,Guanajuato,Presencial,143,121,110
+2026-03-01,Guanajuato,En línea,149,137,121
+2026-03-01,Guerrero,Presencial,191,171,162
+2026-03-01,Guerrero,En línea,153,115,92
+2026-03-01,Hidalgo,Presencial,101,92,79
+2026-03-01,Hidalgo,En línea,88,78,71
+2026-03-01,Jalisco,Presencial,137,115,104
+2026-03-01,Jalisco,En línea,151,132,116
+2026-03-01,Michoacán,Presencial,163,134,128
+2026-03-01,Michoacán,En línea,168,159,136
+2026-03-01,Morelos,Presencial,173,129,118
+2026-03-01,Morelos,En línea,195,150,120
+2026-03-01,Nayarit,Presencial,166,137,129
+2026-03-01,Nayarit,En línea,188,157,125
+2026-03-01,Nuevo León,Presencial,155,135,119
+2026-03-01,Nuevo León,En línea,161,128,103
+2026-03-01,Oaxaca,Presencial,86,79,67
+2026-03-01,Oaxaca,En línea,86,79,67
+2026-03-01,Puebla,Presencial,98,83,73
+2026-03-01,Puebla,En línea,186,145,119
+2026-03-01,Querétaro,Presencial,179,158,146
+2026-03-01,Querétaro,En línea,122,102,82
+2026-03-01,Quintana Roo,Presencial,144,128,108
+2026-03-01,Quintana Roo,En línea,165,144,118
+2026-03-01,San Luis Potosí,Presencial,148,115,108
+2026-03-01,San Luis Potosí,En línea,119,93,79
+2026-03-01,Sinaloa,Presencial,77,69,64
+2026-03-01,Sinaloa,En línea,209,160,128
+2026-03-01,Sonora,Presencial,114,99,91
+2026-03-01,Sonora,En línea,119,107,95
+2026-03-01,Tabasco,Presencial,165,142,126
+2026-03-01,Tabasco,En línea,172,138,118
+2026-03-01,Tamaulipas,Presencial,108,93,84
+2026-03-01,Tamaulipas,En línea,164,137,125
+2026-03-01,Tlaxcala,Presencial,181,140,127
+2026-03-01,Tlaxcala,En línea,173,156,129
+2026-03-01,Veracruz,Presencial,101,81,72
+2026-03-01,Veracruz,En línea,85,73,62
+2026-03-01,Yucatán,Presencial,183,145,128
+2026-03-01,Yucatán,En línea,211,171,135
+2026-03-01,Zacatecas,Presencial,175,159,134
+2026-03-01,Zacatecas,En línea,197,167,133
+2026-04-01,Aguascalientes,Presencial,211,189,168
+2026-04-01,Aguascalientes,En línea,103,84,68
+2026-04-01,Baja California,Presencial,126,107,91
+2026-04-01,Baja California,En línea,159,143,118
+2026-04-01,Baja California Sur,Presencial,96,82,74
+2026-04-01,Baja California Sur,En línea,74,67,55
+2026-04-01,Campeche,Presencial,185,169,143
+2026-04-01,Campeche,En línea,85,69,63
+2026-04-01,Chiapas,Presencial,99,83,74
+2026-04-01,Chiapas,En línea,220,196,165
+2026-04-01,Chihuahua,Presencial,168,154,135
+2026-04-01,Chihuahua,En línea,192,174,157
+2026-04-01,Ciudad de México,Presencial,129,100,85
+2026-04-01,Ciudad de México,En línea,113,105,94
+2026-04-01,Coahuila,Presencial,157,122,109
+2026-04-01,Coahuila,En línea,122,100,81
+2026-04-01,Colima,Presencial,96,75,71
+2026-04-01,Colima,En línea,111,88,70
+2026-04-01,Durango,Presencial,148,112,94
+2026-04-01,Durango,En línea,150,131,120
+2026-04-01,Estado de México,Presencial,171,132,126
+2026-04-01,Estado de México,En línea,82,74,64
+2026-04-01,Guanajuato,Presencial,215,190,176
+2026-04-01,Guanajuato,En línea,161,141,115
+2026-04-01,Guerrero,Presencial,113,94,89
+2026-04-01,Guerrero,En línea,72,55,50
+2026-04-01,Hidalgo,Presencial,170,146,130
+2026-04-01,Hidalgo,En línea,148,136,109
+2026-04-01,Jalisco,Presencial,148,130,119
+2026-04-01,Jalisco,En línea,120,105,91
+2026-04-01,Michoacán,Presencial,95,85,72
+2026-04-01,Michoacán,En línea,95,84,76
+2026-04-01,Morelos,Presencial,140,114,106
+2026-04-01,Morelos,En línea,160,126,105
+2026-04-01,Nayarit,Presencial,151,128,115
+2026-04-01,Nayarit,En línea,163,128,112
+2026-04-01,Nuevo León,Presencial,179,162,156
+2026-04-01,Nuevo León,En línea,219,189,165
+2026-04-01,Oaxaca,Presencial,209,173,147
+2026-04-01,Oaxaca,En línea,176,146,124
+2026-04-01,Puebla,Presencial,103,90,80
+2026-04-01,Puebla,En línea,167,130,111
+2026-04-01,Querétaro,Presencial,209,180,152
+2026-04-01,Querétaro,En línea,78,70,62
+2026-04-01,Quintana Roo,Presencial,124,110,92
+2026-04-01,Quintana Roo,En línea,166,136,113
+2026-04-01,San Luis Potosí,Presencial,90,73,69
+2026-04-01,San Luis Potosí,En línea,189,161,133
+2026-04-01,Sinaloa,Presencial,162,123,118
+2026-04-01,Sinaloa,En línea,132,117,95
+2026-04-01,Sonora,Presencial,83,76,65
+2026-04-01,Sonora,En línea,123,110,92
+2026-04-01,Tabasco,Presencial,109,91,77
+2026-04-01,Tabasco,En línea,179,142,117
+2026-04-01,Tamaulipas,Presencial,142,131,126
+2026-04-01,Tamaulipas,En línea,156,126,108
+2026-04-01,Tlaxcala,Presencial,205,179,161
+2026-04-01,Tlaxcala,En línea,178,142,130
+2026-04-01,Veracruz,Presencial,180,159,133
+2026-04-01,Veracruz,En línea,195,167,140
+2026-04-01,Yucatán,Presencial,152,137,117
+2026-04-01,Yucatán,En línea,87,70,63
+2026-04-01,Zacatecas,Presencial,128,103,98
+2026-04-01,Zacatecas,En línea,146,127,117
+2026-05-01,Aguascalientes,Presencial,114,98,89
+2026-05-01,Aguascalientes,En línea,127,114,95
+2026-05-01,Baja California,Presencial,212,173,149
+2026-05-01,Baja California,En línea,74,64,52
+2026-05-01,Baja California Sur,Presencial,129,112,102
+2026-05-01,Baja California Sur,En línea,218,171,140
+2026-05-01,Campeche,Presencial,173,158,134
+2026-05-01,Campeche,En línea,112,97,86
+2026-05-01,Chiapas,Presencial,148,130,119
+2026-05-01,Chiapas,En línea,109,82,70
+2026-05-01,Chihuahua,Presencial,116,100,86
+2026-05-01,Chihuahua,En línea,180,145,116
+2026-05-01,Ciudad de México,Presencial,98,77,66
+2026-05-01,Ciudad de México,En línea,103,86,75
+2026-05-01,Coahuila,Presencial,204,173,156
+2026-05-01,Coahuila,En línea,102,86,73
+2026-05-01,Colima,Presencial,194,174,161
+2026-05-01,Colima,En línea,124,97,88
+2026-05-01,Durango,Presencial,188,159,137
+2026-05-01,Durango,En línea,87,75,65
+2026-05-01,Estado de México,Presencial,169,131,124
+2026-05-01,Estado de México,En línea,74,60,54
+2026-05-01,Guanajuato,Presencial,92,73,66
+2026-05-01,Guanajuato,En línea,93,86,72
+2026-05-01,Guerrero,Presencial,196,178,162
+2026-05-01,Guerrero,En línea,195,177,142
+2026-05-01,Hidalgo,Presencial,115,89,76
+2026-05-01,Hidalgo,En línea,109,97,77
+2026-05-01,Jalisco,Presencial,188,146,123
+2026-05-01,Jalisco,En línea,199,164,132
+2026-05-01,Michoacán,Presencial,96,78,69
+2026-05-01,Michoacán,En línea,199,163,147
+2026-05-01,Morelos,Presencial,147,122,112
+2026-05-01,Morelos,En línea,180,151,134
+2026-05-01,Nayarit,Presencial,145,112,107
+2026-05-01,Nayarit,En línea,74,62,56
+2026-05-01,Nuevo León,Presencial,178,151,128
+2026-05-01,Nuevo León,En línea,188,157,132
+2026-05-01,Oaxaca,Presencial,168,147,140
+2026-05-01,Oaxaca,En línea,190,175,146
+2026-05-01,Puebla,Presencial,151,137,115
+2026-05-01,Puebla,En línea,139,121,106
+2026-05-01,Querétaro,Presencial,161,148,128
+2026-05-01,Querétaro,En línea,195,176,141
+2026-05-01,Quintana Roo,Presencial,130,120,107
+2026-05-01,Quintana Roo,En línea,186,173,147
+2026-05-01,San Luis Potosí,Presencial,142,121,112
+2026-05-01,San Luis Potosí,En línea,81,63,51
+2026-05-01,Sinaloa,Presencial,136,101,94
+2026-05-01,Sinaloa,En línea,178,156,138
+2026-05-01,Sonora,Presencial,71,62,56
+2026-05-01,Sonora,En línea,146,134,121
+2026-05-01,Tabasco,Presencial,165,142,125
+2026-05-01,Tabasco,En línea,162,141,113
+2026-05-01,Tamaulipas,Presencial,76,70,61
+2026-05-01,Tamaulipas,En línea,190,164,147
+2026-05-01,Tlaxcala,Presencial,113,101,95
+2026-05-01,Tlaxcala,En línea,178,141,117
+2026-05-01,Veracruz,Presencial,77,64,57
+2026-05-01,Veracruz,En línea,172,140,116
+2026-05-01,Yucatán,Presencial,88,75,64
+2026-05-01,Yucatán,En línea,129,109,97
+2026-05-01,Zacatecas,Presencial,152,124,112
+2026-05-01,Zacatecas,En línea,185,161,135
+2026-06-01,Aguascalientes,Presencial,117,97,91
+2026-06-01,Aguascalientes,En línea,163,139,119
+2026-06-01,Baja California,Presencial,143,119,112
+2026-06-01,Baja California,En línea,141,115,102
+2026-06-01,Baja California Sur,Presencial,192,169,147
+2026-06-01,Baja California Sur,En línea,204,181,148
+2026-06-01,Campeche,Presencial,184,147,130
+2026-06-01,Campeche,En línea,91,74,63
+2026-06-01,Chiapas,Presencial,192,151,142
+2026-06-01,Chiapas,En línea,201,176,151
+2026-06-01,Chihuahua,Presencial,170,137,118
+2026-06-01,Chihuahua,En línea,171,152,129
+2026-06-01,Ciudad de México,Presencial,77,71,64
+2026-06-01,Ciudad de México,En línea,171,152,122
+2026-06-01,Coahuila,Presencial,85,72,64
+2026-06-01,Coahuila,En línea,142,115,101
+2026-06-01,Colima,Presencial,151,114,108
+2026-06-01,Colima,En línea,142,114,103
+2026-06-01,Durango,Presencial,137,123,114
+2026-06-01,Durango,En línea,150,122,99
+2026-06-01,Estado de México,Presencial,173,137,123
+2026-06-01,Estado de México,En línea,201,169,147
+2026-06-01,Guanajuato,Presencial,97,86,76
+2026-06-01,Guanajuato,En línea,147,136,116
+2026-06-01,Guerrero,Presencial,206,186,171
+2026-06-01,Guerrero,En línea,207,178,157
+2026-06-01,Hidalgo,Presencial,219,199,167
+2026-06-01,Hidalgo,En línea,196,162,140
+2026-06-01,Jalisco,Presencial,102,83,70
+2026-06-01,Jalisco,En línea,134,104,88
+2026-06-01,Michoacán,Presencial,78,71,66
+2026-06-01,Michoacán,En línea,126,107,89
+2026-06-01,Morelos,Presencial,220,172,154
+2026-06-01,Morelos,En línea,72,59,52
+2026-06-01,Nayarit,Presencial,212,185,178
+2026-06-01,Nayarit,En línea,185,168,144
+2026-06-01,Nuevo León,Presencial,83,76,67
+2026-06-01,Nuevo León,En línea,102,93,81
+2026-06-01,Oaxaca,Presencial,186,162,138
+2026-06-01,Oaxaca,En línea,220,173,141
+2026-06-01,Puebla,Presencial,216,161,138
+2026-06-01,Puebla,En línea,132,107,87
+2026-06-01,Querétaro,Presencial,130,116,110
+2026-06-01,Querétaro,En línea,201,172,156
+2026-06-01,Quintana Roo,Presencial,199,159,142
+2026-06-01,Quintana Roo,En línea,93,83,76
+2026-06-01,San Luis Potosí,Presencial,119,98,93
+2026-06-01,San Luis Potosí,En línea,140,118,98
+2026-06-01,Sinaloa,Presencial,189,164,146
+2026-06-01,Sinaloa,En línea,113,97,80
+2026-06-01,Sonora,Presencial,200,158,139
+2026-06-01,Sonora,En línea,181,163,142
+2026-06-01,Tabasco,Presencial,192,147,141
+2026-06-01,Tabasco,En línea,134,116,100
+2026-06-01,Tamaulipas,Presencial,150,128,113
+2026-06-01,Tamaulipas,En línea,202,178,154
+2026-06-01,Tlaxcala,Presencial,118,106,101
+2026-06-01,Tlaxcala,En línea,104,92,78
+2026-06-01,Veracruz,Presencial,104,86,81
+2026-06-01,Veracruz,En línea,103,81,73
+2026-06-01,Yucatán,Presencial,206,189,180
+2026-06-01,Yucatán,En línea,206,173,140
+2026-06-01,Zacatecas,Presencial,83,65,62
+2026-06-01,Zacatecas,En línea,96,81,64
+2026-07-01,Aguascalientes,Presencial,220,193,174
+2026-07-01,Aguascalientes,En línea,183,166,140
+2026-07-01,Baja California,Presencial,109,82,75
+2026-07-01,Baja California,En línea,136,115,93
+2026-07-01,Baja California Sur,Presencial,203,162,150
+2026-07-01,Baja California Sur,En línea,72,56,46
+2026-07-01,Campeche,Presencial,140,130,109
+2026-07-01,Campeche,En línea,157,124,103
+2026-07-01,Chiapas,Presencial,213,162,155
+2026-07-01,Chiapas,En línea,94,79,72
+2026-07-01,Chihuahua,Presencial,125,99,94
+2026-07-01,Chihuahua,En línea,165,144,117
+2026-07-01,Ciudad de México,Presencial,183,157,139
+2026-07-01,Ciudad de México,En línea,78,72,62
+2026-07-01,Coahuila,Presencial,147,116,110
+2026-07-01,Coahuila,En línea,143,132,119
+2026-07-01,Colima,Presencial,149,129,122
+2026-07-01,Colima,En línea,211,188,153
+2026-07-01,Durango,Presencial,73,63,56
+2026-07-01,Durango,En línea,79,69,59
+2026-07-01,Estado de México,Presencial,111,87,81
+2026-07-01,Estado de México,En línea,197,160,127
+2026-07-01,Guanajuato,Presencial,178,147,125
+2026-07-01,Guanajuato,En línea,120,103,92
+2026-07-01,Guerrero,Presencial,220,168,158
+2026-07-01,Guerrero,En línea,149,124,104
+2026-07-01,Hidalgo,Presencial,144,112,97
+2026-07-01,Hidalgo,En línea,149,128,112
+2026-07-01,Jalisco,Presencial,145,113,98
+2026-07-01,Jalisco,En línea,143,118,99
+2026-07-01,Michoacán,Presencial,145,124,111
+2026-07-01,Michoacán,En línea,166,149,122
+2026-07-01,Morelos,Presencial,161,137,116
+2026-07-01,Morelos,En línea,168,146,119
+2026-07-01,Nayarit,Presencial,207,185,161
+2026-07-01,Nayarit,En línea,91,80,63
+2026-07-01,Nuevo León,Presencial,143,124,112
+2026-07-01,Nuevo León,En línea,158,133,112
+2026-07-01,Oaxaca,Presencial,157,125,118
+2026-07-01,Oaxaca,En línea,201,173,141
+2026-07-01,Puebla,Presencial,90,74,69
+2026-07-01,Puebla,En línea,142,108,97
+2026-07-01,Querétaro,Presencial,165,148,124
+2026-07-01,Querétaro,En línea,189,168,136
+2026-07-01,Quintana Roo,Presencial,157,138,116
+2026-07-01,Quintana Roo,En línea,72,57,49
+2026-07-01,San Luis Potosí,Presencial,154,142,126
+2026-07-01,San Luis Potosí,En línea,98,86,75
+2026-07-01,Sinaloa,Presencial,167,146,127
+2026-07-01,Sinaloa,En línea,137,122,109
+2026-07-01,Sonora,Presencial,110,90,82
+2026-07-01,Sonora,En línea,80,71,63
+2026-07-01,Tabasco,Presencial,81,63,57
+2026-07-01,Tabasco,En línea,170,146,132
+2026-07-01,Tamaulipas,Presencial,139,126,112
+2026-07-01,Tamaulipas,En línea,118,92,82
+2026-07-01,Tlaxcala,Presencial,191,169,153
+2026-07-01,Tlaxcala,En línea,154,120,106
+2026-07-01,Veracruz,Presencial,122,104,88
+2026-07-01,Veracruz,En línea,95,86,70
+2026-07-01,Yucatán,Presencial,137,114,96
+2026-07-01,Yucatán,En línea,97,81,73
+2026-07-01,Zacatecas,Presencial,112,90,79
+2026-07-01,Zacatecas,En línea,213,167,134
+2026-08-01,Aguascalientes,Presencial,125,105,96
+2026-08-01,Aguascalientes,En línea,187,149,134
+2026-08-01,Baja California,Presencial,137,109,103
+2026-08-01,Baja California,En línea,141,127,115
+2026-08-01,Baja California Sur,Presencial,97,88,79
+2026-08-01,Baja California Sur,En línea,101,81,69
+2026-08-01,Campeche,Presencial,186,163,153
+2026-08-01,Campeche,En línea,72,63,50
+2026-08-01,Chiapas,Presencial,216,171,147
+2026-08-01,Chiapas,En línea,198,177,144
+2026-08-01,Chihuahua,Presencial,103,94,91
+2026-08-01,Chihuahua,En línea,144,120,103
+2026-08-01,Ciudad de México,Presencial,111,85,72
+2026-08-01,Ciudad de México,En línea,93,73,59
+2026-08-01,Coahuila,Presencial,123,116,106
+2026-08-01,Coahuila,En línea,119,103,89
+2026-08-01,Colima,Presencial,151,117,107
+2026-08-01,Colima,En línea,190,163,150
+2026-08-01,Durango,Presencial,170,154,146
+2026-08-01,Durango,En línea,179,159,127
+2026-08-01,Estado de México,Presencial,205,176,154
+2026-08-01,Estado de México,En línea,129,109,100
+2026-08-01,Guanajuato,Presencial,89,84,75
+2026-08-01,Guanajuato,En línea,124,102,83
+2026-08-01,Guerrero,Presencial,113,97,93
+2026-08-01,Guerrero,En línea,71,55,50
+2026-08-01,Hidalgo,Presencial,142,116,103
+2026-08-01,Hidalgo,En línea,102,81,65
+2026-08-01,Jalisco,Presencial,84,77,74
+2026-08-01,Jalisco,En línea,158,147,118
+2026-08-01,Michoacán,Presencial,210,192,172
+2026-08-01,Michoacán,En línea,194,182,157
+2026-08-01,Morelos,Presencial,202,161,139
+2026-08-01,Morelos,En línea,134,104,92
+2026-08-01,Nayarit,Presencial,126,112,102
+2026-08-01,Nayarit,En línea,72,55,48
+2026-08-01,Nuevo León,Presencial,189,146,135
+2026-08-01,Nuevo León,En línea,176,147,135
+2026-08-01,Oaxaca,Presencial,147,134,123
+2026-08-01,Oaxaca,En línea,153,139,114
+2026-08-01,Puebla,Presencial,77,61,56
+2026-08-01,Puebla,En línea,212,186,149
+2026-08-01,Querétaro,Presencial,173,156,140
+2026-08-01,Querétaro,En línea,88,71,61
+2026-08-01,Quintana Roo,Presencial,78,65,61
+2026-08-01,Quintana Roo,En línea,216,188,156
+2026-08-01,San Luis Potosí,Presencial,216,188,169
+2026-08-01,San Luis Potosí,En línea,99,88,72
+2026-08-01,Sinaloa,Presencial,214,177,155
+2026-08-01,Sinaloa,En línea,181,157,135
+2026-08-01,Sonora,Presencial,172,130,110
+2026-08-01,Sonora,En línea,140,120,107
+2026-08-01,Tabasco,Presencial,78,62,53
+2026-08-01,Tabasco,En línea,84,78,65
+2026-08-01,Tamaulipas,Presencial,101,93,78
+2026-08-01,Tamaulipas,En línea,220,183,157
+2026-08-01,Tlaxcala,Presencial,203,184,175
+2026-08-01,Tlaxcala,En línea,110,89,80
+2026-08-01,Veracruz,Presencial,79,70,65
+2026-08-01,Veracruz,En línea,190,156,134
+2026-08-01,Yucatán,Presencial,91,76,67
+2026-08-01,Yucatán,En línea,189,171,146
+2026-08-01,Zacatecas,Presencial,72,62,56
+2026-08-01,Zacatecas,En línea,188,160,132
+2026-09-01,Aguascalientes,Presencial,189,163,140
+2026-09-01,Aguascalientes,En línea,157,127,113
+2026-09-01,Baja California,Presencial,78,70,59
+2026-09-01,Baja California,En línea,163,128,105
+2026-09-01,Baja California Sur,Presencial,172,137,123
+2026-09-01,Baja California Sur,En línea,171,133,107
+2026-09-01,Campeche,Presencial,85,71,68
+2026-09-01,Campeche,En línea,199,188,151
+2026-09-01,Chiapas,Presencial,103,81,72
+2026-09-01,Chiapas,En línea,100,76,62
+2026-09-01,Chihuahua,Presencial,134,101,85
+2026-09-01,Chihuahua,En línea,168,129,108
+2026-09-01,Ciudad de México,Presencial,84,69,66
+2026-09-01,Ciudad de México,En línea,193,164,136
+2026-09-01,Coahuila,Presencial,152,141,133
+2026-09-01,Coahuila,En línea,81,71,60
+2026-09-01,Colima,Presencial,167,136,128
+2026-09-01,Colima,En línea,154,130,108
+2026-09-01,Durango,Presencial,156,120,110
+2026-09-01,Durango,En línea,144,125,115
+2026-09-01,Estado de México,Presencial,165,153,132
+2026-09-01,Estado de México,En línea,87,70,62
+2026-09-01,Guanajuato,Presencial,198,175,154
+2026-09-01,Guanajuato,En línea,152,118,96
+2026-09-01,Guerrero,Presencial,117,87,73
+2026-09-01,Guerrero,En línea,112,94,81
+2026-09-01,Hidalgo,Presencial,148,113,95
+2026-09-01,Hidalgo,En línea,111,100,90
+2026-09-01,Jalisco,Presencial,155,126,112
+2026-09-01,Jalisco,En línea,157,120,107
+2026-09-01,Michoacán,Presencial,94,75,72
+2026-09-01,Michoacán,En línea,165,150,127
+2026-09-01,Morelos,Presencial,107,92,85
+2026-09-01,Morelos,En línea,178,160,127
+2026-09-01,Nayarit,Presencial,108,95,80
+2026-09-01,Nayarit,En línea,134,107,87
+2026-09-01,Nuevo León,Presencial,123,107,98
+2026-09-01,Nuevo León,En línea,111,85,70
+2026-09-01,Oaxaca,Presencial,172,157,133
+2026-09-01,Oaxaca,En línea,113,107,85
+2026-09-01,Puebla,Presencial,203,165,156
+2026-09-01,Puebla,En línea,172,138,119
+2026-09-01,Querétaro,Presencial,187,153,137
+2026-09-01,Querétaro,En línea,173,157,125
+2026-09-01,Quintana Roo,Presencial,191,169,155
+2026-09-01,Quintana Roo,En línea,184,169,145
+2026-09-01,San Luis Potosí,Presencial,212,178,167
+2026-09-01,San Luis Potosí,En línea,76,70,56
+2026-09-01,Sinaloa,Presencial,149,118,101
+2026-09-01,Sinaloa,En línea,215,163,145
+2026-09-01,Sonora,Presencial,77,68,61
+2026-09-01,Sonora,En línea,78,62,54
+2026-09-01,Tabasco,Presencial,117,95,88
+2026-09-01,Tabasco,En línea,160,138,126
+2026-09-01,Tamaulipas,Presencial,121,112,108
+2026-09-01,Tamaulipas,En línea,151,139,115
+2026-09-01,Tlaxcala,Presencial,162,123,114
+2026-09-01,Tlaxcala,En línea,173,130,105
+2026-09-01,Veracruz,Presencial,214,180,157
+2026-09-01,Veracruz,En línea,203,180,150
+2026-09-01,Yucatán,Presencial,144,126,110
+2026-09-01,Yucatán,En línea,209,169,138
+2026-09-01,Zacatecas,Presencial,110,86,82
+2026-09-01,Zacatecas,En línea,168,156,141
+2026-10-01,Aguascalientes,Presencial,107,88,76
+2026-10-01,Aguascalientes,En línea,213,168,147
+2026-10-01,Baja California,Presencial,121,94,85
+2026-10-01,Baja California,En línea,143,121,106
+2026-10-01,Baja California Sur,Presencial,100,86,79
+2026-10-01,Baja California Sur,En línea,133,109,96
+2026-10-01,Campeche,Presencial,181,147,134
+2026-10-01,Campeche,En línea,109,95,85
+2026-10-01,Chiapas,Presencial,213,159,140
+2026-10-01,Chiapas,En línea,153,135,124
+2026-10-01,Chihuahua,Presencial,72,63,57
+2026-10-01,Chihuahua,En línea,107,84,73
+2026-10-01,Ciudad de México,Presencial,214,191,160
+2026-10-01,Ciudad de México,En línea,94,82,67
+2026-10-01,Coahuila,Presencial,200,162,145
+2026-10-01,Coahuila,En línea,187,151,125
+2026-10-01,Colima,Presencial,139,110,100
+2026-10-01,Colima,En línea,200,161,133
+2026-10-01,Durango,Presencial,182,165,141
+2026-10-01,Durango,En línea,133,117,94
+2026-10-01,Estado de México,Presencial,99,88,81
+2026-10-01,Estado de México,En línea,137,119,99
+2026-10-01,Guanajuato,Presencial,85,68,63
+2026-10-01,Guanajuato,En línea,219,177,152
+2026-10-01,Guerrero,Presencial,105,85,75
+2026-10-01,Guerrero,En línea,170,148,129
+2026-10-01,Hidalgo,Presencial,113,89,76
+2026-10-01,Hidalgo,En línea,102,89,80
+2026-10-01,Jalisco,Presencial,179,143,133
+2026-10-01,Jalisco,En línea,71,58,49
+2026-10-01,Michoacán,Presencial,199,181,153
+2026-10-01,Michoacán,En línea,144,120,109
+2026-10-01,Morelos,Presencial,215,162,137
+2026-10-01,Morelos,En línea,121,94,80
+2026-10-01,Nayarit,Presencial,129,117,108
+2026-10-01,Nayarit,En línea,123,99,87
+2026-10-01,Nuevo León,Presencial,156,124,119
+2026-10-01,Nuevo León,En línea,174,154,128
+2026-10-01,Oaxaca,Presencial,88,77,68
+2026-10-01,Oaxaca,En línea,132,116,97
+2026-10-01,Puebla,Presencial,71,59,54
+2026-10-01,Puebla,En línea,111,84,72
+2026-10-01,Querétaro,Presencial,208,163,144
+2026-10-01,Querétaro,En línea,165,144,115
+2026-10-01,Quintana Roo,Presencial,199,166,152
+2026-10-01,Quintana Roo,En línea,206,159,140
+2026-10-01,San Luis Potosí,Presencial,125,112,99
+2026-10-01,San Luis Potosí,En línea,121,94,83
+2026-10-01,Sinaloa,Presencial,105,90,87
+2026-10-01,Sinaloa,En línea,160,141,128
+2026-10-01,Sonora,Presencial,95,83,78
+2026-10-01,Sonora,En línea,105,85,69
+2026-10-01,Tabasco,Presencial,100,91,78
+2026-10-01,Tabasco,En línea,188,160,127
+2026-10-01,Tamaulipas,Presencial,216,169,151
+2026-10-01,Tamaulipas,En línea,102,90,80
+2026-10-01,Tlaxcala,Presencial,88,70,63
+2026-10-01,Tlaxcala,En línea,174,134,113
+2026-10-01,Veracruz,Presencial,122,108,91
+2026-10-01,Veracruz,En línea,183,159,130
+2026-10-01,Yucatán,Presencial,145,125,120
+2026-10-01,Yucatán,En línea,97,90,74
+2026-10-01,Zacatecas,Presencial,122,115,107
+2026-10-01,Zacatecas,En línea,203,174,148
+2026-11-01,Aguascalientes,Presencial,72,63,56
+2026-11-01,Aguascalientes,En línea,101,88,75
+2026-11-01,Baja California,Presencial,94,71,62
+2026-11-01,Baja California,En línea,103,89,74
+2026-11-01,Baja California Sur,Presencial,73,68,65
+2026-11-01,Baja California Sur,En línea,193,172,157
+2026-11-01,Campeche,Presencial,179,145,123
+2026-11-01,Campeche,En línea,120,103,92
+2026-11-01,Chiapas,Presencial,74,61,55
+2026-11-01,Chiapas,En línea,129,115,98
+2026-11-01,Chihuahua,Presencial,122,106,99
+2026-11-01,Chihuahua,En línea,93,79,66
+2026-11-01,Ciudad de México,Presencial,219,190,180
+2026-11-01,Ciudad de México,En línea,157,130,111
+2026-11-01,Coahuila,Presencial,218,197,187
+2026-11-01,Coahuila,En línea,169,151,124
+2026-11-01,Colima,Presencial,96,72,66
+2026-11-01,Colima,En línea,117,93,76
+2026-11-01,Durango,Presencial,180,136,117
+2026-11-01,Durango,En línea,115,94,86
+2026-11-01,Estado de México,Presencial,93,81,73
+2026-11-01,Estado de México,En línea,131,122,109
+2026-11-01,Guanajuato,Presencial,161,148,132
+2026-11-01,Guanajuato,En línea,197,161,137
+2026-11-01,Guerrero,Presencial,171,141,120
+2026-11-01,Guerrero,En línea,212,171,139
+2026-11-01,Hidalgo,Presencial,178,162,154
+2026-11-01,Hidalgo,En línea,165,126,101
+2026-11-01,Jalisco,Presencial,176,164,149
+2026-11-01,Jalisco,En línea,216,177,161
+2026-11-01,Michoacán,Presencial,87,76,72
+2026-11-01,Michoacán,En línea,71,58,48
+2026-11-01,Morelos,Presencial,82,66,62
+2026-11-01,Morelos,En línea,172,152,124
+2026-11-01,Nayarit,Presencial,216,182,159
+2026-11-01,Nayarit,En línea,100,77,62
+2026-11-01,Nuevo León,Presencial,100,82,78
+2026-11-01,Nuevo León,En línea,216,168,135
+2026-11-01,Oaxaca,Presencial,186,152,128
+2026-11-01,Oaxaca,En línea,73,62,50
+2026-11-01,Puebla,Presencial,92,83,73
+2026-11-01,Puebla,En línea,108,91,72
+2026-11-01,Querétaro,Presencial,180,162,147
+2026-11-01,Querétaro,En línea,210,175,142
+2026-11-01,Quintana Roo,Presencial,119,94,90
+2026-11-01,Quintana Roo,En línea,135,116,103
+2026-11-01,San Luis Potosí,Presencial,92,76,63
+2026-11-01,San Luis Potosí,En línea,170,150,129
+2026-11-01,Sinaloa,Presencial,199,175,160
+2026-11-01,Sinaloa,En línea,178,139,116
+2026-11-01,Sonora,Presencial,150,115,101
+2026-11-01,Sonora,En línea,144,130,110
+2026-11-01,Tabasco,Presencial,106,95,89
+2026-11-01,Tabasco,En línea,214,171,145
+2026-11-01,Tamaulipas,Presencial,104,94,86
+2026-11-01,Tamaulipas,En línea,109,99,87
+2026-11-01,Tlaxcala,Presencial,85,70,59
+2026-11-01,Tlaxcala,En línea,90,76,65
+2026-11-01,Veracruz,Presencial,100,88,74
+2026-11-01,Veracruz,En línea,163,135,124
+2026-11-01,Yucatán,Presencial,210,181,164
+2026-11-01,Yucatán,En línea,153,127,103
+2026-11-01,Zacatecas,Presencial,124,114,109
+2026-11-01,Zacatecas,En línea,214,197,169

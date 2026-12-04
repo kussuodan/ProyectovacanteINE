@@ -1,0 +1,3501 @@
+credito_id,fecha_corte,entidad,segmento,saldo_pendiente,dias_mora,saldo_30
+C00001,2026-11-30,Oaxaca,Personal,1590.8,0,0
+C00002,2026-11-30,Baja California,Microcredito,39573.39,45,39573.39
+C00003,2026-11-30,Morelos,Consumo,14245.27,0,0
+C00004,2026-11-30,Campeche,Microcredito,27733.92,0,0
+C00005,2026-11-30,Oaxaca,Microcredito,19638.72,75,19638.72
+C00006,2026-11-30,Tlaxcala,Microcredito,3271.03,15,0
+C00007,2026-11-30,Nuevo León,Personal,11098.84,45,11098.84
+C00008,2026-11-30,Campeche,Personal,10797.19,0,0
+C00009,2026-11-30,Zacatecas,Personal,7865.61,75,7865.61
+C00010,2026-11-30,Chihuahua,Consumo,42892.68,75,42892.68
+C00011,2026-11-30,Oaxaca,Personal,32811.57,0,0
+C00012,2026-11-30,Michoacán,Personal,10775.46,0,0
+C00013,2026-11-30,Tabasco,Microcredito,23193.37,0,0
+C00014,2026-11-30,Nayarit,Consumo,1483.78,0,0
+C00015,2026-11-30,Querétaro,Microcredito,10216.76,0,0
+C00016,2026-11-30,Morelos,Consumo,1237.84,15,0
+C00017,2026-11-30,Aguascalientes,Consumo,20230.35,15,0
+C00018,2026-11-30,Tlaxcala,Microcredito,6179.87,0,0
+C00019,2026-11-30,Veracruz,Consumo,40369.52,0,0
+C00020,2026-11-30,San Luis Potosí,Microcredito,14030.69,45,14030.69
+C00021,2026-11-30,Ciudad de México,Consumo,20265.87,0,0
+C00022,2026-11-30,Jalisco,Microcredito,29330.84,0,0
+C00023,2026-11-30,Morelos,Personal,15763.91,105,15763.91
+C00024,2026-11-30,Guanajuato,Personal,2792.87,0,0
+C00025,2026-11-30,Hidalgo,Microcredito,3035.43,0,0
+C00026,2026-11-30,Estado de México,Personal,10179.65,0,0
+C00027,2026-11-30,Quintana Roo,Personal,21126.95,15,0
+C00028,2026-11-30,Zacatecas,Personal,3646.49,0,0
+C00029,2026-11-30,Quintana Roo,Consumo,12352.96,0,0
+C00030,2026-11-30,Michoacán,Microcredito,14822.04,0,0
+C00031,2026-11-30,Oaxaca,Microcredito,6533.99,0,0
+C00032,2026-11-30,Colima,Microcredito,28359.04,0,0
+C00033,2026-11-30,Campeche,Microcredito,9667.61,0,0
+C00034,2026-11-30,Guerrero,Personal,294.42,45,294.42
+C00035,2026-11-30,Campeche,Consumo,31778.9,75,31778.9
+C00036,2026-11-30,Baja California,Microcredito,22038.07,0,0
+C00037,2026-11-30,Zacatecas,Microcredito,19508.21,0,0
+C00038,2026-11-30,Hidalgo,Consumo,13558.89,0,0
+C00039,2026-11-30,Puebla,Microcredito,2491.82,15,0
+C00040,2026-11-30,Chihuahua,Microcredito,14175.44,0,0
+C00041,2026-11-30,Oaxaca,Microcredito,2750.09,105,2750.09
+C00042,2026-11-30,Michoacán,Microcredito,30677.41,0,0
+C00043,2026-11-30,San Luis Potosí,Microcredito,12782.41,0,0
+C00044,2026-11-30,Coahuila,Consumo,2995.29,0,0
+C00045,2026-11-30,Michoacán,Personal,13756.06,0,0
+C00046,2026-11-30,Zacatecas,Consumo,3468.06,15,0
+C00047,2026-11-30,Baja California Sur,Consumo,11602.99,45,11602.99
+C00048,2026-11-30,Hidalgo,Consumo,505.7,0,0
+C00049,2026-11-30,Querétaro,Consumo,3744.52,0,0
+C00050,2026-11-30,Nuevo León,Microcredito,18460.36,15,0
+C00051,2026-11-30,Veracruz,Consumo,1598.61,0,0
+C00052,2026-11-30,Sonora,Microcredito,9184.49,0,0
+C00053,2026-11-30,Ciudad de México,Microcredito,6307.6,0,0
+C00054,2026-11-30,Durango,Microcredito,8638.33,75,8638.33
+C00055,2026-11-30,Baja California Sur,Personal,7416.22,105,7416.22
+C00056,2026-11-30,Coahuila,Microcredito,17521.55,45,17521.55
+C00057,2026-11-30,Guerrero,Microcredito,22378.28,0,0
+C00058,2026-11-30,Hidalgo,Personal,2321.39,0,0
+C00059,2026-11-30,San Luis Potosí,Personal,9130.95,45,9130.95
+C00060,2026-11-30,Tamaulipas,Personal,15596.57,15,0
+C00061,2026-11-30,Campeche,Microcredito,13869.75,45,13869.75
+C00062,2026-11-30,Tabasco,Consumo,10296.54,0,0
+C00063,2026-11-30,Quintana Roo,Consumo,14085.62,0,0
+C00064,2026-11-30,Jalisco,Microcredito,13590.67,15,0
+C00065,2026-11-30,Veracruz,Consumo,6321.34,15,0
+C00066,2026-11-30,Tamaulipas,Personal,19573.44,45,19573.44
+C00067,2026-11-30,Guerrero,Microcredito,7725.02,0,0
+C00068,2026-11-30,Tabasco,Personal,17479.91,45,17479.91
+C00069,2026-11-30,Aguascalientes,Consumo,6045.6,105,6045.6
+C00070,2026-11-30,Nuevo León,Microcredito,21776.63,45,21776.63
+C00071,2026-11-30,Nayarit,Microcredito,36588.17,0,0
+C00072,2026-11-30,Tabasco,Personal,3371.88,0,0
+C00073,2026-11-30,Nayarit,Personal,31783.86,105,31783.86
+C00074,2026-11-30,Zacatecas,Personal,5928.53,0,0
+C00075,2026-11-30,Hidalgo,Personal,3178.14,45,3178.14
+C00076,2026-11-30,Jalisco,Microcredito,4152.87,0,0
+C00077,2026-11-30,Nuevo León,Consumo,3543.97,45,3543.97
+C00078,2026-11-30,Chihuahua,Microcredito,37764.09,0,0
+C00079,2026-11-30,Morelos,Microcredito,3444.59,0,0
+C00080,2026-11-30,Colima,Microcredito,23422.92,0,0
+C00081,2026-11-30,Querétaro,Consumo,17163.58,45,17163.58
+C00082,2026-11-30,Baja California Sur,Personal,35734.02,0,0
+C00083,2026-11-30,Chihuahua,Consumo,44221.56,0,0
+C00084,2026-11-30,Hidalgo,Microcredito,9069.19,15,0
+C00085,2026-11-30,Nuevo León,Microcredito,36772.08,0,0
+C00086,2026-11-30,Chihuahua,Microcredito,492.78,0,0
+C00087,2026-11-30,Veracruz,Consumo,3665.66,0,0
+C00088,2026-11-30,Quintana Roo,Consumo,41090.24,0,0
+C00089,2026-11-30,Morelos,Microcredito,37215.92,45,37215.92
+C00090,2026-11-30,Jalisco,Microcredito,33946.31,15,0
+C00091,2026-11-30,Baja California Sur,Consumo,16525.83,0,0
+C00092,2026-11-30,Nuevo León,Microcredito,21434.71,0,0
+C00093,2026-11-30,Oaxaca,Consumo,7609.75,75,7609.75
+C00094,2026-11-30,Sonora,Consumo,15266.39,75,15266.39
+C00095,2026-11-30,Sonora,Consumo,13978.98,45,13978.98
+C00096,2026-11-30,Hidalgo,Microcredito,13355.18,0,0
+C00097,2026-11-30,Nuevo León,Consumo,22576.77,0,0
+C00098,2026-11-30,Baja California Sur,Microcredito,28506.23,15,0
+C00099,2026-11-30,Tabasco,Microcredito,28231.52,0,0
+C00100,2026-11-30,Oaxaca,Microcredito,1625.5,105,1625.5
+C00101,2026-11-30,Morelos,Microcredito,21127.4,0,0
+C00102,2026-11-30,Baja California,Consumo,1929.21,0,0
+C00103,2026-11-30,Morelos,Consumo,16275.07,0,0
+C00104,2026-11-30,Chihuahua,Microcredito,1698.19,0,0
+C00105,2026-11-30,Nayarit,Microcredito,38056.21,0,0
+C00106,2026-11-30,San Luis Potosí,Consumo,8914.6,0,0
+C00107,2026-11-30,Tamaulipas,Consumo,40678.56,0,0
+C00108,2026-11-30,Guerrero,Consumo,26872.69,105,26872.69
+C00109,2026-11-30,Michoacán,Personal,29619.8,15,0
+C00110,2026-11-30,Ciudad de México,Microcredito,27464.04,15,0
+C00111,2026-11-30,Puebla,Personal,7623.61,15,0
+C00112,2026-11-30,Tlaxcala,Personal,9344.75,0,0
+C00113,2026-11-30,Michoacán,Microcredito,25450.4,0,0
+C00114,2026-11-30,Oaxaca,Consumo,1570.93,0,0
+C00115,2026-11-30,Puebla,Personal,38042.29,0,0
+C00116,2026-11-30,Baja California,Personal,4533.91,0,0
+C00117,2026-11-30,Querétaro,Personal,2020.28,0,0
+C00118,2026-11-30,Chiapas,Personal,31826.55,0,0
+C00119,2026-11-30,Tlaxcala,Personal,29387.69,75,29387.69
+C00120,2026-11-30,Zacatecas,Personal,2436.03,105,2436.03
+C00121,2026-11-30,Nayarit,Consumo,22071.85,0,0
+C00122,2026-11-30,Coahuila,Consumo,9492.17,15,0
+C00123,2026-11-30,Nuevo León,Consumo,6954.83,105,6954.83
+C00124,2026-11-30,Nayarit,Consumo,14482.21,15,0
+C00125,2026-11-30,Querétaro,Microcredito,6386.94,75,6386.94
+C00126,2026-11-30,Nuevo León,Consumo,19912.39,0,0
+C00127,2026-11-30,Ciudad de México,Consumo,25414.5,0,0
+C00128,2026-11-30,Michoacán,Consumo,5423.11,0,0
+C00129,2026-11-30,Jalisco,Consumo,3898.26,15,0
+C00130,2026-11-30,Oaxaca,Personal,25938.85,0,0
+C00131,2026-11-30,Puebla,Consumo,27269.55,75,27269.55
+C00132,2026-11-30,Puebla,Consumo,19464.58,0,0
+C00133,2026-11-30,San Luis Potosí,Microcredito,11518.5,0,0
+C00134,2026-11-30,Durango,Microcredito,43015.64,45,43015.64
+C00135,2026-11-30,Querétaro,Microcredito,2208.96,0,0
+C00136,2026-11-30,Chihuahua,Personal,5089.25,45,5089.25
+C00137,2026-11-30,Baja California,Microcredito,4949.76,0,0
+C00138,2026-11-30,Guerrero,Microcredito,16333.46,0,0
+C00139,2026-11-30,Guerrero,Personal,26703.11,15,0
+C00140,2026-11-30,Tamaulipas,Consumo,35821.5,0,0
+C00141,2026-11-30,Durango,Consumo,9621.14,0,0
+C00142,2026-11-30,Coahuila,Personal,22128.5,0,0
+C00143,2026-11-30,Michoacán,Microcredito,4140.43,0,0
+C00144,2026-11-30,Tlaxcala,Personal,6407.03,0,0
+C00145,2026-11-30,Baja California Sur,Microcredito,12234.49,45,12234.49
+C00146,2026-11-30,Coahuila,Microcredito,34856.06,0,0
+C00147,2026-11-30,Jalisco,Personal,624.43,0,0
+C00148,2026-11-30,Puebla,Personal,4151.98,105,4151.98
+C00149,2026-11-30,Estado de México,Personal,10045.07,0,0
+C00150,2026-11-30,Yucatán,Consumo,24343.11,0,0
+C00151,2026-11-30,Baja California,Microcredito,4614.92,0,0
+C00152,2026-11-30,Chihuahua,Consumo,28874.5,0,0
+C00153,2026-11-30,Guerrero,Personal,14866.56,0,0
+C00154,2026-11-30,San Luis Potosí,Microcredito,20416.49,45,20416.49
+C00155,2026-11-30,Guerrero,Consumo,2175.51,45,2175.51
+C00156,2026-11-30,San Luis Potosí,Consumo,13309.31,0,0
+C00157,2026-11-30,Coahuila,Consumo,19361.06,15,0
+C00158,2026-11-30,Zacatecas,Personal,1578.12,0,0
+C00159,2026-11-30,Tabasco,Personal,6288.84,15,0
+C00160,2026-11-30,Coahuila,Consumo,52006.39,45,52006.39
+C00161,2026-11-30,Zacatecas,Personal,20984.02,0,0
+C00162,2026-11-30,Querétaro,Personal,6447.42,0,0
+C00163,2026-11-30,Campeche,Microcredito,38194.05,0,0
+C00164,2026-11-30,Nayarit,Consumo,3157.12,0,0
+C00165,2026-11-30,Nuevo León,Personal,23409.24,0,0
+C00166,2026-11-30,Ciudad de México,Microcredito,434.07,0,0
+C00167,2026-11-30,Tabasco,Personal,6115.47,0,0
+C00168,2026-11-30,Chiapas,Microcredito,9543.59,0,0
+C00169,2026-11-30,Sonora,Personal,5920.66,0,0
+C00170,2026-11-30,Colima,Microcredito,24438.92,15,0
+C00171,2026-11-30,Guanajuato,Personal,5882.33,0,0
+C00172,2026-11-30,Zacatecas,Microcredito,9363.77,75,9363.77
+C00173,2026-11-30,Guerrero,Microcredito,53748.03,105,53748.03
+C00174,2026-11-30,Coahuila,Microcredito,3050.9,0,0
+C00175,2026-11-30,Estado de México,Consumo,9632.75,45,9632.75
+C00176,2026-11-30,Hidalgo,Microcredito,16704.42,0,0
+C00177,2026-11-30,Oaxaca,Personal,15856.14,0,0
+C00178,2026-11-30,Jalisco,Personal,5363.94,0,0
+C00179,2026-11-30,Oaxaca,Consumo,14311.49,0,0
+C00180,2026-11-30,Campeche,Personal,2522.86,0,0
+C00181,2026-11-30,Puebla,Consumo,16362.37,45,16362.37
+C00182,2026-11-30,Tabasco,Consumo,11060.56,0,0
+C00183,2026-11-30,Querétaro,Personal,14263.75,0,0
+C00184,2026-11-30,Durango,Personal,27774.95,0,0
+C00185,2026-11-30,Baja California,Consumo,15390.42,0,0
+C00186,2026-11-30,Zacatecas,Microcredito,5264.37,105,5264.37
+C00187,2026-11-30,Sonora,Consumo,12705.08,0,0
+C00188,2026-11-30,Colima,Microcredito,405.46,105,405.46
+C00189,2026-11-30,Jalisco,Consumo,34631.06,45,34631.06
+C00190,2026-11-30,Nuevo León,Personal,5247.07,15,0
+C00191,2026-11-30,Baja California,Microcredito,5068.97,0,0
+C00192,2026-11-30,Veracruz,Microcredito,42737.68,45,42737.68
+C00193,2026-11-30,Sinaloa,Microcredito,1658.65,0,0
+C00194,2026-11-30,Nuevo León,Microcredito,10608.7,15,0
+C00195,2026-11-30,Coahuila,Microcredito,20189.73,105,20189.73
+C00196,2026-11-30,Oaxaca,Consumo,5610.15,105,5610.15
+C00197,2026-11-30,Estado de México,Personal,2613.1,0,0
+C00198,2026-11-30,Querétaro,Microcredito,6408.44,105,6408.44
+C00199,2026-11-30,Chihuahua,Microcredito,40123.04,75,40123.04
+C00200,2026-11-30,Oaxaca,Microcredito,26180.39,45,26180.39
+C00201,2026-11-30,Guerrero,Personal,5757.75,15,0
+C00202,2026-11-30,Sonora,Consumo,11319.56,105,11319.56
+C00203,2026-11-30,Querétaro,Personal,24857.37,0,0
+C00204,2026-11-30,Baja California Sur,Microcredito,30372.48,15,0
+C00205,2026-11-30,Tlaxcala,Consumo,50546.71,0,0
+C00206,2026-11-30,Quintana Roo,Microcredito,8685.54,0,0
+C00207,2026-11-30,Guerrero,Consumo,3032.32,45,3032.32
+C00208,2026-11-30,Oaxaca,Microcredito,4195.12,75,4195.12
+C00209,2026-11-30,Hidalgo,Consumo,15716.48,45,15716.48
+C00210,2026-11-30,Sonora,Consumo,15458.38,15,0
+C00211,2026-11-30,Nuevo León,Personal,13340.82,0,0
+C00212,2026-11-30,Chiapas,Consumo,53677.62,15,0
+C00213,2026-11-30,Campeche,Consumo,3990.02,105,3990.02
+C00214,2026-11-30,Durango,Consumo,32220.14,45,32220.14
+C00215,2026-11-30,Chihuahua,Microcredito,31583.19,75,31583.19
+C00216,2026-11-30,Guanajuato,Microcredito,35077.37,0,0
+C00217,2026-11-30,Morelos,Microcredito,29974.02,0,0
+C00218,2026-11-30,Yucatán,Consumo,12762.26,0,0
+C00219,2026-11-30,Jalisco,Personal,40766.13,75,40766.13
+C00220,2026-11-30,Campeche,Consumo,36482.14,0,0
+C00221,2026-11-30,Baja California Sur,Consumo,24377.79,105,24377.79
+C00222,2026-11-30,Tlaxcala,Personal,5698.29,0,0
+C00223,2026-11-30,Guanajuato,Consumo,14596.54,0,0
+C00224,2026-11-30,Zacatecas,Microcredito,11962.01,0,0
+C00225,2026-11-30,Estado de México,Personal,12100.86,0,0
+C00226,2026-11-30,Tamaulipas,Personal,36702.43,0,0
+C00227,2026-11-30,Puebla,Microcredito,32540.3,0,0
+C00228,2026-11-30,Nayarit,Consumo,17351.56,45,17351.56
+C00229,2026-11-30,Tamaulipas,Microcredito,38229.14,45,38229.14
+C00230,2026-11-30,Guanajuato,Personal,5519.14,105,5519.14
+C00231,2026-11-30,Chihuahua,Consumo,45712.64,0,0
+C00232,2026-11-30,Sinaloa,Personal,20242.23,0,0
+C00233,2026-11-30,Veracruz,Consumo,39496.19,0,0
+C00234,2026-11-30,Sonora,Personal,22794.22,0,0
+C00235,2026-11-30,Oaxaca,Microcredito,13733.86,0,0
+C00236,2026-11-30,Sinaloa,Personal,47241.87,0,0
+C00237,2026-11-30,Hidalgo,Microcredito,51398.87,0,0
+C00238,2026-11-30,Colima,Personal,19891.09,0,0
+C00239,2026-11-30,Jalisco,Personal,5865.75,0,0
+C00240,2026-11-30,Quintana Roo,Consumo,8734.27,45,8734.27
+C00241,2026-11-30,Michoacán,Consumo,6049.54,0,0
+C00242,2026-11-30,Puebla,Personal,22466.68,0,0
+C00243,2026-11-30,Ciudad de México,Personal,2821.68,0,0
+C00244,2026-11-30,Tlaxcala,Consumo,23994.92,0,0
+C00245,2026-11-30,Tamaulipas,Microcredito,14696.51,0,0
+C00246,2026-11-30,Zacatecas,Personal,3351.43,0,0
+C00247,2026-11-30,Tamaulipas,Consumo,38365.55,0,0
+C00248,2026-11-30,Oaxaca,Microcredito,36552.17,15,0
+C00249,2026-11-30,Chiapas,Microcredito,4743.92,0,0
+C00250,2026-11-30,San Luis Potosí,Personal,4020.03,15,0
+C00251,2026-11-30,Colima,Consumo,39283.05,0,0
+C00252,2026-11-30,Durango,Consumo,1995.87,0,0
+C00253,2026-11-30,Sonora,Consumo,29599.6,0,0
+C00254,2026-11-30,Morelos,Microcredito,11937.01,45,11937.01
+C00255,2026-11-30,Coahuila,Personal,7458.46,0,0
+C00256,2026-11-30,Morelos,Microcredito,5588.71,15,0
+C00257,2026-11-30,Aguascalientes,Personal,24978.98,0,0
+C00258,2026-11-30,Sonora,Personal,18021.16,0,0
+C00259,2026-11-30,Estado de México,Consumo,19493.14,15,0
+C00260,2026-11-30,Sonora,Consumo,38400.28,0,0
+C00261,2026-11-30,Sinaloa,Consumo,10685.74,0,0
+C00262,2026-11-30,Oaxaca,Microcredito,3815.09,0,0
+C00263,2026-11-30,Querétaro,Microcredito,10164.5,105,10164.5
+C00264,2026-11-30,Tlaxcala,Microcredito,18958.73,15,0
+C00265,2026-11-30,Ciudad de México,Consumo,38597.79,0,0
+C00266,2026-11-30,Guanajuato,Personal,4010.04,15,0
+C00267,2026-11-30,Nuevo León,Microcredito,6398.22,45,6398.22
+C00268,2026-11-30,Chiapas,Microcredito,21721.48,105,21721.48
+C00269,2026-11-30,Hidalgo,Personal,9051.67,45,9051.67
+C00270,2026-11-30,Nayarit,Microcredito,38234.32,0,0
+C00271,2026-11-30,Veracruz,Personal,2138.65,105,2138.65
+C00272,2026-11-30,Ciudad de México,Consumo,2343.14,0,0
+C00273,2026-11-30,Tabasco,Personal,7089.59,75,7089.59
+C00274,2026-11-30,Michoacán,Personal,15970.84,0,0
+C00275,2026-11-30,Jalisco,Consumo,2826.28,0,0
+C00276,2026-11-30,Sinaloa,Consumo,12287.81,45,12287.81
+C00277,2026-11-30,Querétaro,Microcredito,9592.13,0,0
+C00278,2026-11-30,Sinaloa,Personal,44212.57,0,0
+C00279,2026-11-30,Nayarit,Personal,28454.98,0,0
+C00280,2026-11-30,Querétaro,Consumo,5271.23,75,5271.23
+C00281,2026-11-30,Nuevo León,Consumo,23753.69,0,0
+C00282,2026-11-30,Durango,Consumo,13271.44,0,0
+C00283,2026-11-30,Baja California,Personal,1397.66,105,1397.66
+C00284,2026-11-30,Guanajuato,Consumo,5352.72,0,0
+C00285,2026-11-30,Quintana Roo,Personal,7025.35,0,0
+C00286,2026-11-30,Sonora,Consumo,9025.14,15,0
+C00287,2026-11-30,Morelos,Microcredito,20858.2,75,20858.2
+C00288,2026-11-30,Guerrero,Personal,4693.23,75,4693.23
+C00289,2026-11-30,Chihuahua,Microcredito,17806.76,0,0
+C00290,2026-11-30,Puebla,Personal,6943.77,0,0
+C00291,2026-11-30,Tabasco,Consumo,2134.41,45,2134.41
+C00292,2026-11-30,Ciudad de México,Personal,10715.03,45,10715.03
+C00293,2026-11-30,Estado de México,Personal,3454.96,0,0
+C00294,2026-11-30,San Luis Potosí,Microcredito,38647.16,105,38647.16
+C00295,2026-11-30,Quintana Roo,Consumo,13073.97,0,0
+C00296,2026-11-30,Estado de México,Consumo,42245.49,15,0
+C00297,2026-11-30,Baja California Sur,Personal,33294.34,0,0
+C00298,2026-11-30,Chiapas,Microcredito,30864.4,0,0
+C00299,2026-11-30,Yucatán,Microcredito,4108.35,45,4108.35
+C00300,2026-11-30,Jalisco,Personal,3205.58,0,0
+C00301,2026-11-30,San Luis Potosí,Consumo,21601.0,15,0
+C00302,2026-11-30,Tabasco,Personal,27392.02,105,27392.02
+C00303,2026-11-30,Baja California Sur,Microcredito,2596.79,0,0
+C00304,2026-11-30,Hidalgo,Consumo,3222.01,15,0
+C00305,2026-11-30,San Luis Potosí,Personal,7890.57,45,7890.57
+C00306,2026-11-30,Aguascalientes,Microcredito,1775.33,0,0
+C00307,2026-11-30,Veracruz,Microcredito,26601.0,0,0
+C00308,2026-11-30,Oaxaca,Consumo,6788.03,0,0
+C00309,2026-11-30,Baja California,Personal,40041.97,0,0
+C00310,2026-11-30,Jalisco,Personal,7172.93,0,0
+C00311,2026-11-30,Jalisco,Microcredito,12684.83,0,0
+C00312,2026-11-30,San Luis Potosí,Consumo,21000.19,0,0
+C00313,2026-11-30,San Luis Potosí,Microcredito,15215.22,0,0
+C00314,2026-11-30,Tlaxcala,Consumo,30724.59,0,0
+C00315,2026-11-30,Querétaro,Consumo,14210.73,45,14210.73
+C00316,2026-11-30,Chihuahua,Personal,48883.97,45,48883.97
+C00317,2026-11-30,Zacatecas,Consumo,41492.48,45,41492.48
+C00318,2026-11-30,Oaxaca,Microcredito,6001.56,0,0
+C00319,2026-11-30,Aguascalientes,Consumo,1939.86,0,0
+C00320,2026-11-30,Guanajuato,Personal,21682.09,15,0
+C00321,2026-11-30,Campeche,Consumo,3186.81,0,0
+C00322,2026-11-30,Aguascalientes,Consumo,12675.44,0,0
+C00323,2026-11-30,Oaxaca,Consumo,11665.52,0,0
+C00324,2026-11-30,Veracruz,Personal,17044.2,15,0
+C00325,2026-11-30,Sonora,Personal,30685.11,105,30685.11
+C00326,2026-11-30,Michoacán,Consumo,28439.03,0,0
+C00327,2026-11-30,Durango,Personal,1346.79,45,1346.79
+C00328,2026-11-30,Aguascalientes,Microcredito,23212.29,75,23212.29
+C00329,2026-11-30,Quintana Roo,Personal,8725.78,15,0
+C00330,2026-11-30,Baja California,Personal,2852.28,0,0
+C00331,2026-11-30,Colima,Microcredito,7374.78,0,0
+C00332,2026-11-30,Nayarit,Consumo,2226.22,45,2226.22
+C00333,2026-11-30,Hidalgo,Personal,53202.5,0,0
+C00334,2026-11-30,Nayarit,Microcredito,36054.66,0,0
+C00335,2026-11-30,Nuevo León,Consumo,8538.89,15,0
+C00336,2026-11-30,Quintana Roo,Consumo,6641.3,0,0
+C00337,2026-11-30,Chihuahua,Microcredito,2107.09,75,2107.09
+C00338,2026-11-30,Tamaulipas,Personal,24168.91,0,0
+C00339,2026-11-30,Michoacán,Personal,7339.93,15,0
+C00340,2026-11-30,Quintana Roo,Personal,25794.51,75,25794.51
+C00341,2026-11-30,Michoacán,Consumo,16089.06,75,16089.06
+C00342,2026-11-30,Coahuila,Personal,1222.31,0,0
+C00343,2026-11-30,Tabasco,Microcredito,12554.93,0,0
+C00344,2026-11-30,Nuevo León,Consumo,1856.53,0,0
+C00345,2026-11-30,Michoacán,Microcredito,8108.91,0,0
+C00346,2026-11-30,Campeche,Microcredito,3811.0,45,3811.0
+C00347,2026-11-30,Chihuahua,Personal,36697.5,0,0
+C00348,2026-11-30,Guanajuato,Microcredito,2988.5,105,2988.5
+C00349,2026-11-30,Nuevo León,Microcredito,7427.62,0,0
+C00350,2026-11-30,Campeche,Consumo,14196.99,0,0
+C00351,2026-11-30,Baja California,Personal,35741.7,0,0
+C00352,2026-11-30,Ciudad de México,Microcredito,6249.04,45,6249.04
+C00353,2026-11-30,Estado de México,Personal,24885.92,0,0
+C00354,2026-11-30,Nuevo León,Consumo,15925.2,45,15925.2
+C00355,2026-11-30,Tamaulipas,Personal,1672.57,0,0
+C00356,2026-11-30,Baja California Sur,Personal,11690.32,0,0
+C00357,2026-11-30,Nayarit,Personal,407.2,75,407.2
+C00358,2026-11-30,Oaxaca,Microcredito,23254.56,45,23254.56
+C00359,2026-11-30,Hidalgo,Consumo,13271.6,0,0
+C00360,2026-11-30,Chihuahua,Consumo,4601.2,0,0
+C00361,2026-11-30,Querétaro,Personal,4318.75,45,4318.75
+C00362,2026-11-30,Aguascalientes,Personal,19898.53,0,0
+C00363,2026-11-30,Guanajuato,Consumo,631.0,105,631.0
+C00364,2026-11-30,Colima,Microcredito,20186.03,0,0
+C00365,2026-11-30,Aguascalientes,Personal,1901.69,15,0
+C00366,2026-11-30,Tlaxcala,Consumo,19624.03,0,0
+C00367,2026-11-30,Aguascalientes,Personal,2476.66,0,0
+C00368,2026-11-30,Michoacán,Consumo,1733.38,0,0
+C00369,2026-11-30,Baja California,Consumo,15679.14,0,0
+C00370,2026-11-30,Ciudad de México,Consumo,48787.25,15,0
+C00371,2026-11-30,Durango,Microcredito,20998.03,0,0
+C00372,2026-11-30,Oaxaca,Personal,19034.61,15,0
+C00373,2026-11-30,Yucatán,Consumo,238.24,45,238.24
+C00374,2026-11-30,Ciudad de México,Microcredito,28289.09,0,0
+C00375,2026-11-30,Tabasco,Consumo,48143.8,0,0
+C00376,2026-11-30,Durango,Personal,3362.61,0,0
+C00377,2026-11-30,Sinaloa,Consumo,14500.42,0,0
+C00378,2026-11-30,Michoacán,Consumo,20175.81,0,0
+C00379,2026-11-30,Aguascalientes,Microcredito,26852.51,15,0
+C00380,2026-11-30,Chiapas,Microcredito,38755.39,0,0
+C00381,2026-11-30,Ciudad de México,Personal,18932.77,0,0
+C00382,2026-11-30,Durango,Personal,6719.34,0,0
+C00383,2026-11-30,Michoacán,Personal,4669.51,0,0
+C00384,2026-11-30,Chiapas,Microcredito,6087.7,0,0
+C00385,2026-11-30,Veracruz,Personal,4002.33,0,0
+C00386,2026-11-30,Chihuahua,Personal,743.36,0,0
+C00387,2026-11-30,Hidalgo,Microcredito,26697.99,0,0
+C00388,2026-11-30,Hidalgo,Consumo,8841.17,0,0
+C00389,2026-11-30,Sonora,Personal,51415.79,0,0
+C00390,2026-11-30,Estado de México,Consumo,30113.54,0,0
+C00391,2026-11-30,Sinaloa,Consumo,13382.16,75,13382.16
+C00392,2026-11-30,Hidalgo,Microcredito,11612.31,45,11612.31
+C00393,2026-11-30,Baja California,Personal,291.2,15,0
+C00394,2026-11-30,Baja California Sur,Personal,28176.79,15,0
+C00395,2026-11-30,Chiapas,Personal,44861.18,0,0
+C00396,2026-11-30,Durango,Consumo,28376.31,0,0
+C00397,2026-11-30,Quintana Roo,Personal,8355.26,0,0
+C00398,2026-11-30,Chiapas,Microcredito,14153.28,0,0
+C00399,2026-11-30,Chiapas,Personal,15834.4,0,0
+C00400,2026-11-30,Michoacán,Personal,35937.03,0,0
+C00401,2026-11-30,Colima,Consumo,36972.28,0,0
+C00402,2026-11-30,Oaxaca,Personal,28112.82,0,0
+C00403,2026-11-30,Baja California Sur,Consumo,17062.18,0,0
+C00404,2026-11-30,Nayarit,Personal,2853.14,45,2853.14
+C00405,2026-11-30,Estado de México,Microcredito,23667.21,15,0
+C00406,2026-11-30,Chihuahua,Consumo,25022.59,45,25022.59
+C00407,2026-11-30,Chiapas,Personal,6196.96,45,6196.96
+C00408,2026-11-30,Baja California Sur,Consumo,3753.71,0,0
+C00409,2026-11-30,Tabasco,Consumo,32891.46,0,0
+C00410,2026-11-30,Quintana Roo,Microcredito,28561.31,0,0
+C00411,2026-11-30,Zacatecas,Microcredito,2267.15,0,0
+C00412,2026-11-30,Tabasco,Microcredito,19117.91,75,19117.91
+C00413,2026-11-30,Zacatecas,Consumo,3528.42,0,0
+C00414,2026-11-30,Veracruz,Microcredito,2300.1,0,0
+C00415,2026-11-30,Tamaulipas,Consumo,27346.56,105,27346.56
+C00416,2026-11-30,Michoacán,Consumo,5853.71,0,0
+C00417,2026-11-30,Ciudad de México,Personal,4761.54,15,0
+C00418,2026-11-30,Tabasco,Personal,30383.95,15,0
+C00419,2026-11-30,Chiapas,Consumo,18926.92,0,0
+C00420,2026-11-30,Baja California,Personal,1617.0,0,0
+C00421,2026-11-30,Tamaulipas,Consumo,2798.29,0,0
+C00422,2026-11-30,Tamaulipas,Consumo,8754.31,0,0
+C00423,2026-11-30,Estado de México,Personal,30384.89,45,30384.89
+C00424,2026-11-30,Tlaxcala,Consumo,8554.45,0,0
+C00425,2026-11-30,Baja California,Personal,20209.3,15,0
+C00426,2026-11-30,Campeche,Consumo,3881.83,0,0
+C00427,2026-11-30,Tabasco,Personal,34564.7,45,34564.7
+C00428,2026-11-30,San Luis Potosí,Personal,17612.53,15,0
+C00429,2026-11-30,Durango,Microcredito,4702.7,0,0
+C00430,2026-11-30,Tlaxcala,Consumo,37610.39,0,0
+C00431,2026-11-30,San Luis Potosí,Microcredito,31437.1,0,0
+C00432,2026-11-30,Baja California Sur,Microcredito,13890.32,105,13890.32
+C00433,2026-11-30,Guerrero,Personal,15190.06,0,0
+C00434,2026-11-30,Zacatecas,Personal,5400.65,0,0
+C00435,2026-11-30,Guerrero,Personal,10381.53,0,0
+C00436,2026-11-30,Tabasco,Consumo,21241.08,15,0
+C00437,2026-11-30,Coahuila,Microcredito,4818.47,0,0
+C00438,2026-11-30,Baja California,Personal,22976.27,45,22976.27
+C00439,2026-11-30,Sinaloa,Microcredito,45218.97,0,0
+C00440,2026-11-30,Nuevo León,Consumo,28203.73,15,0
+C00441,2026-11-30,Aguascalientes,Consumo,27590.28,0,0
+C00442,2026-11-30,Puebla,Consumo,8361.78,105,8361.78
+C00443,2026-11-30,Michoacán,Microcredito,19735.15,15,0
+C00444,2026-11-30,Chiapas,Consumo,29099.8,75,29099.8
+C00445,2026-11-30,Quintana Roo,Consumo,27549.87,105,27549.87
+C00446,2026-11-30,Sonora,Personal,18610.08,0,0
+C00447,2026-11-30,Campeche,Personal,8406.24,0,0
+C00448,2026-11-30,Michoacán,Consumo,7099.13,45,7099.13
+C00449,2026-11-30,Coahuila,Consumo,50187.78,75,50187.78
+C00450,2026-11-30,San Luis Potosí,Personal,23886.84,0,0
+C00451,2026-11-30,San Luis Potosí,Consumo,3332.74,15,0
+C00452,2026-11-30,Guanajuato,Consumo,6171.62,0,0
+C00453,2026-11-30,Sinaloa,Microcredito,4554.54,0,0
+C00454,2026-11-30,Ciudad de México,Personal,25917.76,0,0
+C00455,2026-11-30,Guanajuato,Personal,1911.8,0,0
+C00456,2026-11-30,Guanajuato,Personal,21055.17,0,0
+C00457,2026-11-30,Chiapas,Personal,27333.06,15,0
+C00458,2026-11-30,Michoacán,Microcredito,41042.66,0,0
+C00459,2026-11-30,Durango,Microcredito,23665.72,0,0
+C00460,2026-11-30,Aguascalientes,Microcredito,12445.87,75,12445.87
+C00461,2026-11-30,Aguascalientes,Personal,4970.5,0,0
+C00462,2026-11-30,Tabasco,Consumo,37300.35,0,0
+C00463,2026-11-30,Jalisco,Consumo,3092.81,45,3092.81
+C00464,2026-11-30,Sonora,Consumo,27976.31,0,0
+C00465,2026-11-30,Guerrero,Consumo,34356.05,0,0
+C00466,2026-11-30,Chiapas,Consumo,8655.78,105,8655.78
+C00467,2026-11-30,Campeche,Consumo,11728.58,0,0
+C00468,2026-11-30,Tamaulipas,Microcredito,436.19,105,436.19
+C00469,2026-11-30,Ciudad de México,Microcredito,26637.88,105,26637.88
+C00470,2026-11-30,San Luis Potosí,Personal,17198.16,0,0
+C00471,2026-11-30,Oaxaca,Microcredito,46758.49,0,0
+C00472,2026-11-30,Quintana Roo,Microcredito,1924.35,0,0
+C00473,2026-11-30,Guanajuato,Personal,2947.81,0,0
+C00474,2026-11-30,Tamaulipas,Microcredito,20216.54,105,20216.54
+C00475,2026-11-30,Ciudad de México,Microcredito,11011.92,15,0
+C00476,2026-11-30,Estado de México,Consumo,31631.29,15,0
+C00477,2026-11-30,Coahuila,Microcredito,31829.98,15,0
+C00478,2026-11-30,Baja California Sur,Microcredito,3485.46,0,0
+C00479,2026-11-30,Yucatán,Personal,16677.51,105,16677.51
+C00480,2026-11-30,Baja California,Microcredito,15217.14,0,0
+C00481,2026-11-30,Yucatán,Consumo,23277.02,0,0
+C00482,2026-11-30,Sinaloa,Personal,5946.92,0,0
+C00483,2026-11-30,Hidalgo,Personal,19647.96,0,0
+C00484,2026-11-30,Durango,Microcredito,38449.73,0,0
+C00485,2026-11-30,Aguascalientes,Consumo,21433.5,0,0
+C00486,2026-11-30,Puebla,Personal,24172.47,0,0
+C00487,2026-11-30,Guerrero,Personal,898.13,0,0
+C00488,2026-11-30,Campeche,Personal,17582.33,75,17582.33
+C00489,2026-11-30,Tamaulipas,Consumo,36193.97,0,0
+C00490,2026-11-30,Campeche,Personal,6740.32,0,0
+C00491,2026-11-30,Tamaulipas,Microcredito,4220.2,15,0
+C00492,2026-11-30,San Luis Potosí,Personal,9114.72,0,0
+C00493,2026-11-30,Baja California Sur,Microcredito,4892.64,0,0
+C00494,2026-11-30,Oaxaca,Personal,1737.44,0,0
+C00495,2026-11-30,Jalisco,Personal,13708.02,15,0
+C00496,2026-11-30,Colima,Consumo,9914.39,45,9914.39
+C00497,2026-11-30,Hidalgo,Consumo,11506.97,0,0
+C00498,2026-11-30,Baja California Sur,Consumo,15452.3,0,0
+C00499,2026-11-30,Jalisco,Personal,928.09,105,928.09
+C00500,2026-11-30,Tabasco,Personal,14960.21,0,0
+C00501,2026-11-30,Chihuahua,Microcredito,5719.0,0,0
+C00502,2026-11-30,Tabasco,Consumo,7020.17,0,0
+C00503,2026-11-30,Zacatecas,Personal,29423.49,0,0
+C00504,2026-11-30,Zacatecas,Microcredito,29140.97,0,0
+C00505,2026-11-30,Ciudad de México,Microcredito,6182.27,0,0
+C00506,2026-11-30,Yucatán,Consumo,14615.03,0,0
+C00507,2026-11-30,Sonora,Personal,12619.16,0,0
+C00508,2026-11-30,Puebla,Consumo,7248.38,0,0
+C00509,2026-11-30,Querétaro,Consumo,1912.16,105,1912.16
+C00510,2026-11-30,Campeche,Microcredito,3321.17,75,3321.17
+C00511,2026-11-30,Tabasco,Personal,5589.19,0,0
+C00512,2026-11-30,Guanajuato,Consumo,5686.4,105,5686.4
+C00513,2026-11-30,Campeche,Consumo,3182.65,0,0
+C00514,2026-11-30,Guerrero,Personal,21215.73,0,0
+C00515,2026-11-30,Tamaulipas,Microcredito,7008.12,15,0
+C00516,2026-11-30,Quintana Roo,Microcredito,9438.98,0,0
+C00517,2026-11-30,Sinaloa,Microcredito,19755.78,0,0
+C00518,2026-11-30,Colima,Microcredito,25080.21,15,0
+C00519,2026-11-30,Puebla,Microcredito,8480.13,15,0
+C00520,2026-11-30,Tlaxcala,Consumo,17464.37,0,0
+C00521,2026-11-30,Quintana Roo,Personal,9692.83,0,0
+C00522,2026-11-30,Nayarit,Consumo,17639.87,0,0
+C00523,2026-11-30,Sinaloa,Consumo,9605.36,45,9605.36
+C00524,2026-11-30,Guanajuato,Consumo,8324.74,0,0
+C00525,2026-11-30,Oaxaca,Consumo,15250.97,0,0
+C00526,2026-11-30,Guanajuato,Microcredito,1146.45,0,0
+C00527,2026-11-30,Chihuahua,Consumo,14072.58,0,0
+C00528,2026-11-30,Nuevo León,Consumo,16490.24,45,16490.24
+C00529,2026-11-30,San Luis Potosí,Microcredito,1767.55,0,0
+C00530,2026-11-30,Colima,Consumo,4839.69,45,4839.69
+C00531,2026-11-30,Querétaro,Personal,32046.94,45,32046.94
+C00532,2026-11-30,Sonora,Consumo,8409.54,75,8409.54
+C00533,2026-11-30,Tabasco,Consumo,15796.72,0,0
+C00534,2026-11-30,Baja California,Microcredito,25716.55,0,0
+C00535,2026-11-30,Estado de México,Personal,17249.14,75,17249.14
+C00536,2026-11-30,Campeche,Personal,27874.73,0,0
+C00537,2026-11-30,Yucatán,Personal,580.77,15,0
+C00538,2026-11-30,Tamaulipas,Microcredito,3419.49,0,0
+C00539,2026-11-30,Morelos,Personal,14114.6,45,14114.6
+C00540,2026-11-30,Baja California,Microcredito,2509.08,0,0
+C00541,2026-11-30,Chihuahua,Personal,21646.73,15,0
+C00542,2026-11-30,Campeche,Personal,1513.31,0,0
+C00543,2026-11-30,Baja California,Consumo,11168.46,15,0
+C00544,2026-11-30,Sinaloa,Personal,15238.5,15,0
+C00545,2026-11-30,Veracruz,Microcredito,2407.15,0,0
+C00546,2026-11-30,Oaxaca,Personal,15322.96,0,0
+C00547,2026-11-30,Puebla,Microcredito,22920.36,0,0
+C00548,2026-11-30,Morelos,Microcredito,4001.11,105,4001.11
+C00549,2026-11-30,Guerrero,Microcredito,2518.83,0,0
+C00550,2026-11-30,Zacatecas,Personal,44716.15,0,0
+C00551,2026-11-30,Campeche,Microcredito,46626.43,15,0
+C00552,2026-11-30,Tlaxcala,Personal,8258.22,0,0
+C00553,2026-11-30,Veracruz,Personal,4051.5,15,0
+C00554,2026-11-30,Quintana Roo,Microcredito,18247.69,0,0
+C00555,2026-11-30,Baja California Sur,Consumo,45576.38,45,45576.38
+C00556,2026-11-30,Tabasco,Microcredito,21618.17,15,0
+C00557,2026-11-30,Campeche,Microcredito,35446.41,0,0
+C00558,2026-11-30,Veracruz,Personal,53755.08,105,53755.08
+C00559,2026-11-30,San Luis Potosí,Microcredito,18692.86,15,0
+C00560,2026-11-30,Puebla,Microcredito,15310.83,75,15310.83
+C00561,2026-11-30,Chihuahua,Personal,20002.32,0,0
+C00562,2026-11-30,Michoacán,Microcredito,35354.45,0,0
+C00563,2026-11-30,Quintana Roo,Microcredito,7092.73,0,0
+C00564,2026-11-30,Ciudad de México,Consumo,13927.63,0,0
+C00565,2026-11-30,Yucatán,Microcredito,4425.45,0,0
+C00566,2026-11-30,Ciudad de México,Microcredito,5411.75,0,0
+C00567,2026-11-30,Tamaulipas,Personal,1623.43,75,1623.43
+C00568,2026-11-30,Ciudad de México,Personal,14029.26,15,0
+C00569,2026-11-30,Guerrero,Personal,24030.63,0,0
+C00570,2026-11-30,Jalisco,Personal,13925.51,75,13925.51
+C00571,2026-11-30,Michoacán,Consumo,14161.96,0,0
+C00572,2026-11-30,Morelos,Microcredito,23424.05,0,0
+C00573,2026-11-30,Querétaro,Personal,7758.68,0,0
+C00574,2026-11-30,Aguascalientes,Personal,41441.3,0,0
+C00575,2026-11-30,Puebla,Personal,20738.37,0,0
+C00576,2026-11-30,Guanajuato,Personal,36055.15,75,36055.15
+C00577,2026-11-30,Chiapas,Consumo,24927.03,0,0
+C00578,2026-11-30,San Luis Potosí,Personal,2031.55,0,0
+C00579,2026-11-30,Guanajuato,Consumo,29689.74,0,0
+C00580,2026-11-30,Zacatecas,Personal,21609.45,0,0
+C00581,2026-11-30,Chiapas,Microcredito,1383.16,0,0
+C00582,2026-11-30,Hidalgo,Consumo,28172.56,15,0
+C00583,2026-11-30,Ciudad de México,Consumo,1121.35,45,1121.35
+C00584,2026-11-30,Yucatán,Personal,13940.68,0,0
+C00585,2026-11-30,Campeche,Personal,5725.57,75,5725.57
+C00586,2026-11-30,Aguascalientes,Microcredito,15580.18,0,0
+C00587,2026-11-30,Sonora,Personal,5038.56,0,0
+C00588,2026-11-30,Guerrero,Personal,24853.61,0,0
+C00589,2026-11-30,Ciudad de México,Microcredito,9709.78,75,9709.78
+C00590,2026-11-30,Coahuila,Microcredito,32605.23,0,0
+C00591,2026-11-30,Jalisco,Personal,7588.29,15,0
+C00592,2026-11-30,Chihuahua,Consumo,29147.08,0,0
+C00593,2026-11-30,Coahuila,Consumo,18250.68,0,0
+C00594,2026-11-30,Durango,Microcredito,12270.82,15,0
+C00595,2026-11-30,Baja California,Consumo,11884.74,0,0
+C00596,2026-11-30,Nayarit,Personal,17032.84,0,0
+C00597,2026-11-30,Hidalgo,Personal,6614.14,0,0
+C00598,2026-11-30,Coahuila,Consumo,3894.16,45,3894.16
+C00599,2026-11-30,Guanajuato,Personal,1954.87,0,0
+C00600,2026-11-30,Chiapas,Consumo,15882.76,0,0
+C00601,2026-11-30,Michoacán,Microcredito,2672.54,0,0
+C00602,2026-11-30,Guanajuato,Personal,25652.0,0,0
+C00603,2026-11-30,Morelos,Personal,16738.31,0,0
+C00604,2026-11-30,Chihuahua,Personal,4713.41,0,0
+C00605,2026-11-30,Colima,Microcredito,578.98,0,0
+C00606,2026-11-30,Quintana Roo,Microcredito,11982.07,0,0
+C00607,2026-11-30,Tamaulipas,Microcredito,33979.3,0,0
+C00608,2026-11-30,Baja California,Microcredito,11352.07,0,0
+C00609,2026-11-30,Nayarit,Personal,16602.1,0,0
+C00610,2026-11-30,Sinaloa,Microcredito,10706.85,0,0
+C00611,2026-11-30,Nuevo León,Microcredito,2635.99,0,0
+C00612,2026-11-30,Morelos,Personal,12158.92,0,0
+C00613,2026-11-30,San Luis Potosí,Consumo,13276.78,75,13276.78
+C00614,2026-11-30,San Luis Potosí,Consumo,15710.61,0,0
+C00615,2026-11-30,Puebla,Personal,9862.56,0,0
+C00616,2026-11-30,Quintana Roo,Microcredito,1462.82,105,1462.82
+C00617,2026-11-30,Puebla,Microcredito,22228.73,0,0
+C00618,2026-11-30,Tlaxcala,Personal,33418.47,0,0
+C00619,2026-11-30,Chiapas,Microcredito,26585.75,0,0
+C00620,2026-11-30,Durango,Microcredito,2499.81,0,0
+C00621,2026-11-30,Chihuahua,Microcredito,21147.6,0,0
+C00622,2026-11-30,Colima,Consumo,14341.53,0,0
+C00623,2026-11-30,Morelos,Consumo,27818.89,0,0
+C00624,2026-11-30,Jalisco,Microcredito,3418.58,0,0
+C00625,2026-11-30,Tamaulipas,Microcredito,27165.72,105,27165.72
+C00626,2026-11-30,Jalisco,Personal,15654.9,45,15654.9
+C00627,2026-11-30,Sonora,Consumo,32998.68,0,0
+C00628,2026-11-30,Tlaxcala,Personal,14098.74,0,0
+C00629,2026-11-30,Campeche,Consumo,11747.07,15,0
+C00630,2026-11-30,Yucatán,Microcredito,24993.9,105,24993.9
+C00631,2026-11-30,Baja California,Consumo,8624.64,15,0
+C00632,2026-11-30,Puebla,Microcredito,23496.67,15,0
+C00633,2026-11-30,Campeche,Personal,14926.06,15,0
+C00634,2026-11-30,Ciudad de México,Consumo,23381.84,0,0
+C00635,2026-11-30,Baja California Sur,Microcredito,22854.59,15,0
+C00636,2026-11-30,Nuevo León,Personal,7488.94,15,0
+C00637,2026-11-30,Sonora,Microcredito,26423.02,0,0
+C00638,2026-11-30,Michoacán,Microcredito,15339.38,0,0
+C00639,2026-11-30,Tlaxcala,Personal,2088.62,0,0
+C00640,2026-11-30,Veracruz,Personal,48588.0,0,0
+C00641,2026-11-30,Nayarit,Consumo,887.89,75,887.89
+C00642,2026-11-30,Campeche,Consumo,15668.03,0,0
+C00643,2026-11-30,Sinaloa,Consumo,7411.36,0,0
+C00644,2026-11-30,Hidalgo,Microcredito,20881.01,0,0
+C00645,2026-11-30,Puebla,Microcredito,8693.43,0,0
+C00646,2026-11-30,Estado de México,Microcredito,30610.66,0,0
+C00647,2026-11-30,Chiapas,Consumo,9649.7,15,0
+C00648,2026-11-30,Durango,Microcredito,37737.06,0,0
+C00649,2026-11-30,Estado de México,Consumo,11408.43,0,0
+C00650,2026-11-30,Aguascalientes,Personal,2111.98,0,0
+C00651,2026-11-30,Estado de México,Microcredito,19403.98,0,0
+C00652,2026-11-30,Baja California,Consumo,30775.93,0,0
+C00653,2026-11-30,Nayarit,Microcredito,20569.99,45,20569.99
+C00654,2026-11-30,Campeche,Microcredito,32483.37,0,0
+C00655,2026-11-30,Chiapas,Personal,12608.27,0,0
+C00656,2026-11-30,Baja California Sur,Consumo,29383.35,15,0
+C00657,2026-11-30,Durango,Personal,22237.33,0,0
+C00658,2026-11-30,Baja California Sur,Microcredito,20579.23,0,0
+C00659,2026-11-30,Tamaulipas,Personal,9352.38,45,9352.38
+C00660,2026-11-30,Guanajuato,Consumo,598.63,0,0
+C00661,2026-11-30,Nuevo León,Consumo,2885.87,45,2885.87
+C00662,2026-11-30,Quintana Roo,Personal,31285.84,15,0
+C00663,2026-11-30,Tlaxcala,Personal,4228.48,0,0
+C00664,2026-11-30,Veracruz,Microcredito,11351.35,0,0
+C00665,2026-11-30,Jalisco,Microcredito,14746.55,0,0
+C00666,2026-11-30,Campeche,Consumo,28277.89,0,0
+C00667,2026-11-30,Quintana Roo,Consumo,3423.09,75,3423.09
+C00668,2026-11-30,Tabasco,Microcredito,10990.65,0,0
+C00669,2026-11-30,Durango,Consumo,3049.19,0,0
+C00670,2026-11-30,Nayarit,Consumo,36576.12,0,0
+C00671,2026-11-30,Campeche,Consumo,5402.16,45,5402.16
+C00672,2026-11-30,Estado de México,Consumo,1494.52,75,1494.52
+C00673,2026-11-30,Jalisco,Personal,48027.72,0,0
+C00674,2026-11-30,Ciudad de México,Consumo,20300.45,75,20300.45
+C00675,2026-11-30,Hidalgo,Personal,20463.38,0,0
+C00676,2026-11-30,Nuevo León,Personal,8891.33,0,0
+C00677,2026-11-30,Nuevo León,Personal,36890.56,0,0
+C00678,2026-11-30,Zacatecas,Consumo,18600.13,15,0
+C00679,2026-11-30,Campeche,Personal,14343.37,15,0
+C00680,2026-11-30,Tlaxcala,Microcredito,38061.06,0,0
+C00681,2026-11-30,Chihuahua,Consumo,14917.62,0,0
+C00682,2026-11-30,Jalisco,Personal,48403.28,15,0
+C00683,2026-11-30,San Luis Potosí,Consumo,39845.68,0,0
+C00684,2026-11-30,Oaxaca,Personal,31865.25,15,0
+C00685,2026-11-30,Chihuahua,Microcredito,4828.44,0,0
+C00686,2026-11-30,Puebla,Consumo,14404.3,0,0
+C00687,2026-11-30,Yucatán,Consumo,14593.52,45,14593.52
+C00688,2026-11-30,Hidalgo,Microcredito,15714.92,15,0
+C00689,2026-11-30,Durango,Consumo,545.5,0,0
+C00690,2026-11-30,Chihuahua,Personal,7197.31,45,7197.31
+C00691,2026-11-30,Sonora,Personal,11914.63,75,11914.63
+C00692,2026-11-30,Estado de México,Consumo,7926.51,75,7926.51
+C00693,2026-11-30,Nuevo León,Personal,4797.6,0,0
+C00694,2026-11-30,Puebla,Consumo,7522.83,15,0
+C00695,2026-11-30,Hidalgo,Microcredito,7398.55,0,0
+C00696,2026-11-30,Morelos,Microcredito,4047.24,45,4047.24
+C00697,2026-11-30,Campeche,Consumo,7645.85,0,0
+C00698,2026-11-30,Yucatán,Personal,24260.16,0,0
+C00699,2026-11-30,Nuevo León,Personal,43269.37,45,43269.37
+C00700,2026-11-30,Campeche,Microcredito,29597.56,0,0
+C00701,2026-11-30,Veracruz,Consumo,3662.17,0,0
+C00702,2026-11-30,Durango,Microcredito,3012.64,0,0
+C00703,2026-11-30,Sinaloa,Personal,6521.79,0,0
+C00704,2026-11-30,Baja California Sur,Personal,7491.85,0,0
+C00705,2026-11-30,Durango,Personal,25256.0,0,0
+C00706,2026-11-30,Ciudad de México,Consumo,5463.36,0,0
+C00707,2026-11-30,Zacatecas,Consumo,3647.72,15,0
+C00708,2026-11-30,Tlaxcala,Personal,43369.93,0,0
+C00709,2026-11-30,Tabasco,Personal,1167.63,0,0
+C00710,2026-11-30,Veracruz,Microcredito,12885.43,15,0
+C00711,2026-11-30,Ciudad de México,Personal,21628.64,0,0
+C00712,2026-11-30,Quintana Roo,Consumo,27369.51,0,0
+C00713,2026-11-30,San Luis Potosí,Personal,9964.91,0,0
+C00714,2026-11-30,Tamaulipas,Microcredito,22910.02,0,0
+C00715,2026-11-30,Tlaxcala,Personal,5515.78,15,0
+C00716,2026-11-30,Campeche,Consumo,10863.91,75,10863.91
+C00717,2026-11-30,Estado de México,Personal,4984.64,75,4984.64
+C00718,2026-11-30,Colima,Personal,4352.96,75,4352.96
+C00719,2026-11-30,Jalisco,Microcredito,11696.3,0,0
+C00720,2026-11-30,Campeche,Microcredito,36286.43,0,0
+C00721,2026-11-30,Michoacán,Personal,10543.62,0,0
+C00722,2026-11-30,Veracruz,Consumo,47380.15,0,0
+C00723,2026-11-30,Tlaxcala,Personal,7461.49,75,7461.49
+C00724,2026-11-30,Querétaro,Consumo,8999.79,0,0
+C00725,2026-11-30,Tabasco,Consumo,6211.14,0,0
+C00726,2026-11-30,Nuevo León,Personal,21442.4,0,0
+C00727,2026-11-30,Nuevo León,Consumo,5314.97,0,0
+C00728,2026-11-30,Tamaulipas,Microcredito,26848.84,0,0
+C00729,2026-11-30,Zacatecas,Personal,10838.43,45,10838.43
+C00730,2026-11-30,Veracruz,Consumo,14577.63,15,0
+C00731,2026-11-30,Hidalgo,Consumo,4370.22,0,0
+C00732,2026-11-30,Jalisco,Microcredito,1217.23,0,0
+C00733,2026-11-30,Jalisco,Microcredito,11993.81,15,0
+C00734,2026-11-30,Baja California Sur,Personal,3191.13,0,0
+C00735,2026-11-30,Nuevo León,Consumo,1580.65,105,1580.65
+C00736,2026-11-30,Nayarit,Personal,41396.97,0,0
+C00737,2026-11-30,Sinaloa,Consumo,6590.67,45,6590.67
+C00738,2026-11-30,Nuevo León,Consumo,23338.26,45,23338.26
+C00739,2026-11-30,Ciudad de México,Microcredito,23579.71,0,0
+C00740,2026-11-30,Tamaulipas,Microcredito,21549.89,0,0
+C00741,2026-11-30,Guanajuato,Personal,10912.4,75,10912.4
+C00742,2026-11-30,Colima,Personal,20467.41,45,20467.41
+C00743,2026-11-30,Ciudad de México,Microcredito,2074.1,0,0
+C00744,2026-11-30,Sonora,Consumo,36498.0,0,0
+C00745,2026-11-30,Guerrero,Microcredito,4706.74,0,0
+C00746,2026-11-30,Ciudad de México,Personal,11269.57,105,11269.57
+C00747,2026-11-30,Jalisco,Personal,22267.96,0,0
+C00748,2026-11-30,Coahuila,Consumo,32401.34,0,0
+C00749,2026-11-30,Sinaloa,Personal,14265.46,0,0
+C00750,2026-11-30,Nayarit,Microcredito,7672.9,0,0
+C00751,2026-11-30,Chiapas,Microcredito,1092.16,0,0
+C00752,2026-11-30,Guerrero,Microcredito,5348.9,45,5348.9
+C00753,2026-11-30,Chiapas,Microcredito,19931.47,0,0
+C00754,2026-11-30,Morelos,Consumo,17509.86,105,17509.86
+C00755,2026-11-30,Sinaloa,Consumo,2116.31,0,0
+C00756,2026-11-30,Tlaxcala,Microcredito,28635.31,105,28635.31
+C00757,2026-11-30,Estado de México,Personal,34051.44,75,34051.44
+C00758,2026-11-30,Guerrero,Consumo,5253.45,0,0
+C00759,2026-11-30,Tamaulipas,Personal,2809.17,0,0
+C00760,2026-11-30,Querétaro,Personal,2134.66,0,0
+C00761,2026-11-30,Morelos,Consumo,39127.24,0,0
+C00762,2026-11-30,San Luis Potosí,Personal,25313.46,0,0
+C00763,2026-11-30,Veracruz,Personal,6966.83,75,6966.83
+C00764,2026-11-30,San Luis Potosí,Consumo,12667.02,0,0
+C00765,2026-11-30,Chihuahua,Consumo,16064.68,0,0
+C00766,2026-11-30,Querétaro,Personal,18589.78,0,0
+C00767,2026-11-30,Jalisco,Personal,15863.63,0,0
+C00768,2026-11-30,Sonora,Personal,7716.09,0,0
+C00769,2026-11-30,Hidalgo,Microcredito,12081.7,45,12081.7
+C00770,2026-11-30,Chihuahua,Personal,1826.91,45,1826.91
+C00771,2026-11-30,Aguascalientes,Microcredito,14135.55,45,14135.55
+C00772,2026-11-30,Coahuila,Microcredito,235.63,0,0
+C00773,2026-11-30,Chiapas,Microcredito,5950.67,0,0
+C00774,2026-11-30,Nayarit,Microcredito,2646.75,75,2646.75
+C00775,2026-11-30,Nayarit,Microcredito,20744.23,105,20744.23
+C00776,2026-11-30,Puebla,Personal,48599.0,75,48599.0
+C00777,2026-11-30,Baja California,Personal,22648.21,0,0
+C00778,2026-11-30,Morelos,Personal,2392.92,0,0
+C00779,2026-11-30,Tlaxcala,Consumo,10629.88,45,10629.88
+C00780,2026-11-30,Chihuahua,Personal,17407.1,75,17407.1
+C00781,2026-11-30,Campeche,Microcredito,6193.74,0,0
+C00782,2026-11-30,Oaxaca,Personal,37907.19,0,0
+C00783,2026-11-30,Puebla,Personal,2614.99,0,0
+C00784,2026-11-30,Puebla,Microcredito,44174.79,0,0
+C00785,2026-11-30,Campeche,Microcredito,47744.41,0,0
+C00786,2026-11-30,Guanajuato,Personal,27331.17,0,0
+C00787,2026-11-30,Baja California Sur,Consumo,569.24,0,0
+C00788,2026-11-30,Aguascalientes,Consumo,17849.48,75,17849.48
+C00789,2026-11-30,Nayarit,Consumo,12664.66,15,0
+C00790,2026-11-30,Morelos,Microcredito,26643.24,0,0
+C00791,2026-11-30,Sinaloa,Personal,21255.37,0,0
+C00792,2026-11-30,Querétaro,Consumo,5518.87,0,0
+C00793,2026-11-30,Coahuila,Microcredito,8882.16,0,0
+C00794,2026-11-30,Tlaxcala,Personal,22950.18,105,22950.18
+C00795,2026-11-30,Guanajuato,Personal,7915.05,15,0
+C00796,2026-11-30,Quintana Roo,Personal,6311.91,0,0
+C00797,2026-11-30,Coahuila,Microcredito,1910.45,0,0
+C00798,2026-11-30,Guerrero,Consumo,9894.56,45,9894.56
+C00799,2026-11-30,Estado de México,Microcredito,2164.22,0,0
+C00800,2026-11-30,Chiapas,Microcredito,37335.0,0,0
+C00801,2026-11-30,Jalisco,Consumo,28664.5,0,0
+C00802,2026-11-30,Baja California Sur,Personal,9598.0,75,9598.0
+C00803,2026-11-30,Nuevo León,Microcredito,14606.15,0,0
+C00804,2026-11-30,Ciudad de México,Personal,13770.66,75,13770.66
+C00805,2026-11-30,Tamaulipas,Personal,20954.26,0,0
+C00806,2026-11-30,Chiapas,Personal,40293.21,0,0
+C00807,2026-11-30,Campeche,Consumo,20990.43,45,20990.43
+C00808,2026-11-30,Tabasco,Consumo,1937.89,75,1937.89
+C00809,2026-11-30,Sinaloa,Personal,324.1,0,0
+C00810,2026-11-30,Baja California Sur,Personal,25211.93,0,0
+C00811,2026-11-30,Querétaro,Consumo,16148.49,0,0
+C00812,2026-11-30,Sinaloa,Consumo,4269.06,0,0
+C00813,2026-11-30,Hidalgo,Personal,27682.77,0,0
+C00814,2026-11-30,Sinaloa,Personal,30956.28,0,0
+C00815,2026-11-30,Tamaulipas,Personal,21045.78,15,0
+C00816,2026-11-30,Veracruz,Consumo,2846.82,0,0
+C00817,2026-11-30,San Luis Potosí,Consumo,39789.91,45,39789.91
+C00818,2026-11-30,Baja California Sur,Personal,22133.5,0,0
+C00819,2026-11-30,Zacatecas,Microcredito,14563.87,0,0
+C00820,2026-11-30,Campeche,Personal,19841.04,15,0
+C00821,2026-11-30,Jalisco,Microcredito,10168.49,45,10168.49
+C00822,2026-11-30,Hidalgo,Microcredito,1943.76,45,1943.76
+C00823,2026-11-30,Baja California,Microcredito,2789.92,0,0
+C00824,2026-11-30,Chiapas,Microcredito,12779.13,0,0
+C00825,2026-11-30,Zacatecas,Microcredito,7135.55,75,7135.55
+C00826,2026-11-30,Ciudad de México,Consumo,32419.64,75,32419.64
+C00827,2026-11-30,Guanajuato,Microcredito,15930.67,15,0
+C00828,2026-11-30,Nuevo León,Personal,980.75,75,980.75
+C00829,2026-11-30,Veracruz,Microcredito,21920.84,0,0
+C00830,2026-11-30,Sonora,Microcredito,33496.65,15,0
+C00831,2026-11-30,Colima,Personal,34008.15,0,0
+C00832,2026-11-30,Guerrero,Personal,57553.75,0,0
+C00833,2026-11-30,Ciudad de México,Personal,28855.1,0,0
+C00834,2026-11-30,Aguascalientes,Microcredito,9633.96,105,9633.96
+C00835,2026-11-30,Chihuahua,Microcredito,20811.92,0,0
+C00836,2026-11-30,Baja California Sur,Personal,5902.6,105,5902.6
+C00837,2026-11-30,Veracruz,Microcredito,3184.9,45,3184.9
+C00838,2026-11-30,Chiapas,Consumo,20732.42,75,20732.42
+C00839,2026-11-30,Durango,Microcredito,8372.03,15,0
+C00840,2026-11-30,Querétaro,Consumo,2878.88,0,0
+C00841,2026-11-30,Puebla,Personal,17909.12,0,0
+C00842,2026-11-30,Nayarit,Personal,44293.55,0,0
+C00843,2026-11-30,Michoacán,Personal,20486.87,0,0
+C00844,2026-11-30,Durango,Consumo,41493.15,0,0
+C00845,2026-11-30,Coahuila,Personal,4458.61,0,0
+C00846,2026-11-30,Guanajuato,Personal,12809.55,45,12809.55
+C00847,2026-11-30,Tlaxcala,Consumo,48629.89,75,48629.89
+C00848,2026-11-30,Tabasco,Personal,56346.75,0,0
+C00849,2026-11-30,Zacatecas,Consumo,3719.52,0,0
+C00850,2026-11-30,Baja California Sur,Microcredito,13590.96,0,0
+C00851,2026-11-30,Zacatecas,Personal,26348.1,0,0
+C00852,2026-11-30,Morelos,Personal,7690.06,0,0
+C00853,2026-11-30,Querétaro,Personal,19012.14,45,19012.14
+C00854,2026-11-30,Tlaxcala,Personal,8738.83,0,0
+C00855,2026-11-30,Michoacán,Personal,30437.63,105,30437.63
+C00856,2026-11-30,Campeche,Consumo,24506.02,0,0
+C00857,2026-11-30,Baja California,Personal,17053.18,0,0
+C00858,2026-11-30,Baja California Sur,Consumo,7573.86,0,0
+C00859,2026-11-30,Michoacán,Consumo,47189.52,0,0
+C00860,2026-11-30,Puebla,Microcredito,36295.13,0,0
+C00861,2026-11-30,Chihuahua,Personal,17212.75,15,0
+C00862,2026-11-30,Querétaro,Personal,6621.02,0,0
+C00863,2026-11-30,Sonora,Microcredito,35767.13,0,0
+C00864,2026-11-30,Veracruz,Personal,24767.73,75,24767.73
+C00865,2026-11-30,Morelos,Consumo,10278.86,15,0
+C00866,2026-11-30,Campeche,Microcredito,5716.96,45,5716.96
+C00867,2026-11-30,Chiapas,Microcredito,19487.21,75,19487.21
+C00868,2026-11-30,Coahuila,Microcredito,48715.26,45,48715.26
+C00869,2026-11-30,San Luis Potosí,Consumo,5297.69,0,0
+C00870,2026-11-30,Guanajuato,Microcredito,7383.74,0,0
+C00871,2026-11-30,Chiapas,Microcredito,30055.4,0,0
+C00872,2026-11-30,Quintana Roo,Personal,2725.66,0,0
+C00873,2026-11-30,Tamaulipas,Consumo,6740.67,0,0
+C00874,2026-11-30,Oaxaca,Consumo,1258.79,0,0
+C00875,2026-11-30,Coahuila,Microcredito,5188.61,0,0
+C00876,2026-11-30,Chihuahua,Consumo,1696.89,75,1696.89
+C00877,2026-11-30,Morelos,Microcredito,24089.67,0,0
+C00878,2026-11-30,Baja California Sur,Personal,10920.13,15,0
+C00879,2026-11-30,Sinaloa,Consumo,42308.97,0,0
+C00880,2026-11-30,Nayarit,Consumo,16416.91,15,0
+C00881,2026-11-30,Oaxaca,Personal,28792.56,0,0
+C00882,2026-11-30,Veracruz,Personal,16314.0,45,16314.0
+C00883,2026-11-30,Guerrero,Microcredito,14139.2,15,0
+C00884,2026-11-30,Michoacán,Personal,13035.9,75,13035.9
+C00885,2026-11-30,Tlaxcala,Microcredito,40852.52,0,0
+C00886,2026-11-30,Estado de México,Consumo,9191.96,0,0
+C00887,2026-11-30,Querétaro,Microcredito,20513.7,45,20513.7
+C00888,2026-11-30,Nuevo León,Consumo,2673.59,0,0
+C00889,2026-11-30,Tabasco,Microcredito,10352.51,105,10352.51
+C00890,2026-11-30,Aguascalientes,Consumo,32878.76,45,32878.76
+C00891,2026-11-30,Hidalgo,Consumo,35910.19,105,35910.19
+C00892,2026-11-30,Campeche,Personal,52203.11,45,52203.11
+C00893,2026-11-30,Baja California,Consumo,29495.12,0,0
+C00894,2026-11-30,Guanajuato,Personal,12893.2,0,0
+C00895,2026-11-30,Michoacán,Consumo,13645.16,0,0
+C00896,2026-11-30,Sinaloa,Consumo,5644.14,0,0
+C00897,2026-11-30,Oaxaca,Consumo,11637.3,15,0
+C00898,2026-11-30,Querétaro,Microcredito,11861.06,0,0
+C00899,2026-11-30,Oaxaca,Microcredito,7459.57,0,0
+C00900,2026-11-30,Ciudad de México,Microcredito,47114.61,0,0
+C00901,2026-11-30,Tabasco,Consumo,24430.89,105,24430.89
+C00902,2026-11-30,Morelos,Personal,34701.04,0,0
+C00903,2026-11-30,Querétaro,Microcredito,3421.73,105,3421.73
+C00904,2026-11-30,Veracruz,Consumo,16011.02,0,0
+C00905,2026-11-30,Chihuahua,Microcredito,14163.78,0,0
+C00906,2026-11-30,Ciudad de México,Consumo,36818.25,15,0
+C00907,2026-11-30,Ciudad de México,Microcredito,27018.13,45,27018.13
+C00908,2026-11-30,Nayarit,Microcredito,3159.99,0,0
+C00909,2026-11-30,Durango,Personal,15754.51,0,0
+C00910,2026-11-30,Tabasco,Personal,3546.21,0,0
+C00911,2026-11-30,Durango,Consumo,321.24,0,0
+C00912,2026-11-30,Tabasco,Microcredito,13738.75,75,13738.75
+C00913,2026-11-30,Chiapas,Consumo,39601.21,15,0
+C00914,2026-11-30,Coahuila,Microcredito,17963.67,0,0
+C00915,2026-11-30,Yucatán,Microcredito,3605.77,105,3605.77
+C00916,2026-11-30,Campeche,Personal,30183.48,0,0
+C00917,2026-11-30,Veracruz,Consumo,8669.12,45,8669.12
+C00918,2026-11-30,Michoacán,Personal,2310.56,15,0
+C00919,2026-11-30,Michoacán,Consumo,19866.54,105,19866.54
+C00920,2026-11-30,Guanajuato,Personal,21644.4,0,0
+C00921,2026-11-30,Zacatecas,Consumo,11703.88,0,0
+C00922,2026-11-30,Oaxaca,Microcredito,13960.48,15,0
+C00923,2026-11-30,Coahuila,Personal,25885.28,15,0
+C00924,2026-11-30,Guerrero,Microcredito,4719.96,0,0
+C00925,2026-11-30,Hidalgo,Microcredito,34468.51,0,0
+C00926,2026-11-30,Durango,Consumo,17714.66,0,0
+C00927,2026-11-30,Hidalgo,Personal,5142.15,0,0
+C00928,2026-11-30,Sinaloa,Consumo,1994.87,0,0
+C00929,2026-11-30,Puebla,Personal,34270.8,0,0
+C00930,2026-11-30,Yucatán,Microcredito,8051.62,0,0
+C00931,2026-11-30,Morelos,Personal,1465.99,15,0
+C00932,2026-11-30,Durango,Consumo,6287.09,15,0
+C00933,2026-11-30,Guerrero,Microcredito,21700.29,75,21700.29
+C00934,2026-11-30,Sonora,Personal,3112.04,0,0
+C00935,2026-11-30,Puebla,Consumo,22597.79,0,0
+C00936,2026-11-30,Michoacán,Personal,11929.21,75,11929.21
+C00937,2026-11-30,Yucatán,Microcredito,904.95,0,0
+C00938,2026-11-30,Guanajuato,Consumo,16564.88,0,0
+C00939,2026-11-30,Aguascalientes,Microcredito,38714.15,15,0
+C00940,2026-11-30,Baja California Sur,Consumo,3105.66,0,0
+C00941,2026-11-30,Tlaxcala,Personal,21973.03,45,21973.03
+C00942,2026-11-30,Chiapas,Microcredito,5736.49,0,0
+C00943,2026-11-30,Durango,Microcredito,10545.08,105,10545.08
+C00944,2026-11-30,Veracruz,Personal,15710.41,0,0
+C00945,2026-11-30,Tlaxcala,Consumo,9989.5,105,9989.5
+C00946,2026-11-30,Quintana Roo,Personal,12854.39,0,0
+C00947,2026-11-30,Zacatecas,Microcredito,16648.7,0,0
+C00948,2026-11-30,Hidalgo,Consumo,6377.01,75,6377.01
+C00949,2026-11-30,Aguascalientes,Consumo,12033.78,0,0
+C00950,2026-11-30,Tabasco,Microcredito,5553.51,0,0
+C00951,2026-11-30,Chiapas,Microcredito,9751.3,0,0
+C00952,2026-11-30,Baja California Sur,Consumo,3992.89,0,0
+C00953,2026-11-30,San Luis Potosí,Personal,5453.48,0,0
+C00954,2026-11-30,Campeche,Personal,22176.63,45,22176.63
+C00955,2026-11-30,Ciudad de México,Microcredito,39265.3,45,39265.3
+C00956,2026-11-30,Sinaloa,Microcredito,8042.67,0,0
+C00957,2026-11-30,Quintana Roo,Personal,34501.77,0,0
+C00958,2026-11-30,Aguascalientes,Microcredito,5306.23,0,0
+C00959,2026-11-30,Yucatán,Microcredito,13408.04,0,0
+C00960,2026-11-30,Nayarit,Microcredito,32142.21,0,0
+C00961,2026-11-30,Chihuahua,Consumo,48756.13,0,0
+C00962,2026-11-30,Chiapas,Consumo,1767.32,0,0
+C00963,2026-11-30,Tlaxcala,Microcredito,30875.18,0,0
+C00964,2026-11-30,Yucatán,Personal,5469.05,15,0
+C00965,2026-11-30,Chihuahua,Personal,937.5,105,937.5
+C00966,2026-11-30,Morelos,Microcredito,35308.2,45,35308.2
+C00967,2026-11-30,Quintana Roo,Personal,12424.8,15,0
+C00968,2026-11-30,Yucatán,Consumo,11664.74,75,11664.74
+C00969,2026-11-30,Aguascalientes,Microcredito,33498.92,0,0
+C00970,2026-11-30,Ciudad de México,Consumo,25915.54,105,25915.54
+C00971,2026-11-30,Veracruz,Consumo,36229.03,0,0
+C00972,2026-11-30,Ciudad de México,Microcredito,6477.94,75,6477.94
+C00973,2026-11-30,Durango,Microcredito,31592.59,45,31592.59
+C00974,2026-11-30,Sonora,Personal,17922.02,0,0
+C00975,2026-11-30,San Luis Potosí,Personal,9870.91,0,0
+C00976,2026-11-30,Aguascalientes,Personal,37421.14,45,37421.14
+C00977,2026-11-30,Baja California,Consumo,10971.16,0,0
+C00978,2026-11-30,Chiapas,Consumo,27410.91,15,0
+C00979,2026-11-30,Chiapas,Microcredito,5040.34,105,5040.34
+C00980,2026-11-30,Tabasco,Microcredito,18234.98,0,0
+C00981,2026-11-30,Baja California,Personal,10229.33,0,0
+C00982,2026-11-30,Jalisco,Consumo,1240.51,0,0
+C00983,2026-11-30,Yucatán,Personal,5884.97,0,0
+C00984,2026-11-30,Querétaro,Microcredito,20545.06,0,0
+C00985,2026-11-30,Baja California,Consumo,8294.12,0,0
+C00986,2026-11-30,Morelos,Consumo,7425.44,0,0
+C00987,2026-11-30,Nuevo León,Microcredito,18423.6,45,18423.6
+C00988,2026-11-30,Baja California Sur,Consumo,23349.32,0,0
+C00989,2026-11-30,Yucatán,Personal,16177.67,0,0
+C00990,2026-11-30,San Luis Potosí,Consumo,36297.25,0,0
+C00991,2026-11-30,Chihuahua,Consumo,5726.86,45,5726.86
+C00992,2026-11-30,Hidalgo,Personal,25802.78,0,0
+C00993,2026-11-30,Sinaloa,Personal,30394.68,0,0
+C00994,2026-11-30,Estado de México,Microcredito,3229.02,0,0
+C00995,2026-11-30,Durango,Consumo,5817.47,0,0
+C00996,2026-11-30,Morelos,Personal,12980.5,0,0
+C00997,2026-11-30,Aguascalientes,Microcredito,17260.29,15,0
+C00998,2026-11-30,Baja California Sur,Personal,12730.61,0,0
+C00999,2026-11-30,Zacatecas,Consumo,10379.06,0,0
+C01000,2026-11-30,Guerrero,Consumo,6755.52,45,6755.52
+C01001,2026-11-30,Zacatecas,Consumo,19395.11,0,0
+C01002,2026-11-30,Coahuila,Microcredito,12269.98,0,0
+C01003,2026-11-30,Colima,Consumo,11011.69,0,0
+C01004,2026-11-30,Jalisco,Consumo,1951.85,0,0
+C01005,2026-11-30,Querétaro,Personal,30875.5,0,0
+C01006,2026-11-30,Sonora,Personal,35521.91,0,0
+C01007,2026-11-30,Sonora,Microcredito,47946.13,0,0
+C01008,2026-11-30,Guerrero,Consumo,38206.85,0,0
+C01009,2026-11-30,Baja California,Microcredito,33754.8,45,33754.8
+C01010,2026-11-30,Jalisco,Microcredito,6006.6,45,6006.6
+C01011,2026-11-30,Yucatán,Microcredito,5744.95,0,0
+C01012,2026-11-30,Oaxaca,Consumo,8784.26,0,0
+C01013,2026-11-30,Querétaro,Consumo,8681.37,0,0
+C01014,2026-11-30,Ciudad de México,Microcredito,17526.8,0,0
+C01015,2026-11-30,Zacatecas,Consumo,18628.3,75,18628.3
+C01016,2026-11-30,Zacatecas,Personal,26398.49,0,0
+C01017,2026-11-30,Hidalgo,Personal,10785.65,0,0
+C01018,2026-11-30,Tamaulipas,Microcredito,13612.73,75,13612.73
+C01019,2026-11-30,San Luis Potosí,Personal,9619.73,0,0
+C01020,2026-11-30,Estado de México,Microcredito,13700.7,0,0
+C01021,2026-11-30,Nuevo León,Consumo,9856.15,105,9856.15
+C01022,2026-11-30,Tlaxcala,Consumo,19976.67,75,19976.67
+C01023,2026-11-30,Estado de México,Personal,2224.8,45,2224.8
+C01024,2026-11-30,Chiapas,Consumo,25005.04,45,25005.04
+C01025,2026-11-30,Sonora,Microcredito,27561.43,75,27561.43
+C01026,2026-11-30,Baja California Sur,Consumo,43578.77,75,43578.77
+C01027,2026-11-30,Sinaloa,Personal,36251.34,0,0
+C01028,2026-11-30,Colima,Consumo,10101.6,0,0
+C01029,2026-11-30,Aguascalientes,Consumo,2629.03,0,0
+C01030,2026-11-30,Tamaulipas,Consumo,1551.89,15,0
+C01031,2026-11-30,Aguascalientes,Personal,25422.83,0,0
+C01032,2026-11-30,Tlaxcala,Personal,7912.64,0,0
+C01033,2026-11-30,Yucatán,Microcredito,13877.96,0,0
+C01034,2026-11-30,Baja California Sur,Consumo,7876.62,0,0
+C01035,2026-11-30,Sonora,Consumo,25689.35,45,25689.35
+C01036,2026-11-30,Quintana Roo,Personal,9629.53,105,9629.53
+C01037,2026-11-30,Durango,Personal,28826.56,15,0
+C01038,2026-11-30,Baja California,Consumo,9649.76,75,9649.76
+C01039,2026-11-30,Yucatán,Personal,9928.42,15,0
+C01040,2026-11-30,Baja California,Microcredito,19390.4,45,19390.4
+C01041,2026-11-30,Nayarit,Personal,57560.22,75,57560.22
+C01042,2026-11-30,Jalisco,Consumo,6124.79,0,0
+C01043,2026-11-30,Sonora,Personal,12415.17,45,12415.17
+C01044,2026-11-30,Baja California Sur,Consumo,15843.26,0,0
+C01045,2026-11-30,Durango,Microcredito,8505.11,105,8505.11
+C01046,2026-11-30,Puebla,Personal,19389.95,105,19389.95
+C01047,2026-11-30,Hidalgo,Microcredito,3379.45,0,0
+C01048,2026-11-30,Sinaloa,Personal,8147.44,0,0
+C01049,2026-11-30,Guanajuato,Personal,14458.76,45,14458.76
+C01050,2026-11-30,Michoacán,Microcredito,9600.76,0,0
+C01051,2026-11-30,San Luis Potosí,Personal,7031.22,0,0
+C01052,2026-11-30,Durango,Personal,18744.51,0,0
+C01053,2026-11-30,Chiapas,Personal,19637.05,15,0
+C01054,2026-11-30,Baja California Sur,Personal,13370.16,0,0
+C01055,2026-11-30,Colima,Personal,8653.69,0,0
+C01056,2026-11-30,Jalisco,Microcredito,12531.75,0,0
+C01057,2026-11-30,Sinaloa,Personal,15217.48,0,0
+C01058,2026-11-30,Tlaxcala,Microcredito,1609.8,0,0
+C01059,2026-11-30,Querétaro,Personal,11213.68,0,0
+C01060,2026-11-30,Nayarit,Personal,2182.09,0,0
+C01061,2026-11-30,Veracruz,Personal,13256.23,0,0
+C01062,2026-11-30,Aguascalientes,Personal,11813.54,0,0
+C01063,2026-11-30,San Luis Potosí,Personal,15066.6,15,0
+C01064,2026-11-30,Baja California Sur,Microcredito,20603.74,75,20603.74
+C01065,2026-11-30,Tabasco,Personal,8714.48,0,0
+C01066,2026-11-30,Ciudad de México,Microcredito,8870.42,0,0
+C01067,2026-11-30,Morelos,Consumo,43521.77,75,43521.77
+C01068,2026-11-30,Nayarit,Microcredito,19823.33,0,0
+C01069,2026-11-30,Sonora,Microcredito,2887.15,105,2887.15
+C01070,2026-11-30,Sonora,Microcredito,16227.27,105,16227.27
+C01071,2026-11-30,Nuevo León,Consumo,12267.99,15,0
+C01072,2026-11-30,Yucatán,Consumo,3875.8,15,0
+C01073,2026-11-30,Nayarit,Microcredito,11536.66,0,0
+C01074,2026-11-30,Tlaxcala,Personal,12852.17,45,12852.17
+C01075,2026-11-30,Nuevo León,Personal,328.35,0,0
+C01076,2026-11-30,Querétaro,Microcredito,1429.36,45,1429.36
+C01077,2026-11-30,Oaxaca,Microcredito,9102.03,75,9102.03
+C01078,2026-11-30,Baja California Sur,Consumo,4253.74,15,0
+C01079,2026-11-30,San Luis Potosí,Microcredito,6084.41,75,6084.41
+C01080,2026-11-30,Baja California Sur,Microcredito,3304.03,15,0
+C01081,2026-11-30,Chiapas,Consumo,8711.28,0,0
+C01082,2026-11-30,Guanajuato,Personal,15979.31,0,0
+C01083,2026-11-30,Sinaloa,Microcredito,51262.06,0,0
+C01084,2026-11-30,Colima,Personal,5190.1,45,5190.1
+C01085,2026-11-30,Morelos,Personal,4633.13,105,4633.13
+C01086,2026-11-30,Sinaloa,Personal,2144.56,15,0
+C01087,2026-11-30,Nayarit,Microcredito,7150.77,0,0
+C01088,2026-11-30,Jalisco,Microcredito,3243.11,0,0
+C01089,2026-11-30,Colima,Personal,14559.83,0,0
+C01090,2026-11-30,Nuevo León,Microcredito,23032.08,15,0
+C01091,2026-11-30,Guerrero,Personal,22312.52,75,22312.52
+C01092,2026-11-30,Coahuila,Personal,4947.91,45,4947.91
+C01093,2026-11-30,Tlaxcala,Consumo,10295.1,0,0
+C01094,2026-11-30,Colima,Personal,2597.87,15,0
+C01095,2026-11-30,Nuevo León,Consumo,7235.07,0,0
+C01096,2026-11-30,Zacatecas,Microcredito,6530.97,75,6530.97
+C01097,2026-11-30,Quintana Roo,Consumo,1790.23,15,0
+C01098,2026-11-30,Jalisco,Microcredito,9140.92,15,0
+C01099,2026-11-30,Yucatán,Microcredito,21132.56,0,0
+C01100,2026-11-30,Tlaxcala,Consumo,24997.85,0,0
+C01101,2026-11-30,Morelos,Personal,17089.95,0,0
+C01102,2026-11-30,Hidalgo,Microcredito,18111.81,0,0
+C01103,2026-11-30,Guanajuato,Consumo,32737.48,75,32737.48
+C01104,2026-11-30,Quintana Roo,Microcredito,10322.83,0,0
+C01105,2026-11-30,Chiapas,Consumo,3261.97,45,3261.97
+C01106,2026-11-30,Quintana Roo,Microcredito,11907.93,0,0
+C01107,2026-11-30,Michoacán,Personal,7307.09,0,0
+C01108,2026-11-30,Nuevo León,Microcredito,24658.04,45,24658.04
+C01109,2026-11-30,Querétaro,Consumo,56491.2,0,0
+C01110,2026-11-30,Coahuila,Consumo,17950.4,0,0
+C01111,2026-11-30,Hidalgo,Microcredito,54401.03,0,0
+C01112,2026-11-30,Veracruz,Consumo,3035.15,0,0
+C01113,2026-11-30,Tamaulipas,Personal,18808.64,0,0
+C01114,2026-11-30,Morelos,Microcredito,28275.51,0,0
+C01115,2026-11-30,Tamaulipas,Consumo,10370.82,0,0
+C01116,2026-11-30,Hidalgo,Consumo,11651.83,15,0
+C01117,2026-11-30,Tlaxcala,Consumo,17810.67,0,0
+C01118,2026-11-30,Morelos,Consumo,29334.9,0,0
+C01119,2026-11-30,Hidalgo,Personal,1544.52,105,1544.52
+C01120,2026-11-30,Baja California Sur,Microcredito,6455.14,0,0
+C01121,2026-11-30,Ciudad de México,Consumo,1893.23,0,0
+C01122,2026-11-30,Nuevo León,Consumo,7676.68,15,0
+C01123,2026-11-30,Oaxaca,Personal,4352.98,0,0
+C01124,2026-11-30,Oaxaca,Personal,35136.84,15,0
+C01125,2026-11-30,Tabasco,Consumo,6532.16,105,6532.16
+C01126,2026-11-30,Estado de México,Personal,16955.55,45,16955.55
+C01127,2026-11-30,Coahuila,Microcredito,15357.06,15,0
+C01128,2026-11-30,Aguascalientes,Personal,5477.32,0,0
+C01129,2026-11-30,Chihuahua,Consumo,4877.2,0,0
+C01130,2026-11-30,Jalisco,Microcredito,1425.45,0,0
+C01131,2026-11-30,Veracruz,Microcredito,4377.77,0,0
+C01132,2026-11-30,Sinaloa,Personal,5772.09,0,0
+C01133,2026-11-30,Querétaro,Microcredito,28109.91,75,28109.91
+C01134,2026-11-30,Puebla,Personal,1570.38,0,0
+C01135,2026-11-30,Quintana Roo,Personal,10625.35,75,10625.35
+C01136,2026-11-30,Yucatán,Consumo,21226.42,0,0
+C01137,2026-11-30,Jalisco,Personal,48096.57,0,0
+C01138,2026-11-30,Colima,Microcredito,16428.31,15,0
+C01139,2026-11-30,Guanajuato,Personal,10835.75,0,0
+C01140,2026-11-30,Chihuahua,Consumo,19701.13,45,19701.13
+C01141,2026-11-30,Tamaulipas,Personal,9185.02,0,0
+C01142,2026-11-30,Sinaloa,Consumo,3615.4,15,0
+C01143,2026-11-30,Colima,Consumo,40540.82,45,40540.82
+C01144,2026-11-30,Quintana Roo,Microcredito,976.29,45,976.29
+C01145,2026-11-30,Ciudad de México,Personal,57005.28,0,0
+C01146,2026-11-30,Guanajuato,Microcredito,35077.62,0,0
+C01147,2026-11-30,Chiapas,Personal,14608.28,75,14608.28
+C01148,2026-11-30,Ciudad de México,Microcredito,29496.13,0,0
+C01149,2026-11-30,San Luis Potosí,Consumo,9099.5,15,0
+C01150,2026-11-30,Estado de México,Microcredito,13968.18,0,0
+C01151,2026-11-30,Sonora,Microcredito,28895.59,0,0
+C01152,2026-11-30,Puebla,Consumo,3438.03,0,0
+C01153,2026-11-30,Tabasco,Consumo,4465.18,0,0
+C01154,2026-11-30,Quintana Roo,Consumo,17798.8,0,0
+C01155,2026-11-30,Durango,Microcredito,20003.66,15,0
+C01156,2026-11-30,Baja California Sur,Microcredito,42125.15,105,42125.15
+C01157,2026-11-30,San Luis Potosí,Consumo,6597.34,0,0
+C01158,2026-11-30,Puebla,Consumo,8757.16,15,0
+C01159,2026-11-30,Coahuila,Microcredito,16252.33,0,0
+C01160,2026-11-30,San Luis Potosí,Consumo,44518.57,0,0
+C01161,2026-11-30,Michoacán,Microcredito,3231.32,0,0
+C01162,2026-11-30,Tamaulipas,Consumo,6920.11,0,0
+C01163,2026-11-30,Quintana Roo,Microcredito,7488.79,0,0
+C01164,2026-11-30,Aguascalientes,Microcredito,25438.59,75,25438.59
+C01165,2026-11-30,Guerrero,Personal,49770.83,0,0
+C01166,2026-11-30,Tlaxcala,Consumo,13764.57,0,0
+C01167,2026-11-30,Nuevo León,Consumo,16341.33,0,0
+C01168,2026-11-30,Yucatán,Consumo,2579.2,0,0
+C01169,2026-11-30,Durango,Consumo,2189.04,0,0
+C01170,2026-11-30,Baja California,Microcredito,36561.41,0,0
+C01171,2026-11-30,Sonora,Consumo,10159.66,0,0
+C01172,2026-11-30,San Luis Potosí,Microcredito,5679.26,15,0
+C01173,2026-11-30,Michoacán,Personal,4654.25,0,0
+C01174,2026-11-30,Tlaxcala,Microcredito,8644.65,0,0
+C01175,2026-11-30,Nayarit,Personal,8813.3,0,0
+C01176,2026-11-30,Jalisco,Microcredito,2855.11,0,0
+C01177,2026-11-30,Baja California,Personal,428.78,0,0
+C01178,2026-11-30,Querétaro,Personal,25988.2,45,25988.2
+C01179,2026-11-30,Puebla,Microcredito,1079.09,15,0
+C01180,2026-11-30,Querétaro,Microcredito,3061.64,15,0
+C01181,2026-11-30,Coahuila,Personal,4615.05,0,0
+C01182,2026-11-30,Tabasco,Microcredito,15416.24,45,15416.24
+C01183,2026-11-30,Chihuahua,Personal,13722.53,0,0
+C01184,2026-11-30,Puebla,Microcredito,11244.45,0,0
+C01185,2026-11-30,Guanajuato,Microcredito,4976.38,0,0
+C01186,2026-11-30,Quintana Roo,Consumo,8920.87,0,0
+C01187,2026-11-30,Morelos,Microcredito,3801.17,0,0
+C01188,2026-11-30,Baja California,Consumo,20880.47,75,20880.47
+C01189,2026-11-30,Puebla,Personal,1746.92,75,1746.92
+C01190,2026-11-30,Oaxaca,Consumo,5411.95,15,0
+C01191,2026-11-30,Campeche,Personal,8989.88,105,8989.88
+C01192,2026-11-30,Aguascalientes,Microcredito,9512.97,0,0
+C01193,2026-11-30,Aguascalientes,Consumo,8021.62,0,0
+C01194,2026-11-30,Baja California Sur,Personal,44169.43,105,44169.43
+C01195,2026-11-30,Durango,Consumo,10886.03,45,10886.03
+C01196,2026-11-30,Zacatecas,Personal,8341.54,0,0
+C01197,2026-11-30,Baja California,Consumo,9629.85,0,0
+C01198,2026-11-30,Yucatán,Microcredito,8240.67,105,8240.67
+C01199,2026-11-30,Yucatán,Microcredito,13135.64,0,0
+C01200,2026-11-30,Durango,Consumo,37134.8,0,0
+C01201,2026-11-30,Aguascalientes,Personal,13905.31,0,0
+C01202,2026-11-30,Nuevo León,Personal,18553.85,75,18553.85
+C01203,2026-11-30,Sinaloa,Consumo,10428.55,0,0
+C01204,2026-11-30,Michoacán,Microcredito,15190.13,15,0
+C01205,2026-11-30,Oaxaca,Personal,28297.25,75,28297.25
+C01206,2026-11-30,Tamaulipas,Microcredito,32850.1,0,0
+C01207,2026-11-30,Sinaloa,Consumo,1052.48,0,0
+C01208,2026-11-30,Tabasco,Microcredito,13407.09,0,0
+C01209,2026-11-30,Guanajuato,Microcredito,1417.0,15,0
+C01210,2026-11-30,Baja California,Microcredito,1677.86,0,0
+C01211,2026-11-30,Chiapas,Consumo,5378.7,0,0
+C01212,2026-11-30,Sinaloa,Consumo,8822.97,0,0
+C01213,2026-11-30,Oaxaca,Microcredito,1870.81,0,0
+C01214,2026-11-30,Michoacán,Microcredito,5138.86,0,0
+C01215,2026-11-30,Baja California,Microcredito,39614.96,45,39614.96
+C01216,2026-11-30,Baja California Sur,Personal,18267.98,0,0
+C01217,2026-11-30,Guanajuato,Personal,15015.73,0,0
+C01218,2026-11-30,Jalisco,Consumo,4563.25,105,4563.25
+C01219,2026-11-30,Durango,Personal,41333.64,0,0
+C01220,2026-11-30,Guerrero,Personal,2468.61,0,0
+C01221,2026-11-30,Morelos,Microcredito,19095.12,0,0
+C01222,2026-11-30,Yucatán,Personal,35673.52,0,0
+C01223,2026-11-30,Estado de México,Microcredito,1898.26,45,1898.26
+C01224,2026-11-30,Veracruz,Consumo,24593.1,0,0
+C01225,2026-11-30,Sonora,Microcredito,3446.64,0,0
+C01226,2026-11-30,San Luis Potosí,Personal,52628.04,0,0
+C01227,2026-11-30,Durango,Personal,37000.82,0,0
+C01228,2026-11-30,Tlaxcala,Personal,9379.51,15,0
+C01229,2026-11-30,Baja California,Consumo,18372.95,105,18372.95
+C01230,2026-11-30,Aguascalientes,Consumo,7031.78,75,7031.78
+C01231,2026-11-30,Veracruz,Consumo,20266.73,0,0
+C01232,2026-11-30,Morelos,Microcredito,17923.86,75,17923.86
+C01233,2026-11-30,Puebla,Microcredito,5029.41,0,0
+C01234,2026-11-30,Ciudad de México,Consumo,21124.81,105,21124.81
+C01235,2026-11-30,Michoacán,Microcredito,12509.14,0,0
+C01236,2026-11-30,Oaxaca,Personal,23728.37,0,0
+C01237,2026-11-30,Chiapas,Personal,4712.27,0,0
+C01238,2026-11-30,Campeche,Consumo,34347.41,75,34347.41
+C01239,2026-11-30,Campeche,Personal,11968.5,45,11968.5
+C01240,2026-11-30,Campeche,Personal,18663.46,15,0
+C01241,2026-11-30,Puebla,Consumo,14906.14,0,0
+C01242,2026-11-30,Coahuila,Microcredito,8130.49,0,0
+C01243,2026-11-30,Puebla,Personal,11018.66,105,11018.66
+C01244,2026-11-30,Baja California,Microcredito,7451.7,0,0
+C01245,2026-11-30,Yucatán,Microcredito,11325.36,15,0
+C01246,2026-11-30,Colima,Microcredito,1152.08,105,1152.08
+C01247,2026-11-30,Oaxaca,Personal,42628.36,45,42628.36
+C01248,2026-11-30,Coahuila,Personal,25319.98,15,0
+C01249,2026-11-30,Jalisco,Microcredito,5354.17,0,0
+C01250,2026-11-30,Campeche,Consumo,11970.76,0,0
+C01251,2026-11-30,Jalisco,Personal,19929.81,0,0
+C01252,2026-11-30,Colima,Consumo,7211.96,15,0
+C01253,2026-11-30,Guanajuato,Consumo,22046.21,75,22046.21
+C01254,2026-11-30,Veracruz,Microcredito,10715.92,45,10715.92
+C01255,2026-11-30,Aguascalientes,Personal,16098.81,0,0
+C01256,2026-11-30,Tlaxcala,Microcredito,43210.68,0,0
+C01257,2026-11-30,Zacatecas,Microcredito,14268.78,0,0
+C01258,2026-11-30,Morelos,Microcredito,4121.32,45,4121.32
+C01259,2026-11-30,Estado de México,Consumo,29731.89,0,0
+C01260,2026-11-30,Durango,Personal,40984.81,0,0
+C01261,2026-11-30,Oaxaca,Personal,9861.24,105,9861.24
+C01262,2026-11-30,Coahuila,Microcredito,7491.15,0,0
+C01263,2026-11-30,Coahuila,Consumo,44288.16,45,44288.16
+C01264,2026-11-30,Nuevo León,Personal,12442.59,0,0
+C01265,2026-11-30,Coahuila,Consumo,14716.27,0,0
+C01266,2026-11-30,Campeche,Personal,6397.63,0,0
+C01267,2026-11-30,Tlaxcala,Microcredito,24791.83,0,0
+C01268,2026-11-30,Campeche,Consumo,1099.34,75,1099.34
+C01269,2026-11-30,Quintana Roo,Personal,31420.32,0,0
+C01270,2026-11-30,Oaxaca,Microcredito,25832.28,105,25832.28
+C01271,2026-11-30,Guanajuato,Personal,2308.17,0,0
+C01272,2026-11-30,Jalisco,Consumo,40641.08,45,40641.08
+C01273,2026-11-30,Durango,Personal,12685.98,15,0
+C01274,2026-11-30,Yucatán,Microcredito,5038.58,0,0
+C01275,2026-11-30,Chiapas,Consumo,24425.64,0,0
+C01276,2026-11-30,Oaxaca,Personal,11111.0,75,11111.0
+C01277,2026-11-30,Michoacán,Microcredito,6188.52,0,0
+C01278,2026-11-30,Estado de México,Microcredito,2103.17,0,0
+C01279,2026-11-30,Baja California Sur,Consumo,10639.32,105,10639.32
+C01280,2026-11-30,Morelos,Personal,2813.37,0,0
+C01281,2026-11-30,Yucatán,Personal,7703.69,45,7703.69
+C01282,2026-11-30,Michoacán,Microcredito,21041.21,0,0
+C01283,2026-11-30,Puebla,Personal,46399.99,0,0
+C01284,2026-11-30,Coahuila,Microcredito,5842.15,45,5842.15
+C01285,2026-11-30,Durango,Microcredito,2199.16,0,0
+C01286,2026-11-30,Tlaxcala,Personal,1026.14,75,1026.14
+C01287,2026-11-30,Baja California Sur,Microcredito,39461.2,15,0
+C01288,2026-11-30,Chihuahua,Personal,4017.92,75,4017.92
+C01289,2026-11-30,Coahuila,Consumo,21187.91,45,21187.91
+C01290,2026-11-30,Campeche,Consumo,16802.6,0,0
+C01291,2026-11-30,Zacatecas,Personal,16754.09,0,0
+C01292,2026-11-30,Querétaro,Personal,6341.9,45,6341.9
+C01293,2026-11-30,Nuevo León,Microcredito,3817.4,0,0
+C01294,2026-11-30,Campeche,Personal,21373.05,0,0
+C01295,2026-11-30,Chihuahua,Microcredito,6639.45,0,0
+C01296,2026-11-30,Tabasco,Personal,24743.43,105,24743.43
+C01297,2026-11-30,Hidalgo,Microcredito,24935.94,45,24935.94
+C01298,2026-11-30,Nuevo León,Personal,5011.9,15,0
+C01299,2026-11-30,Guerrero,Personal,18842.38,0,0
+C01300,2026-11-30,Guanajuato,Microcredito,21977.77,15,0
+C01301,2026-11-30,Ciudad de México,Consumo,41247.59,0,0
+C01302,2026-11-30,Nayarit,Microcredito,17359.28,105,17359.28
+C01303,2026-11-30,Baja California Sur,Consumo,6364.64,0,0
+C01304,2026-11-30,Quintana Roo,Consumo,29083.96,0,0
+C01305,2026-11-30,Nuevo León,Consumo,42202.88,0,0
+C01306,2026-11-30,Zacatecas,Microcredito,33389.48,15,0
+C01307,2026-11-30,Campeche,Personal,26900.07,0,0
+C01308,2026-11-30,Veracruz,Microcredito,1780.47,105,1780.47
+C01309,2026-11-30,Tabasco,Consumo,42294.32,0,0
+C01310,2026-11-30,Campeche,Microcredito,51487.31,45,51487.31
+C01311,2026-11-30,Tlaxcala,Microcredito,727.89,0,0
+C01312,2026-11-30,Tabasco,Consumo,23775.99,15,0
+C01313,2026-11-30,Tabasco,Consumo,9018.38,45,9018.38
+C01314,2026-11-30,Oaxaca,Microcredito,25015.92,0,0
+C01315,2026-11-30,Morelos,Personal,6086.52,75,6086.52
+C01316,2026-11-30,San Luis Potosí,Personal,2057.81,75,2057.81
+C01317,2026-11-30,Aguascalientes,Consumo,10121.97,0,0
+C01318,2026-11-30,Durango,Microcredito,8486.44,105,8486.44
+C01319,2026-11-30,San Luis Potosí,Personal,8327.91,0,0
+C01320,2026-11-30,Morelos,Personal,15976.35,0,0
+C01321,2026-11-30,Tamaulipas,Personal,9770.56,15,0
+C01322,2026-11-30,Chihuahua,Consumo,27466.06,15,0
+C01323,2026-11-30,Hidalgo,Personal,20395.05,0,0
+C01324,2026-11-30,Guerrero,Personal,5090.9,105,5090.9
+C01325,2026-11-30,Tamaulipas,Consumo,2589.9,0,0
+C01326,2026-11-30,Aguascalientes,Personal,26795.32,0,0
+C01327,2026-11-30,Tamaulipas,Consumo,2724.81,15,0
+C01328,2026-11-30,Sonora,Microcredito,11727.92,105,11727.92
+C01329,2026-11-30,Guerrero,Consumo,23951.54,0,0
+C01330,2026-11-30,Tamaulipas,Consumo,1331.3,0,0
+C01331,2026-11-30,Campeche,Microcredito,7670.69,0,0
+C01332,2026-11-30,Michoacán,Personal,17397.51,0,0
+C01333,2026-11-30,Puebla,Consumo,12186.8,15,0
+C01334,2026-11-30,Tabasco,Microcredito,18640.31,75,18640.31
+C01335,2026-11-30,Coahuila,Consumo,4955.78,15,0
+C01336,2026-11-30,Nuevo León,Consumo,2086.16,0,0
+C01337,2026-11-30,Estado de México,Microcredito,12055.24,0,0
+C01338,2026-11-30,Ciudad de México,Personal,6639.45,105,6639.45
+C01339,2026-11-30,Sonora,Microcredito,8490.25,75,8490.25
+C01340,2026-11-30,Oaxaca,Consumo,1786.81,0,0
+C01341,2026-11-30,Zacatecas,Personal,6428.28,45,6428.28
+C01342,2026-11-30,Guerrero,Consumo,28624.59,0,0
+C01343,2026-11-30,Ciudad de México,Consumo,20859.1,0,0
+C01344,2026-11-30,Oaxaca,Consumo,31457.38,15,0
+C01345,2026-11-30,Tamaulipas,Microcredito,30136.67,0,0
+C01346,2026-11-30,Estado de México,Personal,715.42,15,0
+C01347,2026-11-30,Zacatecas,Microcredito,7360.87,0,0
+C01348,2026-11-30,Zacatecas,Consumo,25560.83,45,25560.83
+C01349,2026-11-30,Colima,Consumo,37958.81,45,37958.81
+C01350,2026-11-30,Sonora,Personal,4034.35,0,0
+C01351,2026-11-30,Sonora,Consumo,1490.34,0,0
+C01352,2026-11-30,Hidalgo,Consumo,19753.44,0,0
+C01353,2026-11-30,Campeche,Personal,5481.11,0,0
+C01354,2026-11-30,Veracruz,Consumo,30664.3,75,30664.3
+C01355,2026-11-30,Chiapas,Personal,13375.62,45,13375.62
+C01356,2026-11-30,Sonora,Consumo,32821.41,0,0
+C01357,2026-11-30,Querétaro,Microcredito,18244.0,0,0
+C01358,2026-11-30,Colima,Personal,16533.7,0,0
+C01359,2026-11-30,Colima,Consumo,1681.12,0,0
+C01360,2026-11-30,Tamaulipas,Consumo,4612.95,0,0
+C01361,2026-11-30,Nuevo León,Consumo,27391.46,15,0
+C01362,2026-11-30,Michoacán,Microcredito,3509.35,0,0
+C01363,2026-11-30,Michoacán,Microcredito,5548.33,45,5548.33
+C01364,2026-11-30,Baja California Sur,Microcredito,38622.39,0,0
+C01365,2026-11-30,Yucatán,Personal,6106.9,0,0
+C01366,2026-11-30,Ciudad de México,Personal,12956.52,45,12956.52
+C01367,2026-11-30,Oaxaca,Consumo,50317.27,75,50317.27
+C01368,2026-11-30,Durango,Microcredito,6124.78,0,0
+C01369,2026-11-30,Puebla,Consumo,19864.63,0,0
+C01370,2026-11-30,Baja California Sur,Microcredito,45794.05,45,45794.05
+C01371,2026-11-30,Hidalgo,Microcredito,8685.63,45,8685.63
+C01372,2026-11-30,Nayarit,Microcredito,19355.92,0,0
+C01373,2026-11-30,Quintana Roo,Personal,38793.2,0,0
+C01374,2026-11-30,Ciudad de México,Personal,31068.53,0,0
+C01375,2026-11-30,Zacatecas,Consumo,19644.62,45,19644.62
+C01376,2026-11-30,Jalisco,Consumo,33653.1,0,0
+C01377,2026-11-30,Baja California Sur,Microcredito,22148.35,0,0
+C01378,2026-11-30,Ciudad de México,Microcredito,9252.02,15,0
+C01379,2026-11-30,Chiapas,Microcredito,51734.41,0,0
+C01380,2026-11-30,Oaxaca,Consumo,6704.42,0,0
+C01381,2026-11-30,Tabasco,Microcredito,41482.82,0,0
+C01382,2026-11-30,Coahuila,Consumo,35957.38,0,0
+C01383,2026-11-30,Nayarit,Microcredito,5333.78,0,0
+C01384,2026-11-30,Quintana Roo,Microcredito,18849.61,0,0
+C01385,2026-11-30,Tabasco,Consumo,25728.84,0,0
+C01386,2026-11-30,Jalisco,Personal,4548.14,45,4548.14
+C01387,2026-11-30,Tamaulipas,Consumo,2502.56,15,0
+C01388,2026-11-30,Coahuila,Microcredito,12357.38,45,12357.38
+C01389,2026-11-30,Zacatecas,Consumo,20043.17,0,0
+C01390,2026-11-30,Morelos,Consumo,28076.91,15,0
+C01391,2026-11-30,Estado de México,Personal,24407.68,0,0
+C01392,2026-11-30,Sonora,Consumo,10013.1,0,0
+C01393,2026-11-30,Baja California,Consumo,5410.8,45,5410.8
+C01394,2026-11-30,Sinaloa,Consumo,9010.98,0,0
+C01395,2026-11-30,Querétaro,Consumo,16285.98,0,0
+C01396,2026-11-30,Campeche,Consumo,14413.57,0,0
+C01397,2026-11-30,Guanajuato,Microcredito,33165.83,15,0
+C01398,2026-11-30,Michoacán,Consumo,5722.73,0,0
+C01399,2026-11-30,Yucatán,Microcredito,749.41,45,749.41
+C01400,2026-11-30,Yucatán,Microcredito,15677.74,15,0
+C01401,2026-11-30,Quintana Roo,Personal,33712.07,0,0
+C01402,2026-11-30,Quintana Roo,Personal,36489.28,0,0
+C01403,2026-11-30,Oaxaca,Personal,39339.54,15,0
+C01404,2026-11-30,Yucatán,Personal,3548.1,15,0
+C01405,2026-11-30,Jalisco,Consumo,4073.54,0,0
+C01406,2026-11-30,Guerrero,Consumo,1266.07,0,0
+C01407,2026-11-30,Chihuahua,Microcredito,20560.43,15,0
+C01408,2026-11-30,Baja California,Microcredito,1347.46,0,0
+C01409,2026-11-30,Jalisco,Microcredito,37919.87,0,0
+C01410,2026-11-30,Morelos,Consumo,5660.34,0,0
+C01411,2026-11-30,Guanajuato,Personal,3332.8,0,0
+C01412,2026-11-30,Tamaulipas,Consumo,20087.99,0,0
+C01413,2026-11-30,Coahuila,Consumo,4825.89,0,0
+C01414,2026-11-30,Tamaulipas,Consumo,17213.44,0,0
+C01415,2026-11-30,Chihuahua,Microcredito,4488.41,105,4488.41
+C01416,2026-11-30,Baja California,Personal,37515.47,0,0
+C01417,2026-11-30,Michoacán,Consumo,12031.29,45,12031.29
+C01418,2026-11-30,Baja California Sur,Microcredito,14194.99,15,0
+C01419,2026-11-30,Tlaxcala,Personal,7196.56,0,0
+C01420,2026-11-30,Colima,Consumo,14765.36,45,14765.36
+C01421,2026-11-30,Zacatecas,Microcredito,37165.07,15,0
+C01422,2026-11-30,Oaxaca,Personal,47752.58,0,0
+C01423,2026-11-30,Guanajuato,Personal,36359.88,0,0
+C01424,2026-11-30,Michoacán,Microcredito,3639.19,105,3639.19
+C01425,2026-11-30,Ciudad de México,Personal,24645.21,0,0
+C01426,2026-11-30,Tamaulipas,Personal,7837.92,15,0
+C01427,2026-11-30,Hidalgo,Personal,5431.08,0,0
+C01428,2026-11-30,Veracruz,Consumo,4022.74,105,4022.74
+C01429,2026-11-30,Guerrero,Personal,38845.28,15,0
+C01430,2026-11-30,Sonora,Personal,26845.27,0,0
+C01431,2026-11-30,Nuevo León,Consumo,1879.05,0,0
+C01432,2026-11-30,Tamaulipas,Microcredito,29602.9,45,29602.9
+C01433,2026-11-30,Campeche,Microcredito,20562.96,0,0
+C01434,2026-11-30,Yucatán,Consumo,29950.73,0,0
+C01435,2026-11-30,Sonora,Consumo,5759.57,0,0
+C01436,2026-11-30,Zacatecas,Personal,24482.22,0,0
+C01437,2026-11-30,Chiapas,Personal,37523.1,15,0
+C01438,2026-11-30,Jalisco,Microcredito,43019.45,0,0
+C01439,2026-11-30,Tamaulipas,Consumo,34347.53,15,0
+C01440,2026-11-30,Colima,Microcredito,445.82,0,0
+C01441,2026-11-30,Guerrero,Microcredito,10842.47,45,10842.47
+C01442,2026-11-30,Coahuila,Microcredito,9419.83,0,0
+C01443,2026-11-30,Sonora,Personal,1017.17,0,0
+C01444,2026-11-30,Baja California Sur,Personal,2272.17,105,2272.17
+C01445,2026-11-30,San Luis Potosí,Microcredito,4432.16,0,0
+C01446,2026-11-30,Estado de México,Microcredito,38591.99,0,0
+C01447,2026-11-30,Chihuahua,Consumo,7423.23,0,0
+C01448,2026-11-30,Durango,Microcredito,16722.17,45,16722.17
+C01449,2026-11-30,Zacatecas,Microcredito,52025.46,0,0
+C01450,2026-11-30,Estado de México,Microcredito,48507.39,0,0
+C01451,2026-11-30,Oaxaca,Consumo,40991.46,105,40991.46
+C01452,2026-11-30,San Luis Potosí,Consumo,8769.93,0,0
+C01453,2026-11-30,Durango,Consumo,20590.25,0,0
+C01454,2026-11-30,Tabasco,Consumo,7763.35,45,7763.35
+C01455,2026-11-30,Sinaloa,Microcredito,28693.68,0,0
+C01456,2026-11-30,Zacatecas,Personal,4023.89,0,0
+C01457,2026-11-30,Michoacán,Personal,2770.49,0,0
+C01458,2026-11-30,Tamaulipas,Personal,15861.37,0,0
+C01459,2026-11-30,Yucatán,Consumo,5004.18,105,5004.18
+C01460,2026-11-30,San Luis Potosí,Consumo,50872.46,75,50872.46
+C01461,2026-11-30,Jalisco,Personal,27905.91,0,0
+C01462,2026-11-30,Tamaulipas,Microcredito,12190.33,0,0
+C01463,2026-11-30,Sinaloa,Personal,9839.56,0,0
+C01464,2026-11-30,Puebla,Personal,532.37,0,0
+C01465,2026-11-30,Baja California,Personal,23762.71,15,0
+C01466,2026-11-30,Estado de México,Consumo,17856.1,0,0
+C01467,2026-11-30,Morelos,Microcredito,27252.28,0,0
+C01468,2026-11-30,Guerrero,Consumo,48914.1,45,48914.1
+C01469,2026-11-30,Hidalgo,Personal,28094.51,75,28094.51
+C01470,2026-11-30,Hidalgo,Personal,19812.63,75,19812.63
+C01471,2026-11-30,Veracruz,Consumo,10030.27,0,0
+C01472,2026-11-30,Michoacán,Consumo,12437.6,0,0
+C01473,2026-11-30,Coahuila,Consumo,13918.7,45,13918.7
+C01474,2026-11-30,Tlaxcala,Consumo,24046.92,45,24046.92
+C01475,2026-11-30,Zacatecas,Microcredito,17857.56,0,0
+C01476,2026-11-30,Zacatecas,Personal,18933.53,0,0
+C01477,2026-11-30,Jalisco,Consumo,48202.54,0,0
+C01478,2026-11-30,Chihuahua,Microcredito,2182.73,105,2182.73
+C01479,2026-11-30,Campeche,Consumo,28322.38,0,0
+C01480,2026-11-30,Puebla,Consumo,28600.66,45,28600.66
+C01481,2026-11-30,Querétaro,Personal,6585.87,45,6585.87
+C01482,2026-11-30,Guerrero,Personal,19937.92,0,0
+C01483,2026-11-30,Quintana Roo,Consumo,17386.23,0,0
+C01484,2026-11-30,Durango,Microcredito,4364.69,15,0
+C01485,2026-11-30,Sinaloa,Personal,8378.25,0,0
+C01486,2026-11-30,Quintana Roo,Consumo,36849.77,105,36849.77
+C01487,2026-11-30,Nayarit,Microcredito,3589.37,105,3589.37
+C01488,2026-11-30,Puebla,Consumo,7643.9,0,0
+C01489,2026-11-30,Guanajuato,Personal,18151.6,0,0
+C01490,2026-11-30,Aguascalientes,Consumo,26808.63,15,0
+C01491,2026-11-30,Aguascalientes,Consumo,29010.85,0,0
+C01492,2026-11-30,Jalisco,Consumo,10786.51,15,0
+C01493,2026-11-30,Veracruz,Consumo,3684.46,0,0
+C01494,2026-11-30,Michoacán,Microcredito,9462.42,0,0
+C01495,2026-11-30,Aguascalientes,Microcredito,8515.83,75,8515.83
+C01496,2026-11-30,Aguascalientes,Microcredito,23161.99,0,0
+C01497,2026-11-30,San Luis Potosí,Personal,12629.4,0,0
+C01498,2026-11-30,Oaxaca,Personal,4592.3,0,0
+C01499,2026-11-30,Tabasco,Microcredito,19669.78,15,0
+C01500,2026-11-30,Hidalgo,Microcredito,24083.52,15,0
+C01501,2026-11-30,Nuevo León,Personal,41964.0,0,0
+C01502,2026-11-30,Quintana Roo,Consumo,6345.65,15,0
+C01503,2026-11-30,Estado de México,Microcredito,22349.12,0,0
+C01504,2026-11-30,Chihuahua,Personal,2677.57,45,2677.57
+C01505,2026-11-30,Campeche,Personal,8514.38,105,8514.38
+C01506,2026-11-30,Nayarit,Microcredito,13524.59,0,0
+C01507,2026-11-30,Coahuila,Consumo,1846.15,0,0
+C01508,2026-11-30,Veracruz,Personal,7966.58,75,7966.58
+C01509,2026-11-30,Baja California Sur,Personal,51487.15,45,51487.15
+C01510,2026-11-30,Nuevo León,Personal,29106.82,0,0
+C01511,2026-11-30,Veracruz,Consumo,28917.75,45,28917.75
+C01512,2026-11-30,Quintana Roo,Consumo,8326.93,0,0
+C01513,2026-11-30,Campeche,Personal,32905.89,0,0
+C01514,2026-11-30,Zacatecas,Microcredito,3030.8,45,3030.8
+C01515,2026-11-30,Baja California Sur,Consumo,10778.76,0,0
+C01516,2026-11-30,Morelos,Microcredito,473.19,0,0
+C01517,2026-11-30,Tlaxcala,Consumo,10576.87,45,10576.87
+C01518,2026-11-30,Nuevo León,Consumo,7887.83,0,0
+C01519,2026-11-30,Campeche,Personal,9075.85,15,0
+C01520,2026-11-30,Tamaulipas,Microcredito,45851.71,0,0
+C01521,2026-11-30,Hidalgo,Personal,15541.6,0,0
+C01522,2026-11-30,Yucatán,Consumo,3421.05,45,3421.05
+C01523,2026-11-30,Baja California Sur,Personal,19576.83,15,0
+C01524,2026-11-30,Aguascalientes,Consumo,7335.04,0,0
+C01525,2026-11-30,Nayarit,Personal,21747.64,0,0
+C01526,2026-11-30,Zacatecas,Personal,42846.18,0,0
+C01527,2026-11-30,Veracruz,Consumo,1218.72,15,0
+C01528,2026-11-30,Querétaro,Personal,15666.73,15,0
+C01529,2026-11-30,Veracruz,Personal,2747.7,0,0
+C01530,2026-11-30,Campeche,Personal,16493.19,0,0
+C01531,2026-11-30,Baja California Sur,Personal,10769.61,45,10769.61
+C01532,2026-11-30,Tamaulipas,Personal,8258.38,45,8258.38
+C01533,2026-11-30,Veracruz,Consumo,26252.9,15,0
+C01534,2026-11-30,Michoacán,Microcredito,10220.9,0,0
+C01535,2026-11-30,Baja California Sur,Personal,6973.37,0,0
+C01536,2026-11-30,Tlaxcala,Personal,15671.11,0,0
+C01537,2026-11-30,Veracruz,Personal,3711.18,45,3711.18
+C01538,2026-11-30,Quintana Roo,Personal,14830.21,0,0
+C01539,2026-11-30,Chiapas,Personal,40978.13,0,0
+C01540,2026-11-30,Yucatán,Consumo,2706.29,0,0
+C01541,2026-11-30,Durango,Microcredito,2982.59,15,0
+C01542,2026-11-30,Nayarit,Personal,12072.85,0,0
+C01543,2026-11-30,Estado de México,Consumo,5877.44,0,0
+C01544,2026-11-30,San Luis Potosí,Consumo,3809.6,0,0
+C01545,2026-11-30,Aguascalientes,Microcredito,8377.81,15,0
+C01546,2026-11-30,Campeche,Personal,12013.09,0,0
+C01547,2026-11-30,Quintana Roo,Personal,9012.97,0,0
+C01548,2026-11-30,Estado de México,Personal,2109.45,45,2109.45
+C01549,2026-11-30,Campeche,Personal,13890.74,0,0
+C01550,2026-11-30,Hidalgo,Consumo,3518.54,0,0
+C01551,2026-11-30,Colima,Microcredito,1668.26,15,0
+C01552,2026-11-30,Michoacán,Consumo,18420.77,0,0
+C01553,2026-11-30,Quintana Roo,Microcredito,8878.64,0,0
+C01554,2026-11-30,Hidalgo,Consumo,20562.75,0,0
+C01555,2026-11-30,Estado de México,Microcredito,3052.92,75,3052.92
+C01556,2026-11-30,San Luis Potosí,Consumo,51891.71,0,0
+C01557,2026-11-30,Morelos,Consumo,1368.08,105,1368.08
+C01558,2026-11-30,Zacatecas,Personal,19419.52,0,0
+C01559,2026-11-30,Quintana Roo,Microcredito,15558.3,0,0
+C01560,2026-11-30,Sonora,Microcredito,14006.12,0,0
+C01561,2026-11-30,San Luis Potosí,Consumo,26364.37,0,0
+C01562,2026-11-30,Yucatán,Personal,1700.09,0,0
+C01563,2026-11-30,Sinaloa,Microcredito,9246.91,0,0
+C01564,2026-11-30,Sonora,Personal,41159.08,0,0
+C01565,2026-11-30,Colima,Consumo,21083.88,0,0
+C01566,2026-11-30,Jalisco,Consumo,9273.53,45,9273.53
+C01567,2026-11-30,Nayarit,Consumo,17921.68,45,17921.68
+C01568,2026-11-30,Querétaro,Microcredito,5953.4,0,0
+C01569,2026-11-30,Chiapas,Personal,17160.72,0,0
+C01570,2026-11-30,Nayarit,Consumo,25468.24,105,25468.24
+C01571,2026-11-30,Sonora,Personal,10535.41,15,0
+C01572,2026-11-30,Ciudad de México,Personal,27039.42,15,0
+C01573,2026-11-30,Tabasco,Consumo,1483.46,15,0
+C01574,2026-11-30,Quintana Roo,Consumo,12850.22,45,12850.22
+C01575,2026-11-30,Guanajuato,Personal,11087.81,0,0
+C01576,2026-11-30,Ciudad de México,Consumo,32217.58,0,0
+C01577,2026-11-30,Durango,Consumo,6871.53,45,6871.53
+C01578,2026-11-30,Veracruz,Consumo,11358.44,0,0
+C01579,2026-11-30,Baja California,Personal,26008.92,75,26008.92
+C01580,2026-11-30,Guerrero,Consumo,20086.02,15,0
+C01581,2026-11-30,Veracruz,Personal,4539.8,75,4539.8
+C01582,2026-11-30,Jalisco,Personal,1913.47,0,0
+C01583,2026-11-30,Puebla,Microcredito,23100.63,0,0
+C01584,2026-11-30,Oaxaca,Consumo,46294.12,15,0
+C01585,2026-11-30,Guanajuato,Personal,4999.22,0,0
+C01586,2026-11-30,Baja California Sur,Consumo,23811.28,0,0
+C01587,2026-11-30,Sinaloa,Microcredito,3196.38,0,0
+C01588,2026-11-30,Chiapas,Consumo,6784.24,45,6784.24
+C01589,2026-11-30,Tabasco,Personal,2602.87,0,0
+C01590,2026-11-30,Aguascalientes,Personal,17922.6,0,0
+C01591,2026-11-30,Nuevo León,Consumo,3417.56,0,0
+C01592,2026-11-30,Chihuahua,Microcredito,15822.1,45,15822.1
+C01593,2026-11-30,Oaxaca,Microcredito,8534.26,0,0
+C01594,2026-11-30,Sinaloa,Personal,15910.75,0,0
+C01595,2026-11-30,Tamaulipas,Consumo,10129.43,105,10129.43
+C01596,2026-11-30,Nayarit,Consumo,29350.41,45,29350.41
+C01597,2026-11-30,Tlaxcala,Personal,2867.78,0,0
+C01598,2026-11-30,Baja California,Personal,6916.88,0,0
+C01599,2026-11-30,Guanajuato,Microcredito,12236.11,0,0
+C01600,2026-11-30,Yucatán,Personal,4269.88,0,0
+C01601,2026-11-30,Puebla,Personal,38112.6,0,0
+C01602,2026-11-30,Colima,Consumo,20867.26,45,20867.26
+C01603,2026-11-30,Aguascalientes,Personal,13408.34,45,13408.34
+C01604,2026-11-30,Nayarit,Microcredito,8837.55,0,0
+C01605,2026-11-30,Nayarit,Microcredito,3599.64,0,0
+C01606,2026-11-30,Veracruz,Microcredito,15076.46,45,15076.46
+C01607,2026-11-30,Veracruz,Microcredito,13174.02,0,0
+C01608,2026-11-30,Querétaro,Personal,32448.89,0,0
+C01609,2026-11-30,Chiapas,Microcredito,1620.14,0,0
+C01610,2026-11-30,Zacatecas,Personal,20200.97,45,20200.97
+C01611,2026-11-30,Veracruz,Microcredito,10971.19,0,0
+C01612,2026-11-30,Campeche,Personal,8355.7,0,0
+C01613,2026-11-30,Nuevo León,Personal,6445.28,0,0
+C01614,2026-11-30,Puebla,Personal,37266.25,45,37266.25
+C01615,2026-11-30,San Luis Potosí,Microcredito,2935.71,75,2935.71
+C01616,2026-11-30,Querétaro,Consumo,1046.48,0,0
+C01617,2026-11-30,Campeche,Personal,15783.95,15,0
+C01618,2026-11-30,Chihuahua,Personal,1523.37,0,0
+C01619,2026-11-30,San Luis Potosí,Consumo,5559.54,0,0
+C01620,2026-11-30,Guerrero,Personal,16098.02,0,0
+C01621,2026-11-30,San Luis Potosí,Personal,6345.41,0,0
+C01622,2026-11-30,Quintana Roo,Microcredito,14161.11,0,0
+C01623,2026-11-30,Guanajuato,Personal,5090.18,15,0
+C01624,2026-11-30,Estado de México,Personal,2828.59,0,0
+C01625,2026-11-30,Estado de México,Consumo,2433.08,0,0
+C01626,2026-11-30,Baja California Sur,Consumo,12428.16,15,0
+C01627,2026-11-30,Sinaloa,Personal,1699.69,45,1699.69
+C01628,2026-11-30,Quintana Roo,Microcredito,4708.78,0,0
+C01629,2026-11-30,Puebla,Microcredito,17113.33,15,0
+C01630,2026-11-30,Michoacán,Personal,33409.0,0,0
+C01631,2026-11-30,Nayarit,Microcredito,24399.29,0,0
+C01632,2026-11-30,Sonora,Microcredito,52663.13,0,0
+C01633,2026-11-30,Yucatán,Personal,9025.21,75,9025.21
+C01634,2026-11-30,Quintana Roo,Microcredito,50164.8,0,0
+C01635,2026-11-30,Chiapas,Microcredito,6573.7,0,0
+C01636,2026-11-30,Chiapas,Microcredito,4015.2,0,0
+C01637,2026-11-30,Baja California,Consumo,2396.76,0,0
+C01638,2026-11-30,Querétaro,Microcredito,19926.2,0,0
+C01639,2026-11-30,San Luis Potosí,Consumo,9417.1,0,0
+C01640,2026-11-30,San Luis Potosí,Personal,2755.01,0,0
+C01641,2026-11-30,Quintana Roo,Personal,35462.83,0,0
+C01642,2026-11-30,Coahuila,Personal,57538.02,15,0
+C01643,2026-11-30,Aguascalientes,Personal,37975.92,0,0
+C01644,2026-11-30,Sinaloa,Microcredito,29083.32,105,29083.32
+C01645,2026-11-30,San Luis Potosí,Consumo,2204.99,75,2204.99
+C01646,2026-11-30,Nuevo León,Microcredito,2317.01,0,0
+C01647,2026-11-30,Querétaro,Personal,9179.68,75,9179.68
+C01648,2026-11-30,Chiapas,Personal,5529.57,0,0
+C01649,2026-11-30,Oaxaca,Consumo,28004.93,0,0
+C01650,2026-11-30,Baja California,Microcredito,12812.92,15,0
+C01651,2026-11-30,Michoacán,Consumo,14165.82,0,0
+C01652,2026-11-30,Baja California,Consumo,20798.6,0,0
+C01653,2026-11-30,Coahuila,Personal,8859.32,45,8859.32
+C01654,2026-11-30,Veracruz,Microcredito,20865.4,15,0
+C01655,2026-11-30,Michoacán,Consumo,24449.01,15,0
+C01656,2026-11-30,Coahuila,Microcredito,20420.27,0,0
+C01657,2026-11-30,Ciudad de México,Microcredito,22504.39,75,22504.39
+C01658,2026-11-30,Tlaxcala,Personal,29930.28,0,0
+C01659,2026-11-30,Zacatecas,Personal,2012.59,0,0
+C01660,2026-11-30,Durango,Personal,6895.36,105,6895.36
+C01661,2026-11-30,Coahuila,Personal,2645.55,0,0
+C01662,2026-11-30,Baja California,Microcredito,16293.14,45,16293.14
+C01663,2026-11-30,Puebla,Consumo,41151.82,0,0
+C01664,2026-11-30,Puebla,Microcredito,4094.6,0,0
+C01665,2026-11-30,Michoacán,Consumo,14888.31,0,0
+C01666,2026-11-30,Yucatán,Microcredito,13893.51,0,0
+C01667,2026-11-30,Yucatán,Microcredito,20590.72,15,0
+C01668,2026-11-30,Sinaloa,Microcredito,39292.42,0,0
+C01669,2026-11-30,Hidalgo,Microcredito,29838.39,0,0
+C01670,2026-11-30,Chihuahua,Microcredito,1909.36,0,0
+C01671,2026-11-30,Tamaulipas,Personal,1448.81,75,1448.81
+C01672,2026-11-30,Morelos,Consumo,25356.51,15,0
+C01673,2026-11-30,Yucatán,Personal,6989.95,45,6989.95
+C01674,2026-11-30,Nuevo León,Consumo,17050.07,15,0
+C01675,2026-11-30,Chiapas,Personal,29183.06,75,29183.06
+C01676,2026-11-30,Nayarit,Microcredito,3940.99,15,0
+C01677,2026-11-30,Quintana Roo,Microcredito,29427.95,0,0
+C01678,2026-11-30,Coahuila,Microcredito,1202.57,105,1202.57
+C01679,2026-11-30,Tabasco,Personal,3585.75,0,0
+C01680,2026-11-30,Campeche,Personal,15399.75,45,15399.75
+C01681,2026-11-30,Michoacán,Consumo,7754.79,0,0
+C01682,2026-11-30,Estado de México,Personal,5864.09,0,0
+C01683,2026-11-30,Chihuahua,Microcredito,11393.12,0,0
+C01684,2026-11-30,Guerrero,Consumo,37555.22,0,0
+C01685,2026-11-30,Yucatán,Microcredito,15258.68,0,0
+C01686,2026-11-30,Chihuahua,Personal,42594.45,15,0
+C01687,2026-11-30,Sonora,Personal,1278.66,15,0
+C01688,2026-11-30,Yucatán,Microcredito,29616.3,0,0
+C01689,2026-11-30,Jalisco,Microcredito,15382.84,75,15382.84
+C01690,2026-11-30,Yucatán,Microcredito,35234.41,45,35234.41
+C01691,2026-11-30,Chiapas,Personal,19541.97,105,19541.97
+C01692,2026-11-30,Ciudad de México,Personal,27607.26,45,27607.26
+C01693,2026-11-30,Oaxaca,Microcredito,6099.98,0,0
+C01694,2026-11-30,Nuevo León,Consumo,10315.86,15,0
+C01695,2026-11-30,Oaxaca,Consumo,2241.0,0,0
+C01696,2026-11-30,Baja California,Consumo,27631.02,75,27631.02
+C01697,2026-11-30,Campeche,Microcredito,3172.11,0,0
+C01698,2026-11-30,Michoacán,Personal,15750.74,0,0
+C01699,2026-11-30,Puebla,Personal,13984.81,0,0
+C01700,2026-11-30,Ciudad de México,Consumo,10951.87,75,10951.87
+C01701,2026-11-30,Jalisco,Microcredito,986.49,0,0
+C01702,2026-11-30,Veracruz,Consumo,41231.52,0,0
+C01703,2026-11-30,Veracruz,Personal,9197.92,15,0
+C01704,2026-11-30,Aguascalientes,Consumo,2488.09,0,0
+C01705,2026-11-30,Quintana Roo,Consumo,33866.7,0,0
+C01706,2026-11-30,Chiapas,Consumo,15844.75,0,0
+C01707,2026-11-30,Morelos,Microcredito,31154.8,0,0
+C01708,2026-11-30,Chiapas,Microcredito,13764.55,0,0
+C01709,2026-11-30,Puebla,Consumo,13349.93,0,0
+C01710,2026-11-30,Quintana Roo,Consumo,51042.36,45,51042.36
+C01711,2026-11-30,Guanajuato,Microcredito,4220.98,0,0
+C01712,2026-11-30,San Luis Potosí,Microcredito,30166.99,0,0
+C01713,2026-11-30,Guanajuato,Personal,6369.54,0,0
+C01714,2026-11-30,Michoacán,Consumo,7144.69,45,7144.69
+C01715,2026-11-30,Chiapas,Microcredito,5371.39,105,5371.39
+C01716,2026-11-30,Puebla,Microcredito,27431.75,105,27431.75
+C01717,2026-11-30,Michoacán,Microcredito,49944.54,0,0
+C01718,2026-11-30,Durango,Consumo,37047.67,0,0
+C01719,2026-11-30,Zacatecas,Personal,4501.33,45,4501.33
+C01720,2026-11-30,Ciudad de México,Consumo,16423.03,45,16423.03
+C01721,2026-11-30,Colima,Consumo,43250.75,0,0
+C01722,2026-11-30,Baja California,Consumo,6196.45,15,0
+C01723,2026-11-30,Tabasco,Microcredito,15695.52,0,0
+C01724,2026-11-30,Michoacán,Personal,18298.6,0,0
+C01725,2026-11-30,Baja California Sur,Personal,10495.72,0,0
+C01726,2026-11-30,Quintana Roo,Personal,11130.51,0,0
+C01727,2026-11-30,Puebla,Consumo,8075.89,0,0
+C01728,2026-11-30,Oaxaca,Personal,1961.94,0,0
+C01729,2026-11-30,Sonora,Personal,25872.13,0,0
+C01730,2026-11-30,Tlaxcala,Consumo,15248.28,0,0
+C01731,2026-11-30,Durango,Consumo,20306.71,0,0
+C01732,2026-11-30,Ciudad de México,Microcredito,28803.6,0,0
+C01733,2026-11-30,Sinaloa,Personal,32845.03,0,0
+C01734,2026-11-30,San Luis Potosí,Personal,3140.34,0,0
+C01735,2026-11-30,Coahuila,Consumo,43276.8,0,0
+C01736,2026-11-30,Zacatecas,Personal,25349.68,75,25349.68
+C01737,2026-11-30,Michoacán,Microcredito,18139.78,0,0
+C01738,2026-11-30,Chihuahua,Personal,2206.77,0,0
+C01739,2026-11-30,Nuevo León,Consumo,43015.12,75,43015.12
+C01740,2026-11-30,Ciudad de México,Consumo,13002.88,0,0
+C01741,2026-11-30,Zacatecas,Personal,10302.41,0,0
+C01742,2026-11-30,Quintana Roo,Microcredito,21842.89,0,0
+C01743,2026-11-30,Morelos,Consumo,10354.36,45,10354.36
+C01744,2026-11-30,Guanajuato,Consumo,8429.99,0,0
+C01745,2026-11-30,Sonora,Personal,15053.57,0,0
+C01746,2026-11-30,Nuevo León,Microcredito,17952.09,45,17952.09
+C01747,2026-11-30,Hidalgo,Consumo,30322.07,0,0
+C01748,2026-11-30,Guerrero,Consumo,3906.1,0,0
+C01749,2026-11-30,Tlaxcala,Consumo,34389.92,15,0
+C01750,2026-11-30,Querétaro,Microcredito,3084.61,75,3084.61
+C01751,2026-11-30,Nuevo León,Personal,12094.51,15,0
+C01752,2026-11-30,Guanajuato,Microcredito,11312.63,0,0
+C01753,2026-11-30,Veracruz,Consumo,4790.13,45,4790.13
+C01754,2026-11-30,Coahuila,Microcredito,4100.13,0,0
+C01755,2026-11-30,Baja California Sur,Microcredito,19177.42,105,19177.42
+C01756,2026-11-30,Nuevo León,Microcredito,11748.09,45,11748.09
+C01757,2026-11-30,Baja California Sur,Personal,32828.5,0,0
+C01758,2026-11-30,Puebla,Consumo,3327.71,75,3327.71
+C01759,2026-11-30,Coahuila,Consumo,6274.8,0,0
+C01760,2026-11-30,Chihuahua,Personal,11371.59,45,11371.59
+C01761,2026-11-30,Veracruz,Personal,17230.29,105,17230.29
+C01762,2026-11-30,Colima,Consumo,2581.55,0,0
+C01763,2026-11-30,Baja California Sur,Consumo,5597.96,105,5597.96
+C01764,2026-11-30,Michoacán,Consumo,856.93,0,0
+C01765,2026-11-30,Veracruz,Microcredito,9560.76,0,0
+C01766,2026-11-30,Durango,Personal,11532.43,0,0
+C01767,2026-11-30,Chihuahua,Consumo,1730.35,45,1730.35
+C01768,2026-11-30,Querétaro,Consumo,9445.84,0,0
+C01769,2026-11-30,Jalisco,Personal,34960.64,0,0
+C01770,2026-11-30,Zacatecas,Microcredito,2393.22,15,0
+C01771,2026-11-30,Nuevo León,Personal,15126.78,105,15126.78
+C01772,2026-11-30,Guerrero,Consumo,11184.73,0,0
+C01773,2026-11-30,Michoacán,Personal,37654.91,75,37654.91
+C01774,2026-11-30,San Luis Potosí,Consumo,4804.03,0,0
+C01775,2026-11-30,Hidalgo,Personal,36324.39,0,0
+C01776,2026-11-30,Morelos,Personal,24349.84,45,24349.84
+C01777,2026-11-30,Nuevo León,Personal,5006.57,0,0
+C01778,2026-11-30,Yucatán,Microcredito,5225.81,15,0
+C01779,2026-11-30,Nayarit,Personal,18789.5,0,0
+C01780,2026-11-30,Ciudad de México,Microcredito,41398.86,45,41398.86
+C01781,2026-11-30,Tlaxcala,Personal,28491.33,0,0
+C01782,2026-11-30,Durango,Personal,19146.32,45,19146.32
+C01783,2026-11-30,Chihuahua,Personal,16698.98,0,0
+C01784,2026-11-30,Guerrero,Personal,10705.09,0,0
+C01785,2026-11-30,Ciudad de México,Microcredito,1471.84,0,0
+C01786,2026-11-30,Colima,Personal,16501.15,45,16501.15
+C01787,2026-11-30,Sinaloa,Personal,12952.01,75,12952.01
+C01788,2026-11-30,Guerrero,Personal,11139.49,0,0
+C01789,2026-11-30,Estado de México,Consumo,15998.9,105,15998.9
+C01790,2026-11-30,Guerrero,Consumo,2143.88,15,0
+C01791,2026-11-30,Tamaulipas,Personal,10999.84,0,0
+C01792,2026-11-30,Sinaloa,Microcredito,9084.42,0,0
+C01793,2026-11-30,Estado de México,Microcredito,39867.66,0,0
+C01794,2026-11-30,Baja California,Consumo,13931.84,0,0
+C01795,2026-11-30,San Luis Potosí,Consumo,27176.54,0,0
+C01796,2026-11-30,Baja California Sur,Microcredito,16888.12,15,0
+C01797,2026-11-30,Durango,Personal,20417.15,0,0
+C01798,2026-11-30,Puebla,Microcredito,32926.08,0,0
+C01799,2026-11-30,Coahuila,Personal,54110.98,0,0
+C01800,2026-11-30,Sonora,Personal,14101.47,0,0
+C01801,2026-11-30,San Luis Potosí,Microcredito,37913.59,45,37913.59
+C01802,2026-11-30,Oaxaca,Consumo,29701.28,0,0
+C01803,2026-11-30,Guerrero,Consumo,16513.94,0,0
+C01804,2026-11-30,Puebla,Consumo,5106.01,15,0
+C01805,2026-11-30,Aguascalientes,Microcredito,33466.55,0,0
+C01806,2026-11-30,Nayarit,Personal,26500.77,15,0
+C01807,2026-11-30,Campeche,Microcredito,5741.18,0,0
+C01808,2026-11-30,Zacatecas,Microcredito,11902.4,0,0
+C01809,2026-11-30,Quintana Roo,Microcredito,12390.57,0,0
+C01810,2026-11-30,Veracruz,Personal,3008.95,75,3008.95
+C01811,2026-11-30,Baja California,Personal,29989.59,75,29989.59
+C01812,2026-11-30,Nayarit,Personal,10897.73,75,10897.73
+C01813,2026-11-30,Quintana Roo,Personal,5412.48,0,0
+C01814,2026-11-30,Zacatecas,Consumo,765.92,15,0
+C01815,2026-11-30,Jalisco,Consumo,3627.27,75,3627.27
+C01816,2026-11-30,Veracruz,Personal,13423.6,0,0
+C01817,2026-11-30,Chihuahua,Microcredito,2303.84,0,0
+C01818,2026-11-30,Guanajuato,Microcredito,4893.25,0,0
+C01819,2026-11-30,Chihuahua,Personal,40897.57,0,0
+C01820,2026-11-30,Sinaloa,Microcredito,35341.42,0,0
+C01821,2026-11-30,Chihuahua,Personal,20885.53,0,0
+C01822,2026-11-30,Baja California,Microcredito,6984.47,45,6984.47
+C01823,2026-11-30,Hidalgo,Microcredito,14065.35,75,14065.35
+C01824,2026-11-30,Morelos,Personal,3441.94,0,0
+C01825,2026-11-30,Chiapas,Microcredito,48559.67,0,0
+C01826,2026-11-30,Veracruz,Personal,13854.02,75,13854.02
+C01827,2026-11-30,Morelos,Microcredito,9470.88,105,9470.88
+C01828,2026-11-30,Zacatecas,Consumo,18834.76,75,18834.76
+C01829,2026-11-30,Querétaro,Consumo,3509.0,0,0
+C01830,2026-11-30,Puebla,Consumo,7072.06,0,0
+C01831,2026-11-30,Baja California,Microcredito,5871.65,0,0
+C01832,2026-11-30,Oaxaca,Personal,28209.26,0,0
+C01833,2026-11-30,Tabasco,Microcredito,24623.44,0,0
+C01834,2026-11-30,Nuevo León,Consumo,10227.38,0,0
+C01835,2026-11-30,Campeche,Personal,14090.15,0,0
+C01836,2026-11-30,Tamaulipas,Personal,33959.43,75,33959.43
+C01837,2026-11-30,Nuevo León,Consumo,14333.12,0,0
+C01838,2026-11-30,Sinaloa,Consumo,10933.94,0,0
+C01839,2026-11-30,San Luis Potosí,Personal,6327.25,15,0
+C01840,2026-11-30,Veracruz,Consumo,15665.13,0,0
+C01841,2026-11-30,Hidalgo,Personal,4036.62,45,4036.62
+C01842,2026-11-30,Puebla,Personal,2933.59,0,0
+C01843,2026-11-30,Chihuahua,Microcredito,7802.72,0,0
+C01844,2026-11-30,Chihuahua,Personal,3439.59,105,3439.59
+C01845,2026-11-30,Oaxaca,Personal,22418.67,15,0
+C01846,2026-11-30,Baja California,Personal,3872.21,45,3872.21
+C01847,2026-11-30,Tamaulipas,Consumo,7417.22,75,7417.22
+C01848,2026-11-30,Sonora,Personal,482.32,105,482.32
+C01849,2026-11-30,Coahuila,Personal,26299.77,0,0
+C01850,2026-11-30,Tlaxcala,Personal,7292.51,15,0
+C01851,2026-11-30,Puebla,Consumo,16963.83,15,0
+C01852,2026-11-30,Tabasco,Personal,1447.38,75,1447.38
+C01853,2026-11-30,Chiapas,Consumo,27086.1,0,0
+C01854,2026-11-30,Nayarit,Personal,39828.62,0,0
+C01855,2026-11-30,Chihuahua,Consumo,13732.54,0,0
+C01856,2026-11-30,Sinaloa,Consumo,42838.64,75,42838.64
+C01857,2026-11-30,Yucatán,Consumo,6926.47,75,6926.47
+C01858,2026-11-30,Colima,Microcredito,1133.32,45,1133.32
+C01859,2026-11-30,Jalisco,Consumo,3551.52,0,0
+C01860,2026-11-30,Tlaxcala,Microcredito,6378.97,0,0
+C01861,2026-11-30,Coahuila,Microcredito,20955.99,15,0
+C01862,2026-11-30,Nuevo León,Consumo,4663.02,0,0
+C01863,2026-11-30,Baja California Sur,Consumo,14112.21,0,0
+C01864,2026-11-30,Oaxaca,Microcredito,17309.86,15,0
+C01865,2026-11-30,Oaxaca,Consumo,44543.14,15,0
+C01866,2026-11-30,Nuevo León,Consumo,12170.6,15,0
+C01867,2026-11-30,Nayarit,Microcredito,24341.61,75,24341.61
+C01868,2026-11-30,Sinaloa,Microcredito,4328.55,0,0
+C01869,2026-11-30,Yucatán,Microcredito,12750.3,0,0
+C01870,2026-11-30,Tamaulipas,Consumo,6157.84,15,0
+C01871,2026-11-30,Campeche,Personal,8756.82,15,0
+C01872,2026-11-30,Querétaro,Consumo,17943.17,75,17943.17
+C01873,2026-11-30,Ciudad de México,Personal,26316.79,0,0
+C01874,2026-11-30,Nayarit,Microcredito,43833.53,0,0
+C01875,2026-11-30,Oaxaca,Personal,37318.38,0,0
+C01876,2026-11-30,Baja California,Consumo,280.37,15,0
+C01877,2026-11-30,Hidalgo,Microcredito,34772.09,0,0
+C01878,2026-11-30,Hidalgo,Microcredito,1482.7,0,0
+C01879,2026-11-30,Campeche,Microcredito,22451.62,0,0
+C01880,2026-11-30,Zacatecas,Microcredito,38846.94,0,0
+C01881,2026-11-30,Guanajuato,Microcredito,14245.1,45,14245.1
+C01882,2026-11-30,San Luis Potosí,Personal,3336.24,45,3336.24
+C01883,2026-11-30,Nuevo León,Consumo,35601.64,0,0
+C01884,2026-11-30,Ciudad de México,Personal,42240.15,75,42240.15
+C01885,2026-11-30,Guerrero,Microcredito,40244.35,0,0
+C01886,2026-11-30,Tamaulipas,Microcredito,5239.99,0,0
+C01887,2026-11-30,Quintana Roo,Microcredito,30217.78,45,30217.78
+C01888,2026-11-30,Tlaxcala,Personal,16522.26,0,0
+C01889,2026-11-30,Puebla,Personal,12888.31,0,0
+C01890,2026-11-30,Sonora,Microcredito,727.75,45,727.75
+C01891,2026-11-30,Sinaloa,Consumo,10327.85,0,0
+C01892,2026-11-30,Chiapas,Consumo,19745.73,45,19745.73
+C01893,2026-11-30,Hidalgo,Personal,6484.26,45,6484.26
+C01894,2026-11-30,Jalisco,Microcredito,8877.08,15,0
+C01895,2026-11-30,Jalisco,Personal,6687.6,105,6687.6
+C01896,2026-11-30,Baja California Sur,Consumo,23480.99,0,0
+C01897,2026-11-30,Michoacán,Consumo,19356.62,0,0
+C01898,2026-11-30,Colima,Microcredito,2147.93,15,0
+C01899,2026-11-30,Chihuahua,Personal,54629.52,105,54629.52
+C01900,2026-11-30,Chiapas,Personal,5999.0,0,0
+C01901,2026-11-30,Quintana Roo,Microcredito,2923.6,0,0
+C01902,2026-11-30,Michoacán,Microcredito,34081.35,0,0
+C01903,2026-11-30,Sonora,Consumo,23464.99,0,0
+C01904,2026-11-30,Veracruz,Microcredito,5421.27,0,0
+C01905,2026-11-30,Guerrero,Personal,17207.84,105,17207.84
+C01906,2026-11-30,Coahuila,Personal,4204.08,0,0
+C01907,2026-11-30,Nuevo León,Consumo,6603.83,0,0
+C01908,2026-11-30,Nuevo León,Microcredito,33817.83,45,33817.83
+C01909,2026-11-30,Aguascalientes,Consumo,1743.48,45,1743.48
+C01910,2026-11-30,Aguascalientes,Microcredito,43964.48,45,43964.48
+C01911,2026-11-30,Baja California,Consumo,15263.91,45,15263.91
+C01912,2026-11-30,Aguascalientes,Consumo,19092.54,0,0
+C01913,2026-11-30,Tamaulipas,Personal,24902.17,0,0
+C01914,2026-11-30,Tabasco,Consumo,8977.63,15,0
+C01915,2026-11-30,San Luis Potosí,Personal,8783.66,45,8783.66
+C01916,2026-11-30,Michoacán,Personal,27916.09,0,0
+C01917,2026-11-30,Yucatán,Personal,34895.77,0,0
+C01918,2026-11-30,Puebla,Personal,3101.5,0,0
+C01919,2026-11-30,Baja California,Personal,13265.04,75,13265.04
+C01920,2026-11-30,Puebla,Microcredito,9588.89,15,0
+C01921,2026-11-30,Puebla,Personal,4114.98,0,0
+C01922,2026-11-30,Tabasco,Personal,2426.83,0,0
+C01923,2026-11-30,Hidalgo,Consumo,38250.72,45,38250.72
+C01924,2026-11-30,Durango,Consumo,5253.02,105,5253.02
+C01925,2026-11-30,Durango,Personal,6637.47,45,6637.47
+C01926,2026-11-30,Campeche,Consumo,6945.3,105,6945.3
+C01927,2026-11-30,Ciudad de México,Consumo,913.03,0,0
+C01928,2026-11-30,San Luis Potosí,Microcredito,13074.08,45,13074.08
+C01929,2026-11-30,Nuevo León,Personal,5970.02,0,0
+C01930,2026-11-30,Tlaxcala,Microcredito,43082.63,0,0
+C01931,2026-11-30,Ciudad de México,Personal,37931.19,105,37931.19
+C01932,2026-11-30,Michoacán,Consumo,16573.18,105,16573.18
+C01933,2026-11-30,Tamaulipas,Personal,1136.7,105,1136.7
+C01934,2026-11-30,Campeche,Microcredito,20747.46,0,0
+C01935,2026-11-30,Yucatán,Consumo,5015.76,15,0
+C01936,2026-11-30,Tabasco,Personal,2895.04,0,0
+C01937,2026-11-30,Zacatecas,Microcredito,15985.45,0,0
+C01938,2026-11-30,Morelos,Microcredito,4574.26,0,0
+C01939,2026-11-30,Yucatán,Microcredito,5677.8,75,5677.8
+C01940,2026-11-30,Colima,Consumo,10755.38,0,0
+C01941,2026-11-30,Morelos,Microcredito,8635.39,15,0
+C01942,2026-11-30,Tamaulipas,Personal,22711.73,75,22711.73
+C01943,2026-11-30,Tabasco,Microcredito,5460.93,0,0
+C01944,2026-11-30,Michoacán,Microcredito,8078.43,105,8078.43
+C01945,2026-11-30,Hidalgo,Personal,19333.62,0,0
+C01946,2026-11-30,Jalisco,Consumo,2131.54,0,0
+C01947,2026-11-30,Colima,Microcredito,4337.65,15,0
+C01948,2026-11-30,Zacatecas,Personal,3788.0,75,3788.0
+C01949,2026-11-30,Querétaro,Personal,2923.26,15,0
+C01950,2026-11-30,Yucatán,Personal,15097.33,0,0
+C01951,2026-11-30,Morelos,Personal,8700.83,45,8700.83
+C01952,2026-11-30,Ciudad de México,Consumo,29427.99,0,0
+C01953,2026-11-30,Chihuahua,Microcredito,11583.43,45,11583.43
+C01954,2026-11-30,Jalisco,Microcredito,1662.17,15,0
+C01955,2026-11-30,Yucatán,Personal,31968.17,0,0
+C01956,2026-11-30,Campeche,Consumo,3103.33,0,0
+C01957,2026-11-30,Michoacán,Microcredito,8422.66,75,8422.66
+C01958,2026-11-30,Estado de México,Personal,36063.82,15,0
+C01959,2026-11-30,Yucatán,Personal,20494.6,105,20494.6
+C01960,2026-11-30,Tabasco,Microcredito,4142.12,0,0
+C01961,2026-11-30,Durango,Personal,48193.54,15,0
+C01962,2026-11-30,Chihuahua,Microcredito,26436.43,0,0
+C01963,2026-11-30,Estado de México,Microcredito,4152.33,0,0
+C01964,2026-11-30,Aguascalientes,Consumo,18718.47,0,0
+C01965,2026-11-30,Querétaro,Microcredito,10975.15,75,10975.15
+C01966,2026-11-30,Ciudad de México,Personal,3167.39,15,0
+C01967,2026-11-30,Nuevo León,Personal,44449.36,0,0
+C01968,2026-11-30,Sinaloa,Personal,15993.08,15,0
+C01969,2026-11-30,Chiapas,Personal,4847.59,15,0
+C01970,2026-11-30,Nuevo León,Microcredito,47078.05,0,0
+C01971,2026-11-30,Puebla,Consumo,2920.22,0,0
+C01972,2026-11-30,Jalisco,Microcredito,14487.88,75,14487.88
+C01973,2026-11-30,Baja California,Personal,36231.29,105,36231.29
+C01974,2026-11-30,Guanajuato,Consumo,13298.68,15,0
+C01975,2026-11-30,Campeche,Microcredito,25613.59,45,25613.59
+C01976,2026-11-30,Baja California Sur,Microcredito,17233.56,0,0
+C01977,2026-11-30,Aguascalientes,Consumo,37240.74,0,0
+C01978,2026-11-30,Ciudad de México,Microcredito,13402.56,75,13402.56
+C01979,2026-11-30,Campeche,Microcredito,59936.0,0,0
+C01980,2026-11-30,Aguascalientes,Personal,9564.13,75,9564.13
+C01981,2026-11-30,Michoacán,Microcredito,16317.19,0,0
+C01982,2026-11-30,Tlaxcala,Consumo,5418.35,0,0
+C01983,2026-11-30,Chihuahua,Consumo,9756.64,45,9756.64
+C01984,2026-11-30,Guerrero,Personal,14306.61,0,0
+C01985,2026-11-30,Baja California,Personal,15702.07,0,0
+C01986,2026-11-30,San Luis Potosí,Microcredito,20995.39,45,20995.39
+C01987,2026-11-30,Puebla,Personal,37049.32,0,0
+C01988,2026-11-30,Puebla,Consumo,13919.36,15,0
+C01989,2026-11-30,Chihuahua,Consumo,9709.76,0,0
+C01990,2026-11-30,Guerrero,Microcredito,25871.49,0,0
+C01991,2026-11-30,Guanajuato,Consumo,4882.78,15,0
+C01992,2026-11-30,Puebla,Consumo,17006.51,0,0
+C01993,2026-11-30,Nuevo León,Consumo,4578.23,45,4578.23
+C01994,2026-11-30,Colima,Microcredito,27510.76,45,27510.76
+C01995,2026-11-30,Sonora,Consumo,4405.85,0,0
+C01996,2026-11-30,Tabasco,Microcredito,6132.31,0,0
+C01997,2026-11-30,Durango,Personal,11999.11,105,11999.11
+C01998,2026-11-30,Chiapas,Microcredito,4602.67,0,0
+C01999,2026-11-30,Colima,Consumo,12399.89,0,0
+C02000,2026-11-30,Quintana Roo,Microcredito,5028.57,105,5028.57
+C02001,2026-11-30,Puebla,Personal,21346.35,0,0
+C02002,2026-11-30,Tlaxcala,Microcredito,41517.18,0,0
+C02003,2026-11-30,Baja California Sur,Consumo,8645.02,45,8645.02
+C02004,2026-11-30,Nuevo León,Personal,16869.33,0,0
+C02005,2026-11-30,Querétaro,Personal,34431.3,15,0
+C02006,2026-11-30,Aguascalientes,Personal,9230.32,45,9230.32
+C02007,2026-11-30,Sonora,Consumo,1314.07,0,0
+C02008,2026-11-30,Quintana Roo,Consumo,19133.36,105,19133.36
+C02009,2026-11-30,Guerrero,Microcredito,23622.63,45,23622.63
+C02010,2026-11-30,Jalisco,Consumo,2259.92,0,0
+C02011,2026-11-30,Aguascalientes,Personal,7729.28,45,7729.28
+C02012,2026-11-30,Querétaro,Personal,5718.17,0,0
+C02013,2026-11-30,San Luis Potosí,Consumo,7539.1,45,7539.1
+C02014,2026-11-30,Veracruz,Consumo,28726.96,0,0
+C02015,2026-11-30,Tamaulipas,Consumo,6397.13,75,6397.13
+C02016,2026-11-30,Guerrero,Consumo,30182.86,15,0
+C02017,2026-11-30,Colima,Personal,10662.17,75,10662.17
+C02018,2026-11-30,Tlaxcala,Microcredito,13303.6,15,0
+C02019,2026-11-30,Jalisco,Consumo,16011.6,0,0
+C02020,2026-11-30,Ciudad de México,Personal,22884.08,0,0
+C02021,2026-11-30,Sinaloa,Personal,5249.47,45,5249.47
+C02022,2026-11-30,Campeche,Consumo,37556.71,0,0
+C02023,2026-11-30,Querétaro,Consumo,10891.51,15,0
+C02024,2026-11-30,Chihuahua,Consumo,5119.13,75,5119.13
+C02025,2026-11-30,San Luis Potosí,Consumo,4895.08,0,0
+C02026,2026-11-30,Estado de México,Personal,1908.94,75,1908.94
+C02027,2026-11-30,Veracruz,Personal,3977.67,15,0
+C02028,2026-11-30,Sinaloa,Consumo,8438.87,0,0
+C02029,2026-11-30,Campeche,Personal,21110.15,0,0
+C02030,2026-11-30,Estado de México,Personal,28006.95,0,0
+C02031,2026-11-30,Zacatecas,Consumo,4757.56,0,0
+C02032,2026-11-30,Sonora,Microcredito,3871.8,0,0
+C02033,2026-11-30,Morelos,Consumo,44410.04,0,0
+C02034,2026-11-30,Querétaro,Consumo,15058.32,0,0
+C02035,2026-11-30,Nayarit,Microcredito,16333.73,105,16333.73
+C02036,2026-11-30,Durango,Personal,36008.52,0,0
+C02037,2026-11-30,Ciudad de México,Consumo,3170.52,0,0
+C02038,2026-11-30,Guerrero,Microcredito,10784.31,0,0
+C02039,2026-11-30,Zacatecas,Microcredito,6717.63,45,6717.63
+C02040,2026-11-30,Veracruz,Microcredito,28406.74,15,0
+C02041,2026-11-30,Zacatecas,Consumo,850.87,0,0
+C02042,2026-11-30,Puebla,Personal,11229.28,15,0
+C02043,2026-11-30,Ciudad de México,Personal,14453.09,75,14453.09
+C02044,2026-11-30,Durango,Microcredito,15219.66,0,0
+C02045,2026-11-30,Chihuahua,Microcredito,6721.86,0,0
+C02046,2026-11-30,Sinaloa,Personal,15655.44,0,0
+C02047,2026-11-30,Chiapas,Personal,3950.53,0,0
+C02048,2026-11-30,Morelos,Consumo,21821.49,75,21821.49
+C02049,2026-11-30,Nayarit,Microcredito,6883.47,105,6883.47
+C02050,2026-11-30,Guerrero,Microcredito,13449.98,0,0
+C02051,2026-11-30,Quintana Roo,Microcredito,46539.41,0,0
+C02052,2026-11-30,San Luis Potosí,Consumo,3737.02,0,0
+C02053,2026-11-30,Tamaulipas,Consumo,6164.55,0,0
+C02054,2026-11-30,Tamaulipas,Microcredito,405.85,0,0
+C02055,2026-11-30,Morelos,Personal,3665.03,45,3665.03
+C02056,2026-11-30,Baja California Sur,Personal,24749.27,75,24749.27
+C02057,2026-11-30,Campeche,Consumo,3851.2,0,0
+C02058,2026-11-30,Baja California,Microcredito,28530.47,0,0
+C02059,2026-11-30,Chihuahua,Microcredito,37641.94,0,0
+C02060,2026-11-30,Tlaxcala,Microcredito,1682.05,15,0
+C02061,2026-11-30,Tamaulipas,Personal,38331.66,45,38331.66
+C02062,2026-11-30,Jalisco,Personal,2493.17,0,0
+C02063,2026-11-30,Michoacán,Personal,2007.64,0,0
+C02064,2026-11-30,Tamaulipas,Microcredito,41457.05,0,0
+C02065,2026-11-30,Puebla,Microcredito,8009.31,0,0
+C02066,2026-11-30,Nuevo León,Personal,17306.27,45,17306.27
+C02067,2026-11-30,Durango,Microcredito,5557.35,75,5557.35
+C02068,2026-11-30,Puebla,Microcredito,3210.74,0,0
+C02069,2026-11-30,Durango,Consumo,27031.09,0,0
+C02070,2026-11-30,Jalisco,Consumo,14511.94,0,0
+C02071,2026-11-30,Nayarit,Consumo,26211.92,0,0
+C02072,2026-11-30,Chiapas,Microcredito,29885.08,0,0
+C02073,2026-11-30,Oaxaca,Consumo,2261.09,45,2261.09
+C02074,2026-11-30,Aguascalientes,Microcredito,21994.63,45,21994.63
+C02075,2026-11-30,Guerrero,Personal,9598.49,105,9598.49
+C02076,2026-11-30,Sinaloa,Microcredito,5689.77,0,0
+C02077,2026-11-30,Baja California,Consumo,20118.96,45,20118.96
+C02078,2026-11-30,Baja California,Personal,18948.45,0,0
+C02079,2026-11-30,Durango,Microcredito,17206.46,0,0
+C02080,2026-11-30,Aguascalientes,Personal,3264.56,45,3264.56
+C02081,2026-11-30,Quintana Roo,Microcredito,22587.71,45,22587.71
+C02082,2026-11-30,Colima,Consumo,40327.78,0,0
+C02083,2026-11-30,Guanajuato,Microcredito,56891.73,75,56891.73
+C02084,2026-11-30,Querétaro,Personal,4305.67,75,4305.67
+C02085,2026-11-30,Baja California Sur,Personal,38361.56,0,0
+C02086,2026-11-30,Zacatecas,Microcredito,17708.8,0,0
+C02087,2026-11-30,Sinaloa,Consumo,5107.24,0,0
+C02088,2026-11-30,Chiapas,Personal,4703.43,0,0
+C02089,2026-11-30,Sonora,Microcredito,7969.45,0,0
+C02090,2026-11-30,Chiapas,Microcredito,7541.2,75,7541.2
+C02091,2026-11-30,Tabasco,Consumo,25265.02,15,0
+C02092,2026-11-30,San Luis Potosí,Personal,20089.72,0,0
+C02093,2026-11-30,Chihuahua,Microcredito,9498.41,105,9498.41
+C02094,2026-11-30,Nayarit,Microcredito,10814.01,0,0
+C02095,2026-11-30,Estado de México,Personal,21266.51,75,21266.51
+C02096,2026-11-30,San Luis Potosí,Personal,54828.24,45,54828.24
+C02097,2026-11-30,Jalisco,Personal,16355.56,75,16355.56
+C02098,2026-11-30,Chihuahua,Consumo,12348.96,0,0
+C02099,2026-11-30,Puebla,Personal,1527.28,75,1527.28
+C02100,2026-11-30,Chiapas,Microcredito,33795.57,45,33795.57
+C02101,2026-11-30,Campeche,Microcredito,1952.37,0,0
+C02102,2026-11-30,Tlaxcala,Microcredito,22368.23,0,0
+C02103,2026-11-30,Aguascalientes,Consumo,15251.87,75,15251.87
+C02104,2026-11-30,Morelos,Microcredito,5712.18,15,0
+C02105,2026-11-30,Tlaxcala,Microcredito,2912.06,0,0
+C02106,2026-11-30,Nayarit,Personal,14332.7,0,0
+C02107,2026-11-30,Nayarit,Microcredito,25325.0,45,25325.0
+C02108,2026-11-30,Ciudad de México,Personal,25052.07,45,25052.07
+C02109,2026-11-30,Morelos,Personal,8065.97,0,0
+C02110,2026-11-30,Chihuahua,Personal,25088.44,0,0
+C02111,2026-11-30,Guanajuato,Personal,6244.76,0,0
+C02112,2026-11-30,Morelos,Consumo,3747.26,0,0
+C02113,2026-11-30,Durango,Consumo,39495.65,45,39495.65
+C02114,2026-11-30,Campeche,Microcredito,1953.27,0,0
+C02115,2026-11-30,Puebla,Personal,31648.83,45,31648.83
+C02116,2026-11-30,Jalisco,Personal,1980.68,0,0
+C02117,2026-11-30,Zacatecas,Consumo,18508.4,0,0
+C02118,2026-11-30,Nayarit,Consumo,24732.35,75,24732.35
+C02119,2026-11-30,Nuevo León,Personal,41174.13,15,0
+C02120,2026-11-30,Aguascalientes,Microcredito,10469.17,15,0
+C02121,2026-11-30,Puebla,Personal,27428.49,45,27428.49
+C02122,2026-11-30,Aguascalientes,Personal,17704.27,0,0
+C02123,2026-11-30,Estado de México,Consumo,2407.66,0,0
+C02124,2026-11-30,Michoacán,Personal,46128.61,0,0
+C02125,2026-11-30,Nuevo León,Personal,1431.22,15,0
+C02126,2026-11-30,Quintana Roo,Consumo,6858.95,0,0
+C02127,2026-11-30,Zacatecas,Microcredito,7116.91,15,0
+C02128,2026-11-30,Tamaulipas,Consumo,6673.24,0,0
+C02129,2026-11-30,Baja California Sur,Microcredito,18152.76,0,0
+C02130,2026-11-30,Veracruz,Consumo,25544.24,0,0
+C02131,2026-11-30,Durango,Personal,4997.15,0,0
+C02132,2026-11-30,Sonora,Personal,5699.43,0,0
+C02133,2026-11-30,Chihuahua,Personal,15673.3,75,15673.3
+C02134,2026-11-30,Tabasco,Personal,7679.43,0,0
+C02135,2026-11-30,Baja California,Consumo,51532.95,15,0
+C02136,2026-11-30,Morelos,Microcredito,17179.61,45,17179.61
+C02137,2026-11-30,Baja California,Microcredito,17087.36,0,0
+C02138,2026-11-30,Veracruz,Microcredito,39123.15,0,0
+C02139,2026-11-30,Tabasco,Microcredito,36957.53,0,0
+C02140,2026-11-30,Veracruz,Personal,25855.45,15,0
+C02141,2026-11-30,San Luis Potosí,Consumo,43781.57,0,0
+C02142,2026-11-30,Chihuahua,Microcredito,5739.36,0,0
+C02143,2026-11-30,Tlaxcala,Consumo,13295.6,0,0
+C02144,2026-11-30,Coahuila,Personal,3677.7,0,0
+C02145,2026-11-30,Tlaxcala,Personal,26367.64,0,0
+C02146,2026-11-30,Tabasco,Consumo,16109.26,15,0
+C02147,2026-11-30,Sonora,Microcredito,23725.29,0,0
+C02148,2026-11-30,Hidalgo,Personal,47618.98,0,0
+C02149,2026-11-30,Campeche,Consumo,48918.21,0,0
+C02150,2026-11-30,Puebla,Microcredito,12854.94,0,0
+C02151,2026-11-30,Estado de México,Microcredito,46236.02,0,0
+C02152,2026-11-30,Estado de México,Microcredito,8166.53,15,0
+C02153,2026-11-30,Oaxaca,Consumo,22152.31,0,0
+C02154,2026-11-30,Yucatán,Microcredito,1201.89,0,0
+C02155,2026-11-30,Campeche,Microcredito,16964.2,0,0
+C02156,2026-11-30,Hidalgo,Microcredito,42889.03,15,0
+C02157,2026-11-30,Guanajuato,Consumo,53020.2,105,53020.2
+C02158,2026-11-30,Yucatán,Consumo,50263.05,0,0
+C02159,2026-11-30,Nuevo León,Consumo,7224.42,0,0
+C02160,2026-11-30,Guanajuato,Microcredito,22088.52,0,0
+C02161,2026-11-30,Guerrero,Consumo,34968.03,0,0
+C02162,2026-11-30,Campeche,Microcredito,11128.02,15,0
+C02163,2026-11-30,Quintana Roo,Consumo,24183.92,15,0
+C02164,2026-11-30,Sonora,Consumo,441.43,0,0
+C02165,2026-11-30,Coahuila,Personal,4981.32,0,0
+C02166,2026-11-30,Guanajuato,Personal,5292.09,0,0
+C02167,2026-11-30,Puebla,Consumo,29678.63,45,29678.63
+C02168,2026-11-30,Tamaulipas,Personal,25437.2,0,0
+C02169,2026-11-30,Morelos,Microcredito,3352.92,0,0
+C02170,2026-11-30,Tamaulipas,Microcredito,10951.73,105,10951.73
+C02171,2026-11-30,Michoacán,Microcredito,37481.02,0,0
+C02172,2026-11-30,Coahuila,Consumo,10322.76,0,0
+C02173,2026-11-30,Sonora,Consumo,208.86,15,0
+C02174,2026-11-30,San Luis Potosí,Personal,4427.79,0,0
+C02175,2026-11-30,Nuevo León,Consumo,20786.46,0,0
+C02176,2026-11-30,Tlaxcala,Personal,2168.79,0,0
+C02177,2026-11-30,Baja California,Microcredito,16855.97,0,0
+C02178,2026-11-30,Guerrero,Microcredito,55357.08,45,55357.08
+C02179,2026-11-30,Tabasco,Consumo,33017.8,0,0
+C02180,2026-11-30,Yucatán,Microcredito,39686.09,45,39686.09
+C02181,2026-11-30,Estado de México,Microcredito,1270.96,105,1270.96
+C02182,2026-11-30,Morelos,Personal,446.58,15,0
+C02183,2026-11-30,Guerrero,Consumo,7803.26,0,0
+C02184,2026-11-30,Sinaloa,Microcredito,14460.04,0,0
+C02185,2026-11-30,Michoacán,Personal,2699.72,0,0
+C02186,2026-11-30,Yucatán,Personal,6364.35,15,0
+C02187,2026-11-30,Baja California,Consumo,20695.84,0,0
+C02188,2026-11-30,Baja California Sur,Personal,7685.84,0,0
+C02189,2026-11-30,Campeche,Microcredito,43090.4,0,0
+C02190,2026-11-30,Campeche,Personal,49558.73,0,0
+C02191,2026-11-30,Campeche,Consumo,2301.17,0,0
+C02192,2026-11-30,Coahuila,Personal,18342.91,15,0
+C02193,2026-11-30,Michoacán,Microcredito,7822.88,15,0
+C02194,2026-11-30,Sonora,Microcredito,41071.98,15,0
+C02195,2026-11-30,Guanajuato,Microcredito,2704.87,0,0
+C02196,2026-11-30,Nuevo León,Microcredito,32972.59,0,0
+C02197,2026-11-30,Tamaulipas,Personal,24386.77,0,0
+C02198,2026-11-30,Guanajuato,Microcredito,8595.75,0,0
+C02199,2026-11-30,Hidalgo,Microcredito,10558.21,0,0
+C02200,2026-11-30,Ciudad de México,Personal,26431.63,0,0
+C02201,2026-11-30,Morelos,Consumo,2408.7,0,0
+C02202,2026-11-30,Chihuahua,Consumo,4568.44,45,4568.44
+C02203,2026-11-30,Tamaulipas,Microcredito,20211.28,105,20211.28
+C02204,2026-11-30,Jalisco,Personal,32947.25,45,32947.25
+C02205,2026-11-30,Oaxaca,Consumo,894.8,0,0
+C02206,2026-11-30,Jalisco,Microcredito,7445.96,45,7445.96
+C02207,2026-11-30,Ciudad de México,Personal,24552.09,0,0
+C02208,2026-11-30,Zacatecas,Consumo,8251.67,0,0
+C02209,2026-11-30,Nayarit,Microcredito,9980.53,0,0
+C02210,2026-11-30,Sinaloa,Personal,12727.83,0,0
+C02211,2026-11-30,Hidalgo,Personal,1242.08,105,1242.08
+C02212,2026-11-30,Chiapas,Personal,19009.36,0,0
+C02213,2026-11-30,Tamaulipas,Consumo,3554.23,45,3554.23
+C02214,2026-11-30,Colima,Personal,195.13,15,0
+C02215,2026-11-30,Puebla,Personal,5785.62,0,0
+C02216,2026-11-30,Quintana Roo,Consumo,15289.97,0,0
+C02217,2026-11-30,Guerrero,Microcredito,1504.7,75,1504.7
+C02218,2026-11-30,Hidalgo,Personal,16692.73,0,0
+C02219,2026-11-30,Oaxaca,Microcredito,38551.57,0,0
+C02220,2026-11-30,Campeche,Personal,15489.7,0,0
+C02221,2026-11-30,Ciudad de México,Consumo,756.37,15,0
+C02222,2026-11-30,Guerrero,Personal,12017.44,15,0
+C02223,2026-11-30,Baja California Sur,Consumo,38019.58,0,0
+C02224,2026-11-30,Nayarit,Microcredito,25161.56,105,25161.56
+C02225,2026-11-30,Veracruz,Microcredito,11258.48,105,11258.48
+C02226,2026-11-30,Chiapas,Consumo,1396.79,0,0
+C02227,2026-11-30,Colima,Consumo,17274.63,0,0
+C02228,2026-11-30,Tabasco,Personal,1341.76,0,0
+C02229,2026-11-30,Veracruz,Consumo,1264.83,0,0
+C02230,2026-11-30,Baja California,Consumo,2702.45,0,0
+C02231,2026-11-30,Veracruz,Consumo,8220.03,0,0
+C02232,2026-11-30,Tlaxcala,Personal,7885.83,75,7885.83
+C02233,2026-11-30,Zacatecas,Consumo,6153.43,0,0
+C02234,2026-11-30,Sonora,Microcredito,23139.21,0,0
+C02235,2026-11-30,Tamaulipas,Personal,14079.65,15,0
+C02236,2026-11-30,Michoacán,Consumo,8427.01,0,0
+C02237,2026-11-30,Sonora,Consumo,15918.49,0,0
+C02238,2026-11-30,Tabasco,Consumo,39602.31,105,39602.31
+C02239,2026-11-30,Guanajuato,Microcredito,13845.93,0,0
+C02240,2026-11-30,Sinaloa,Personal,35752.62,0,0
+C02241,2026-11-30,Michoacán,Consumo,5133.49,0,0
+C02242,2026-11-30,Sonora,Microcredito,7416.21,45,7416.21
+C02243,2026-11-30,Veracruz,Consumo,2871.42,45,2871.42
+C02244,2026-11-30,Durango,Consumo,2993.21,75,2993.21
+C02245,2026-11-30,Colima,Microcredito,13483.42,0,0
+C02246,2026-11-30,Baja California,Microcredito,16991.43,0,0
+C02247,2026-11-30,Sonora,Consumo,21481.44,0,0
+C02248,2026-11-30,Querétaro,Personal,15236.94,0,0
+C02249,2026-11-30,Tabasco,Consumo,10029.65,45,10029.65
+C02250,2026-11-30,Sonora,Personal,36945.18,75,36945.18
+C02251,2026-11-30,Sonora,Microcredito,22745.08,0,0
+C02252,2026-11-30,Jalisco,Personal,32942.49,0,0
+C02253,2026-11-30,Tlaxcala,Consumo,39508.59,105,39508.59
+C02254,2026-11-30,Nayarit,Consumo,29398.55,75,29398.55
+C02255,2026-11-30,Hidalgo,Microcredito,28805.31,0,0
+C02256,2026-11-30,Coahuila,Microcredito,21277.94,75,21277.94
+C02257,2026-11-30,Baja California Sur,Personal,12637.68,0,0
+C02258,2026-11-30,Ciudad de México,Microcredito,27582.58,0,0
+C02259,2026-11-30,Aguascalientes,Consumo,13625.17,45,13625.17
+C02260,2026-11-30,San Luis Potosí,Microcredito,27704.07,0,0
+C02261,2026-11-30,Aguascalientes,Consumo,20381.19,0,0
+C02262,2026-11-30,Querétaro,Microcredito,13364.62,0,0
+C02263,2026-11-30,Estado de México,Consumo,1406.27,75,1406.27
+C02264,2026-11-30,Coahuila,Personal,15478.6,75,15478.6
+C02265,2026-11-30,Morelos,Consumo,18262.08,45,18262.08
+C02266,2026-11-30,Estado de México,Personal,15778.85,15,0
+C02267,2026-11-30,Puebla,Personal,38934.42,0,0
+C02268,2026-11-30,Sinaloa,Microcredito,2327.96,0,0
+C02269,2026-11-30,Tamaulipas,Microcredito,37700.41,0,0
+C02270,2026-11-30,Quintana Roo,Consumo,7962.95,75,7962.95
+C02271,2026-11-30,Guanajuato,Microcredito,770.29,0,0
+C02272,2026-11-30,Coahuila,Consumo,990.2,0,0
+C02273,2026-11-30,Guerrero,Personal,1176.13,0,0
+C02274,2026-11-30,Zacatecas,Microcredito,17025.82,45,17025.82
+C02275,2026-11-30,Coahuila,Microcredito,1423.16,0,0
+C02276,2026-11-30,Estado de México,Microcredito,45078.25,75,45078.25
+C02277,2026-11-30,Colima,Consumo,48173.64,15,0
+C02278,2026-11-30,Baja California Sur,Personal,46421.59,75,46421.59
+C02279,2026-11-30,Oaxaca,Consumo,35200.13,0,0
+C02280,2026-11-30,Querétaro,Microcredito,17423.77,0,0
+C02281,2026-11-30,Puebla,Consumo,6004.7,0,0
+C02282,2026-11-30,Chiapas,Consumo,29801.56,15,0
+C02283,2026-11-30,Ciudad de México,Personal,12919.1,0,0
+C02284,2026-11-30,Hidalgo,Consumo,5538.7,15,0
+C02285,2026-11-30,Puebla,Personal,16602.52,75,16602.52
+C02286,2026-11-30,Campeche,Consumo,1984.14,105,1984.14
+C02287,2026-11-30,Chihuahua,Consumo,12346.74,75,12346.74
+C02288,2026-11-30,Jalisco,Microcredito,6349.7,105,6349.7
+C02289,2026-11-30,San Luis Potosí,Consumo,43670.57,0,0
+C02290,2026-11-30,Guerrero,Consumo,41888.3,45,41888.3
+C02291,2026-11-30,Jalisco,Personal,5726.77,0,0
+C02292,2026-11-30,Michoacán,Microcredito,35368.04,0,0
+C02293,2026-11-30,San Luis Potosí,Microcredito,15541.5,0,0
+C02294,2026-11-30,Baja California Sur,Personal,18532.7,0,0
+C02295,2026-11-30,Chihuahua,Consumo,1951.18,75,1951.18
+C02296,2026-11-30,Veracruz,Personal,2088.04,0,0
+C02297,2026-11-30,Querétaro,Personal,15027.43,0,0
+C02298,2026-11-30,Sonora,Consumo,1662.71,0,0
+C02299,2026-11-30,Guerrero,Microcredito,17076.3,0,0
+C02300,2026-11-30,Quintana Roo,Microcredito,9372.64,0,0
+C02301,2026-11-30,Estado de México,Personal,5918.23,15,0
+C02302,2026-11-30,Chihuahua,Personal,2084.57,105,2084.57
+C02303,2026-11-30,Yucatán,Consumo,22613.96,0,0
+C02304,2026-11-30,Chiapas,Microcredito,9086.86,15,0
+C02305,2026-11-30,Yucatán,Microcredito,3174.46,0,0
+C02306,2026-11-30,Campeche,Microcredito,4968.41,0,0
+C02307,2026-11-30,Aguascalientes,Personal,20002.38,0,0
+C02308,2026-11-30,Durango,Consumo,24913.49,75,24913.49
+C02309,2026-11-30,Sinaloa,Consumo,5029.92,45,5029.92
+C02310,2026-11-30,Sinaloa,Personal,18905.37,15,0
+C02311,2026-11-30,Colima,Consumo,44940.35,0,0
+C02312,2026-11-30,Chiapas,Personal,2412.7,0,0
+C02313,2026-11-30,Michoacán,Consumo,22842.55,0,0
+C02314,2026-11-30,Durango,Consumo,11746.96,0,0
+C02315,2026-11-30,Hidalgo,Consumo,30491.31,0,0
+C02316,2026-11-30,Ciudad de México,Personal,34494.55,0,0
+C02317,2026-11-30,Nayarit,Consumo,7918.81,45,7918.81
+C02318,2026-11-30,Campeche,Consumo,13470.85,0,0
+C02319,2026-11-30,Aguascalientes,Consumo,45228.3,45,45228.3
+C02320,2026-11-30,Michoacán,Personal,8588.77,0,0
+C02321,2026-11-30,Campeche,Consumo,9015.43,0,0
+C02322,2026-11-30,Campeche,Consumo,762.08,45,762.08
+C02323,2026-11-30,Quintana Roo,Consumo,7830.79,0,0
+C02324,2026-11-30,Colima,Microcredito,21866.19,0,0
+C02325,2026-11-30,Guerrero,Consumo,43359.17,0,0
+C02326,2026-11-30,Morelos,Microcredito,2799.77,0,0
+C02327,2026-11-30,Hidalgo,Consumo,21885.43,0,0
+C02328,2026-11-30,Guerrero,Consumo,5545.14,0,0
+C02329,2026-11-30,Morelos,Personal,3431.97,0,0
+C02330,2026-11-30,Tlaxcala,Personal,1786.91,0,0
+C02331,2026-11-30,Guerrero,Personal,7728.16,0,0
+C02332,2026-11-30,Yucatán,Consumo,12556.62,0,0
+C02333,2026-11-30,Coahuila,Microcredito,3586.35,105,3586.35
+C02334,2026-11-30,Zacatecas,Consumo,8588.65,45,8588.65
+C02335,2026-11-30,Durango,Microcredito,14323.42,0,0
+C02336,2026-11-30,Hidalgo,Consumo,42045.11,0,0
+C02337,2026-11-30,Estado de México,Consumo,2791.21,45,2791.21
+C02338,2026-11-30,Chiapas,Personal,15050.15,0,0
+C02339,2026-11-30,Michoacán,Personal,6668.25,15,0
+C02340,2026-11-30,Tamaulipas,Consumo,41942.06,0,0
+C02341,2026-11-30,Morelos,Consumo,3126.67,0,0
+C02342,2026-11-30,Guanajuato,Microcredito,3922.9,75,3922.9
+C02343,2026-11-30,Campeche,Microcredito,8005.0,105,8005.0
+C02344,2026-11-30,Campeche,Microcredito,2443.7,0,0
+C02345,2026-11-30,Nayarit,Microcredito,5106.5,45,5106.5
+C02346,2026-11-30,Chiapas,Microcredito,23637.66,75,23637.66
+C02347,2026-11-30,Chihuahua,Personal,4790.3,0,0
+C02348,2026-11-30,Sonora,Consumo,10549.88,15,0
+C02349,2026-11-30,Aguascalientes,Personal,570.18,45,570.18
+C02350,2026-11-30,Durango,Microcredito,27877.71,15,0
+C02351,2026-11-30,Michoacán,Microcredito,14554.39,45,14554.39
+C02352,2026-11-30,Guerrero,Microcredito,12020.51,15,0
+C02353,2026-11-30,Sinaloa,Personal,344.86,15,0
+C02354,2026-11-30,Tamaulipas,Consumo,2769.3,45,2769.3
+C02355,2026-11-30,Coahuila,Consumo,6596.94,0,0
+C02356,2026-11-30,Puebla,Consumo,5046.18,15,0
+C02357,2026-11-30,Sinaloa,Personal,21379.95,0,0
+C02358,2026-11-30,Hidalgo,Consumo,9857.3,0,0
+C02359,2026-11-30,Quintana Roo,Microcredito,7022.57,45,7022.57
+C02360,2026-11-30,Tabasco,Personal,29857.22,15,0
+C02361,2026-11-30,Michoacán,Consumo,34773.98,105,34773.98
+C02362,2026-11-30,Estado de México,Microcredito,3874.77,75,3874.77
+C02363,2026-11-30,Puebla,Personal,4234.09,45,4234.09
+C02364,2026-11-30,Zacatecas,Consumo,4069.17,0,0
+C02365,2026-11-30,Nayarit,Consumo,36900.15,0,0
+C02366,2026-11-30,Chihuahua,Microcredito,4225.74,15,0
+C02367,2026-11-30,Michoacán,Microcredito,13518.94,0,0
+C02368,2026-11-30,Aguascalientes,Consumo,1234.95,45,1234.95
+C02369,2026-11-30,Baja California Sur,Microcredito,10074.04,75,10074.04
+C02370,2026-11-30,Nayarit,Personal,14832.63,0,0
+C02371,2026-11-30,Morelos,Consumo,8002.07,0,0
+C02372,2026-11-30,Coahuila,Consumo,8789.01,15,0
+C02373,2026-11-30,Baja California Sur,Microcredito,12018.62,45,12018.62
+C02374,2026-11-30,Nuevo León,Consumo,11708.15,15,0
+C02375,2026-11-30,Morelos,Microcredito,5469.99,0,0
+C02376,2026-11-30,Aguascalientes,Microcredito,39380.15,0,0
+C02377,2026-11-30,Chihuahua,Consumo,681.28,0,0
+C02378,2026-11-30,Chihuahua,Microcredito,5352.83,0,0
+C02379,2026-11-30,Michoacán,Microcredito,53353.97,75,53353.97
+C02380,2026-11-30,Chiapas,Consumo,14690.94,0,0
+C02381,2026-11-30,Hidalgo,Consumo,1121.76,45,1121.76
+C02382,2026-11-30,Querétaro,Microcredito,38467.53,15,0
+C02383,2026-11-30,Sonora,Consumo,5920.89,45,5920.89
+C02384,2026-11-30,Tlaxcala,Personal,13644.52,0,0
+C02385,2026-11-30,Chihuahua,Personal,14127.38,0,0
+C02386,2026-11-30,Baja California Sur,Consumo,48448.76,0,0
+C02387,2026-11-30,Jalisco,Personal,13800.65,45,13800.65
+C02388,2026-11-30,Baja California,Personal,37213.77,0,0
+C02389,2026-11-30,Nuevo León,Personal,29813.94,0,0
+C02390,2026-11-30,Baja California,Consumo,39270.01,0,0
+C02391,2026-11-30,Coahuila,Personal,49401.46,0,0
+C02392,2026-11-30,Tabasco,Microcredito,40333.6,75,40333.6
+C02393,2026-11-30,Querétaro,Personal,25013.17,0,0
+C02394,2026-11-30,Coahuila,Consumo,22209.31,0,0
+C02395,2026-11-30,Sonora,Personal,8272.01,0,0
+C02396,2026-11-30,Hidalgo,Consumo,11862.48,75,11862.48
+C02397,2026-11-30,Sonora,Personal,21861.46,0,0
+C02398,2026-11-30,Tlaxcala,Personal,37699.51,0,0
+C02399,2026-11-30,Quintana Roo,Consumo,41261.03,45,41261.03
+C02400,2026-11-30,Sinaloa,Consumo,1557.65,0,0
+C02401,2026-11-30,Veracruz,Personal,13506.41,0,0
+C02402,2026-11-30,Coahuila,Microcredito,5052.49,0,0
+C02403,2026-11-30,Baja California Sur,Consumo,5837.59,0,0
+C02404,2026-11-30,Aguascalientes,Microcredito,12737.93,75,12737.93
+C02405,2026-11-30,Jalisco,Microcredito,13027.87,105,13027.87
+C02406,2026-11-30,Yucatán,Personal,52147.33,75,52147.33
+C02407,2026-11-30,Michoacán,Microcredito,5540.73,0,0
+C02408,2026-11-30,Chiapas,Consumo,47296.83,75,47296.83
+C02409,2026-11-30,Baja California Sur,Consumo,20522.71,75,20522.71
+C02410,2026-11-30,Aguascalientes,Consumo,4191.01,0,0
+C02411,2026-11-30,Coahuila,Microcredito,20195.44,0,0
+C02412,2026-11-30,Guanajuato,Microcredito,3830.89,0,0
+C02413,2026-11-30,San Luis Potosí,Microcredito,5741.42,0,0
+C02414,2026-11-30,Tlaxcala,Consumo,17994.63,0,0
+C02415,2026-11-30,Chihuahua,Consumo,10347.65,0,0
+C02416,2026-11-30,Sonora,Microcredito,12870.92,0,0
+C02417,2026-11-30,Guanajuato,Personal,9471.96,0,0
+C02418,2026-11-30,Ciudad de México,Consumo,12489.05,0,0
+C02419,2026-11-30,Guerrero,Personal,18959.62,75,18959.62
+C02420,2026-11-30,Baja California,Microcredito,33074.61,15,0
+C02421,2026-11-30,Tabasco,Personal,47256.74,75,47256.74
+C02422,2026-11-30,Baja California,Microcredito,7033.09,105,7033.09
+C02423,2026-11-30,Sonora,Consumo,553.79,105,553.79
+C02424,2026-11-30,Yucatán,Consumo,20626.78,45,20626.78
+C02425,2026-11-30,Michoacán,Personal,2164.03,0,0
+C02426,2026-11-30,Quintana Roo,Microcredito,9377.79,15,0
+C02427,2026-11-30,San Luis Potosí,Microcredito,15592.77,15,0
+C02428,2026-11-30,Campeche,Microcredito,14897.19,0,0
+C02429,2026-11-30,Ciudad de México,Microcredito,4949.16,0,0
+C02430,2026-11-30,Yucatán,Personal,20316.99,0,0
+C02431,2026-11-30,Durango,Microcredito,35065.14,75,35065.14
+C02432,2026-11-30,Tlaxcala,Microcredito,9626.3,45,9626.3
+C02433,2026-11-30,Baja California Sur,Consumo,22476.4,0,0
+C02434,2026-11-30,Ciudad de México,Consumo,9537.74,0,0
+C02435,2026-11-30,Oaxaca,Personal,675.74,15,0
+C02436,2026-11-30,Yucatán,Consumo,22541.2,0,0
+C02437,2026-11-30,Hidalgo,Consumo,15734.26,15,0
+C02438,2026-11-30,Nayarit,Microcredito,7474.31,0,0
+C02439,2026-11-30,Tlaxcala,Consumo,24275.21,0,0
+C02440,2026-11-30,Veracruz,Consumo,5867.56,0,0
+C02441,2026-11-30,Tlaxcala,Personal,58227.33,0,0
+C02442,2026-11-30,Colima,Personal,14356.73,0,0
+C02443,2026-11-30,Chiapas,Consumo,16470.33,0,0
+C02444,2026-11-30,Puebla,Microcredito,17097.23,105,17097.23
+C02445,2026-11-30,Guanajuato,Microcredito,19657.78,0,0
+C02446,2026-11-30,San Luis Potosí,Microcredito,40433.49,75,40433.49
+C02447,2026-11-30,Tabasco,Microcredito,26857.14,0,0
+C02448,2026-11-30,Estado de México,Personal,4729.28,45,4729.28
+C02449,2026-11-30,Tlaxcala,Consumo,41628.83,0,0
+C02450,2026-11-30,Querétaro,Consumo,4149.58,45,4149.58
+C02451,2026-11-30,Colima,Microcredito,8634.14,0,0
+C02452,2026-11-30,Sonora,Consumo,19769.35,0,0
+C02453,2026-11-30,Hidalgo,Microcredito,6358.88,0,0
+C02454,2026-11-30,Oaxaca,Personal,7542.09,0,0
+C02455,2026-11-30,Jalisco,Personal,6707.09,0,0
+C02456,2026-11-30,Baja California,Microcredito,6343.43,15,0
+C02457,2026-11-30,Puebla,Microcredito,1294.17,0,0
+C02458,2026-11-30,Jalisco,Microcredito,30814.21,0,0
+C02459,2026-11-30,Guerrero,Personal,25094.87,0,0
+C02460,2026-11-30,Querétaro,Consumo,53775.53,15,0
+C02461,2026-11-30,Nuevo León,Personal,38983.94,0,0
+C02462,2026-11-30,Baja California,Consumo,20262.61,45,20262.61
+C02463,2026-11-30,Nuevo León,Consumo,19983.39,0,0
+C02464,2026-11-30,Tamaulipas,Microcredito,8180.61,45,8180.61
+C02465,2026-11-30,Aguascalientes,Microcredito,25767.2,0,0
+C02466,2026-11-30,Coahuila,Personal,14034.12,0,0
+C02467,2026-11-30,Estado de México,Consumo,8129.99,15,0
+C02468,2026-11-30,San Luis Potosí,Personal,29167.26,0,0
+C02469,2026-11-30,Ciudad de México,Personal,17576.16,0,0
+C02470,2026-11-30,Sonora,Microcredito,25153.42,45,25153.42
+C02471,2026-11-30,Yucatán,Consumo,3270.94,0,0
+C02472,2026-11-30,Coahuila,Microcredito,28304.07,45,28304.07
+C02473,2026-11-30,Aguascalientes,Personal,11942.28,75,11942.28
+C02474,2026-11-30,Jalisco,Personal,35692.08,0,0
+C02475,2026-11-30,Sonora,Microcredito,2547.11,0,0
+C02476,2026-11-30,Aguascalientes,Personal,31854.34,0,0
+C02477,2026-11-30,Estado de México,Consumo,2410.58,0,0
+C02478,2026-11-30,Baja California Sur,Personal,3650.77,0,0
+C02479,2026-11-30,San Luis Potosí,Personal,5216.8,15,0
+C02480,2026-11-30,Quintana Roo,Consumo,2836.84,15,0
+C02481,2026-11-30,Aguascalientes,Microcredito,1096.78,45,1096.78
+C02482,2026-11-30,Sonora,Microcredito,37765.84,105,37765.84
+C02483,2026-11-30,Nayarit,Personal,27368.93,0,0
+C02484,2026-11-30,Jalisco,Consumo,24893.39,0,0
+C02485,2026-11-30,Guerrero,Personal,27072.7,0,0
+C02486,2026-11-30,Querétaro,Personal,24279.31,0,0
+C02487,2026-11-30,Colima,Microcredito,23863.83,0,0
+C02488,2026-11-30,Zacatecas,Personal,24283.76,45,24283.76
+C02489,2026-11-30,Tamaulipas,Consumo,7335.02,0,0
+C02490,2026-11-30,San Luis Potosí,Personal,25802.74,105,25802.74
+C02491,2026-11-30,Ciudad de México,Personal,9727.9,0,0
+C02492,2026-11-30,Tlaxcala,Consumo,13752.88,0,0
+C02493,2026-11-30,Yucatán,Microcredito,49486.6,0,0
+C02494,2026-11-30,Querétaro,Microcredito,39311.23,0,0
+C02495,2026-11-30,Jalisco,Personal,5352.25,45,5352.25
+C02496,2026-11-30,Nuevo León,Personal,26827.42,0,0
+C02497,2026-11-30,Zacatecas,Personal,2327.21,0,0
+C02498,2026-11-30,Estado de México,Microcredito,8557.37,45,8557.37
+C02499,2026-11-30,Oaxaca,Consumo,13458.86,45,13458.86
+C02500,2026-11-30,Nayarit,Consumo,7508.47,15,0
+C02501,2026-11-30,Ciudad de México,Personal,3134.52,0,0
+C02502,2026-11-30,Baja California Sur,Personal,15959.38,0,0
+C02503,2026-11-30,Durango,Consumo,5680.24,0,0
+C02504,2026-11-30,Colima,Consumo,40953.12,0,0
+C02505,2026-11-30,Oaxaca,Microcredito,690.14,0,0
+C02506,2026-11-30,Aguascalientes,Consumo,25944.37,0,0
+C02507,2026-11-30,Hidalgo,Personal,17230.31,15,0
+C02508,2026-11-30,Guerrero,Microcredito,6001.16,75,6001.16
+C02509,2026-11-30,Baja California Sur,Microcredito,26131.57,0,0
+C02510,2026-11-30,Hidalgo,Consumo,11836.21,75,11836.21
+C02511,2026-11-30,Estado de México,Personal,28402.77,75,28402.77
+C02512,2026-11-30,Tlaxcala,Microcredito,1428.46,15,0
+C02513,2026-11-30,Querétaro,Microcredito,12390.32,0,0
+C02514,2026-11-30,Quintana Roo,Personal,1902.52,0,0
+C02515,2026-11-30,Colima,Consumo,1158.16,0,0
+C02516,2026-11-30,Tamaulipas,Microcredito,21335.53,105,21335.53
+C02517,2026-11-30,Guanajuato,Consumo,14789.85,0,0
+C02518,2026-11-30,Baja California,Consumo,20065.1,0,0
+C02519,2026-11-30,Jalisco,Consumo,5306.49,15,0
+C02520,2026-11-30,Tabasco,Personal,22586.27,0,0
+C02521,2026-11-30,Colima,Consumo,14532.52,0,0
+C02522,2026-11-30,Morelos,Personal,6564.18,45,6564.18
+C02523,2026-11-30,Veracruz,Consumo,22478.87,105,22478.87
+C02524,2026-11-30,Yucatán,Personal,32518.6,0,0
+C02525,2026-11-30,Durango,Personal,6680.75,0,0
+C02526,2026-11-30,Chiapas,Consumo,23383.52,0,0
+C02527,2026-11-30,Nuevo León,Personal,33780.79,0,0
+C02528,2026-11-30,Guanajuato,Microcredito,37900.1,45,37900.1
+C02529,2026-11-30,Puebla,Personal,1308.93,75,1308.93
+C02530,2026-11-30,Aguascalientes,Personal,3760.05,0,0
+C02531,2026-11-30,Nuevo León,Microcredito,14973.41,15,0
+C02532,2026-11-30,Yucatán,Personal,10311.1,0,0
+C02533,2026-11-30,Tlaxcala,Consumo,277.54,75,277.54
+C02534,2026-11-30,Tlaxcala,Consumo,18818.6,45,18818.6
+C02535,2026-11-30,Guerrero,Microcredito,2389.72,45,2389.72
+C02536,2026-11-30,Sonora,Personal,530.32,75,530.32
+C02537,2026-11-30,Baja California,Consumo,14556.42,45,14556.42
+C02538,2026-11-30,Tlaxcala,Consumo,32830.2,15,0
+C02539,2026-11-30,Jalisco,Microcredito,1721.46,15,0
+C02540,2026-11-30,Baja California Sur,Personal,6596.4,0,0
+C02541,2026-11-30,Tabasco,Consumo,15661.84,0,0
+C02542,2026-11-30,Oaxaca,Microcredito,28784.81,15,0
+C02543,2026-11-30,Durango,Microcredito,2236.24,0,0
+C02544,2026-11-30,Morelos,Consumo,55091.99,105,55091.99
+C02545,2026-11-30,Quintana Roo,Consumo,9642.13,0,0
+C02546,2026-11-30,Quintana Roo,Consumo,3369.77,45,3369.77
+C02547,2026-11-30,Guerrero,Consumo,26391.7,0,0
+C02548,2026-11-30,Baja California,Microcredito,14888.85,105,14888.85
+C02549,2026-11-30,Nayarit,Consumo,7748.58,0,0
+C02550,2026-11-30,Morelos,Personal,10892.79,0,0
+C02551,2026-11-30,Oaxaca,Personal,18920.2,0,0
+C02552,2026-11-30,Tabasco,Microcredito,2377.24,0,0
+C02553,2026-11-30,Oaxaca,Consumo,5458.4,0,0
+C02554,2026-11-30,Tamaulipas,Microcredito,21179.92,0,0
+C02555,2026-11-30,Sinaloa,Personal,53425.71,105,53425.71
+C02556,2026-11-30,Guanajuato,Personal,7019.38,75,7019.38
+C02557,2026-11-30,Guerrero,Consumo,10917.15,0,0
+C02558,2026-11-30,Colima,Consumo,17974.13,45,17974.13
+C02559,2026-11-30,Nuevo León,Personal,41084.63,75,41084.63
+C02560,2026-11-30,Chihuahua,Microcredito,581.14,0,0
+C02561,2026-11-30,Sonora,Personal,947.54,105,947.54
+C02562,2026-11-30,Baja California Sur,Personal,22285.95,0,0
+C02563,2026-11-30,Tlaxcala,Personal,22784.39,75,22784.39
+C02564,2026-11-30,Baja California,Consumo,3509.98,0,0
+C02565,2026-11-30,Veracruz,Consumo,4380.13,0,0
+C02566,2026-11-30,Durango,Consumo,15876.64,15,0
+C02567,2026-11-30,Durango,Personal,6072.14,0,0
+C02568,2026-11-30,Jalisco,Consumo,2436.33,15,0
+C02569,2026-11-30,Querétaro,Consumo,5651.15,0,0
+C02570,2026-11-30,Coahuila,Microcredito,32645.29,15,0
+C02571,2026-11-30,Michoacán,Personal,20624.93,0,0
+C02572,2026-11-30,Morelos,Microcredito,7279.6,0,0
+C02573,2026-11-30,Nuevo León,Personal,51031.17,0,0
+C02574,2026-11-30,Tabasco,Microcredito,23387.42,45,23387.42
+C02575,2026-11-30,Chihuahua,Consumo,6713.06,0,0
+C02576,2026-11-30,Sinaloa,Microcredito,30948.64,0,0
+C02577,2026-11-30,Chihuahua,Microcredito,42994.87,0,0
+C02578,2026-11-30,San Luis Potosí,Microcredito,1030.71,0,0
+C02579,2026-11-30,Michoacán,Microcredito,38325.99,75,38325.99
+C02580,2026-11-30,Yucatán,Personal,6835.99,0,0
+C02581,2026-11-30,Veracruz,Personal,13397.24,0,0
+C02582,2026-11-30,Estado de México,Microcredito,17481.64,0,0
+C02583,2026-11-30,Durango,Personal,1735.92,0,0
+C02584,2026-11-30,Tabasco,Consumo,17902.74,45,17902.74
+C02585,2026-11-30,Quintana Roo,Microcredito,27437.02,15,0
+C02586,2026-11-30,Jalisco,Consumo,34392.57,0,0
+C02587,2026-11-30,Nuevo León,Microcredito,6555.9,105,6555.9
+C02588,2026-11-30,Tlaxcala,Microcredito,1246.89,45,1246.89
+C02589,2026-11-30,Hidalgo,Microcredito,6105.0,15,0
+C02590,2026-11-30,Guanajuato,Consumo,1344.28,0,0
+C02591,2026-11-30,Tamaulipas,Personal,2537.81,0,0
+C02592,2026-11-30,Nayarit,Consumo,4869.26,0,0
+C02593,2026-11-30,Jalisco,Microcredito,27552.65,0,0
+C02594,2026-11-30,Campeche,Consumo,34238.64,15,0
+C02595,2026-11-30,Quintana Roo,Microcredito,20771.48,0,0
+C02596,2026-11-30,Zacatecas,Personal,5086.68,15,0
+C02597,2026-11-30,Zacatecas,Consumo,2507.39,0,0
+C02598,2026-11-30,Quintana Roo,Consumo,31047.85,0,0
+C02599,2026-11-30,Baja California,Personal,2006.06,15,0
+C02600,2026-11-30,Chihuahua,Microcredito,6193.46,45,6193.46
+C02601,2026-11-30,Tamaulipas,Consumo,3778.2,0,0
+C02602,2026-11-30,Nayarit,Consumo,858.02,0,0
+C02603,2026-11-30,Puebla,Microcredito,4646.32,0,0
+C02604,2026-11-30,Guanajuato,Microcredito,5311.54,105,5311.54
+C02605,2026-11-30,Querétaro,Consumo,6084.17,15,0
+C02606,2026-11-30,Chiapas,Microcredito,2719.1,0,0
+C02607,2026-11-30,Nayarit,Personal,31344.71,75,31344.71
+C02608,2026-11-30,Querétaro,Consumo,12862.51,0,0
+C02609,2026-11-30,Chihuahua,Microcredito,1985.85,0,0
+C02610,2026-11-30,Querétaro,Personal,42819.11,0,0
+C02611,2026-11-30,Puebla,Microcredito,24035.11,45,24035.11
+C02612,2026-11-30,Hidalgo,Consumo,6278.39,15,0
+C02613,2026-11-30,Campeche,Microcredito,5387.03,0,0
+C02614,2026-11-30,Quintana Roo,Personal,8788.75,15,0
+C02615,2026-11-30,Nayarit,Consumo,3371.67,105,3371.67
+C02616,2026-11-30,Aguascalientes,Microcredito,37589.64,0,0
+C02617,2026-11-30,Campeche,Consumo,1804.89,15,0
+C02618,2026-11-30,Baja California,Microcredito,12930.11,75,12930.11
+C02619,2026-11-30,Michoacán,Microcredito,19941.84,0,0
+C02620,2026-11-30,Quintana Roo,Microcredito,29261.96,45,29261.96
+C02621,2026-11-30,Baja California,Microcredito,2735.53,15,0
+C02622,2026-11-30,Zacatecas,Microcredito,6088.7,0,0
+C02623,2026-11-30,San Luis Potosí,Personal,19065.19,45,19065.19
+C02624,2026-11-30,Baja California Sur,Consumo,14311.0,105,14311.0
+C02625,2026-11-30,Chihuahua,Consumo,1561.79,0,0
+C02626,2026-11-30,Zacatecas,Consumo,43120.77,75,43120.77
+C02627,2026-11-30,Coahuila,Consumo,12802.97,15,0
+C02628,2026-11-30,San Luis Potosí,Microcredito,17027.05,0,0
+C02629,2026-11-30,Guerrero,Personal,2485.04,0,0
+C02630,2026-11-30,Tlaxcala,Consumo,4852.68,45,4852.68
+C02631,2026-11-30,Morelos,Consumo,7555.88,105,7555.88
+C02632,2026-11-30,Morelos,Microcredito,6783.98,45,6783.98
+C02633,2026-11-30,Quintana Roo,Microcredito,6911.72,45,6911.72
+C02634,2026-11-30,Jalisco,Consumo,17246.96,0,0
+C02635,2026-11-30,Morelos,Personal,19795.86,0,0
+C02636,2026-11-30,Nuevo León,Microcredito,15650.53,15,0
+C02637,2026-11-30,Ciudad de México,Microcredito,8161.6,105,8161.6
+C02638,2026-11-30,Nuevo León,Microcredito,14415.51,0,0
+C02639,2026-11-30,Baja California,Consumo,30471.42,0,0
+C02640,2026-11-30,Morelos,Consumo,28431.2,0,0
+C02641,2026-11-30,Tlaxcala,Microcredito,7425.81,45,7425.81
+C02642,2026-11-30,Jalisco,Personal,26049.47,0,0
+C02643,2026-11-30,Coahuila,Consumo,14719.81,45,14719.81
+C02644,2026-11-30,Chihuahua,Personal,15965.81,75,15965.81
+C02645,2026-11-30,Quintana Roo,Personal,46239.81,0,0
+C02646,2026-11-30,Quintana Roo,Microcredito,14982.2,0,0
+C02647,2026-11-30,Puebla,Consumo,26977.12,0,0
+C02648,2026-11-30,Campeche,Consumo,28497.84,45,28497.84
+C02649,2026-11-30,Jalisco,Microcredito,9819.07,0,0
+C02650,2026-11-30,Chiapas,Consumo,10012.41,0,0
+C02651,2026-11-30,Quintana Roo,Microcredito,3291.29,75,3291.29
+C02652,2026-11-30,Durango,Personal,8669.49,0,0
+C02653,2026-11-30,Coahuila,Personal,37371.19,0,0
+C02654,2026-11-30,San Luis Potosí,Personal,9951.88,0,0
+C02655,2026-11-30,Baja California,Microcredito,4298.0,0,0
+C02656,2026-11-30,Puebla,Consumo,14598.61,0,0
+C02657,2026-11-30,Michoacán,Consumo,8323.12,0,0
+C02658,2026-11-30,Tamaulipas,Personal,43481.54,0,0
+C02659,2026-11-30,Colima,Personal,4522.62,105,4522.62
+C02660,2026-11-30,Campeche,Personal,19839.28,0,0
+C02661,2026-11-30,Chihuahua,Microcredito,21089.1,0,0
+C02662,2026-11-30,Querétaro,Personal,28809.66,15,0
+C02663,2026-11-30,Coahuila,Personal,10462.16,45,10462.16
+C02664,2026-11-30,Zacatecas,Microcredito,45292.02,0,0
+C02665,2026-11-30,Chiapas,Personal,2522.69,15,0
+C02666,2026-11-30,Baja California Sur,Consumo,12273.1,0,0
+C02667,2026-11-30,Estado de México,Personal,5865.95,0,0
+C02668,2026-11-30,Guanajuato,Microcredito,5710.43,105,5710.43
+C02669,2026-11-30,Sonora,Microcredito,11181.21,15,0
+C02670,2026-11-30,Sonora,Microcredito,14456.58,105,14456.58
+C02671,2026-11-30,Yucatán,Personal,10832.05,15,0
+C02672,2026-11-30,Guanajuato,Microcredito,50035.57,0,0
+C02673,2026-11-30,Yucatán,Consumo,1152.51,45,1152.51
+C02674,2026-11-30,Colima,Microcredito,23201.18,105,23201.18
+C02675,2026-11-30,Estado de México,Microcredito,36488.92,0,0
+C02676,2026-11-30,Veracruz,Microcredito,33806.78,0,0
+C02677,2026-11-30,Coahuila,Microcredito,23930.65,0,0
+C02678,2026-11-30,Nayarit,Personal,36447.17,75,36447.17
+C02679,2026-11-30,Tlaxcala,Consumo,9532.49,15,0
+C02680,2026-11-30,Zacatecas,Microcredito,1872.22,75,1872.22
+C02681,2026-11-30,Sinaloa,Personal,29594.21,75,29594.21
+C02682,2026-11-30,Estado de México,Personal,29180.33,0,0
+C02683,2026-11-30,Nuevo León,Personal,633.65,105,633.65
+C02684,2026-11-30,Tamaulipas,Consumo,28320.17,0,0
+C02685,2026-11-30,Campeche,Personal,49206.4,0,0
+C02686,2026-11-30,Puebla,Consumo,3670.76,45,3670.76
+C02687,2026-11-30,Nayarit,Consumo,2652.55,45,2652.55
+C02688,2026-11-30,Tamaulipas,Microcredito,52748.23,0,0
+C02689,2026-11-30,Sinaloa,Microcredito,640.98,0,0
+C02690,2026-11-30,Baja California,Microcredito,13802.47,0,0
+C02691,2026-11-30,Chiapas,Personal,18093.62,0,0
+C02692,2026-11-30,Ciudad de México,Personal,48694.35,0,0
+C02693,2026-11-30,Jalisco,Consumo,10736.08,45,10736.08
+C02694,2026-11-30,Yucatán,Consumo,44879.37,105,44879.37
+C02695,2026-11-30,Tamaulipas,Microcredito,6319.47,0,0
+C02696,2026-11-30,Campeche,Personal,8404.0,0,0
+C02697,2026-11-30,Estado de México,Consumo,18328.83,0,0
+C02698,2026-11-30,Morelos,Microcredito,7772.18,45,7772.18
+C02699,2026-11-30,Puebla,Microcredito,10872.5,0,0
+C02700,2026-11-30,Hidalgo,Consumo,28587.68,0,0
+C02701,2026-11-30,San Luis Potosí,Personal,1477.55,45,1477.55
+C02702,2026-11-30,Baja California Sur,Consumo,28632.48,0,0
+C02703,2026-11-30,San Luis Potosí,Consumo,8507.94,0,0
+C02704,2026-11-30,Campeche,Personal,24530.59,0,0
+C02705,2026-11-30,Tabasco,Personal,9375.95,0,0
+C02706,2026-11-30,Oaxaca,Personal,20724.53,0,0
+C02707,2026-11-30,Aguascalientes,Microcredito,20004.33,0,0
+C02708,2026-11-30,Aguascalientes,Personal,5541.93,0,0
+C02709,2026-11-30,Baja California Sur,Consumo,4483.15,0,0
+C02710,2026-11-30,Morelos,Microcredito,23204.82,105,23204.82
+C02711,2026-11-30,Chiapas,Personal,29508.53,0,0
+C02712,2026-11-30,Chiapas,Consumo,17812.03,0,0
+C02713,2026-11-30,Ciudad de México,Microcredito,2992.76,15,0
+C02714,2026-11-30,Veracruz,Personal,21042.97,0,0
+C02715,2026-11-30,Guanajuato,Consumo,12966.98,0,0
+C02716,2026-11-30,Aguascalientes,Microcredito,1174.2,75,1174.2
+C02717,2026-11-30,Chiapas,Consumo,17793.58,0,0
+C02718,2026-11-30,Quintana Roo,Microcredito,10866.18,0,0
+C02719,2026-11-30,Sinaloa,Microcredito,16889.15,45,16889.15
+C02720,2026-11-30,Chihuahua,Microcredito,13745.97,0,0
+C02721,2026-11-30,Guanajuato,Personal,25829.43,0,0
+C02722,2026-11-30,Sinaloa,Personal,21799.04,0,0
+C02723,2026-11-30,Morelos,Personal,10170.42,0,0
+C02724,2026-11-30,Aguascalientes,Personal,21115.86,0,0
+C02725,2026-11-30,Nayarit,Consumo,1749.05,0,0
+C02726,2026-11-30,Morelos,Personal,9581.41,45,9581.41
+C02727,2026-11-30,Michoacán,Microcredito,18787.15,0,0
+C02728,2026-11-30,Tabasco,Personal,54854.46,15,0
+C02729,2026-11-30,Sonora,Consumo,21709.47,0,0
+C02730,2026-11-30,Quintana Roo,Microcredito,17079.56,15,0
+C02731,2026-11-30,Quintana Roo,Personal,40090.97,105,40090.97
+C02732,2026-11-30,Hidalgo,Consumo,14084.33,0,0
+C02733,2026-11-30,Tabasco,Consumo,16746.28,15,0
+C02734,2026-11-30,Chihuahua,Personal,12960.04,0,0
+C02735,2026-11-30,Sinaloa,Consumo,42493.62,75,42493.62
+C02736,2026-11-30,Durango,Consumo,15224.33,75,15224.33
+C02737,2026-11-30,Estado de México,Personal,1183.55,105,1183.55
+C02738,2026-11-30,Hidalgo,Microcredito,5727.77,0,0
+C02739,2026-11-30,Tlaxcala,Personal,7374.82,75,7374.82
+C02740,2026-11-30,Aguascalientes,Consumo,2558.81,0,0
+C02741,2026-11-30,Jalisco,Microcredito,23475.48,0,0
+C02742,2026-11-30,Baja California Sur,Personal,2164.02,45,2164.02
+C02743,2026-11-30,Durango,Personal,25565.93,0,0
+C02744,2026-11-30,Chihuahua,Personal,25986.6,0,0
+C02745,2026-11-30,Yucatán,Microcredito,32037.17,75,32037.17
+C02746,2026-11-30,Jalisco,Personal,6469.89,0,0
+C02747,2026-11-30,Chiapas,Microcredito,5386.48,0,0
+C02748,2026-11-30,Tamaulipas,Personal,41244.3,75,41244.3
+C02749,2026-11-30,Jalisco,Personal,11283.98,45,11283.98
+C02750,2026-11-30,Ciudad de México,Personal,13825.21,0,0
+C02751,2026-11-30,Estado de México,Personal,32678.18,45,32678.18
+C02752,2026-11-30,Tamaulipas,Microcredito,30739.46,15,0
+C02753,2026-11-30,Quintana Roo,Consumo,20891.76,15,0
+C02754,2026-11-30,Michoacán,Consumo,21055.48,15,0
+C02755,2026-11-30,Quintana Roo,Personal,2852.85,0,0
+C02756,2026-11-30,Morelos,Personal,13948.05,75,13948.05
+C02757,2026-11-30,Quintana Roo,Consumo,40986.23,0,0
+C02758,2026-11-30,Puebla,Consumo,14825.87,0,0
+C02759,2026-11-30,Chihuahua,Personal,12925.58,45,12925.58
+C02760,2026-11-30,San Luis Potosí,Consumo,5887.24,105,5887.24
+C02761,2026-11-30,Tamaulipas,Microcredito,47388.83,0,0
+C02762,2026-11-30,Ciudad de México,Personal,33067.65,0,0
+C02763,2026-11-30,Tamaulipas,Microcredito,12613.75,0,0
+C02764,2026-11-30,San Luis Potosí,Microcredito,14789.47,45,14789.47
+C02765,2026-11-30,Morelos,Consumo,6522.53,0,0
+C02766,2026-11-30,Nayarit,Consumo,1784.56,45,1784.56
+C02767,2026-11-30,Ciudad de México,Personal,24876.19,0,0
+C02768,2026-11-30,Chihuahua,Personal,41741.28,15,0
+C02769,2026-11-30,Ciudad de México,Personal,4210.88,0,0
+C02770,2026-11-30,Veracruz,Consumo,4924.8,0,0
+C02771,2026-11-30,Tlaxcala,Personal,14691.0,75,14691.0
+C02772,2026-11-30,Sonora,Consumo,31406.98,15,0
+C02773,2026-11-30,Sonora,Microcredito,14595.87,0,0
+C02774,2026-11-30,Querétaro,Microcredito,4816.28,15,0
+C02775,2026-11-30,Morelos,Consumo,9280.77,0,0
+C02776,2026-11-30,Michoacán,Microcredito,3309.41,15,0
+C02777,2026-11-30,Guerrero,Consumo,7045.93,0,0
+C02778,2026-11-30,Tabasco,Microcredito,20414.88,0,0
+C02779,2026-11-30,Aguascalientes,Consumo,18061.42,0,0
+C02780,2026-11-30,Zacatecas,Microcredito,35372.27,0,0
+C02781,2026-11-30,Durango,Microcredito,4631.08,0,0
+C02782,2026-11-30,Guerrero,Consumo,35398.4,15,0
+C02783,2026-11-30,Baja California Sur,Microcredito,6296.3,15,0
+C02784,2026-11-30,Quintana Roo,Personal,1296.34,0,0
+C02785,2026-11-30,San Luis Potosí,Consumo,4467.75,15,0
+C02786,2026-11-30,Morelos,Microcredito,31769.55,0,0
+C02787,2026-11-30,Baja California,Personal,2688.98,45,2688.98
+C02788,2026-11-30,Colima,Personal,15278.05,0,0
+C02789,2026-11-30,Estado de México,Personal,3640.25,0,0
+C02790,2026-11-30,Tlaxcala,Consumo,3899.91,15,0
+C02791,2026-11-30,Morelos,Microcredito,44639.51,0,0
+C02792,2026-11-30,Morelos,Consumo,6885.11,0,0
+C02793,2026-11-30,Tabasco,Microcredito,1024.91,45,1024.91
+C02794,2026-11-30,Quintana Roo,Personal,4407.73,0,0
+C02795,2026-11-30,Puebla,Microcredito,19927.05,0,0
+C02796,2026-11-30,Hidalgo,Personal,11167.22,45,11167.22
+C02797,2026-11-30,Yucatán,Personal,25329.22,0,0
+C02798,2026-11-30,Chihuahua,Personal,20695.03,45,20695.03
+C02799,2026-11-30,Coahuila,Microcredito,7832.81,0,0
+C02800,2026-11-30,San Luis Potosí,Microcredito,4730.16,0,0
+C02801,2026-11-30,Quintana Roo,Consumo,906.09,0,0
+C02802,2026-11-30,Oaxaca,Consumo,17943.25,0,0
+C02803,2026-11-30,Coahuila,Microcredito,16593.03,0,0
+C02804,2026-11-30,Zacatecas,Microcredito,21358.76,0,0
+C02805,2026-11-30,Colima,Consumo,15839.36,15,0
+C02806,2026-11-30,Nayarit,Personal,23762.92,15,0
+C02807,2026-11-30,Yucatán,Microcredito,24072.28,15,0
+C02808,2026-11-30,Estado de México,Personal,18985.13,0,0
+C02809,2026-11-30,Hidalgo,Consumo,10809.09,0,0
+C02810,2026-11-30,Oaxaca,Consumo,3213.57,0,0
+C02811,2026-11-30,Guanajuato,Microcredito,13254.96,0,0
+C02812,2026-11-30,Guanajuato,Microcredito,8058.22,45,8058.22
+C02813,2026-11-30,Tamaulipas,Consumo,4031.7,0,0
+C02814,2026-11-30,Colima,Personal,3590.93,15,0
+C02815,2026-11-30,Yucatán,Personal,10000.63,0,0
+C02816,2026-11-30,Veracruz,Consumo,37756.53,0,0
+C02817,2026-11-30,Campeche,Consumo,19256.79,105,19256.79
+C02818,2026-11-30,Michoacán,Personal,34205.97,0,0
+C02819,2026-11-30,Aguascalientes,Consumo,2290.94,0,0
+C02820,2026-11-30,Hidalgo,Consumo,43679.29,45,43679.29
+C02821,2026-11-30,Yucatán,Microcredito,10455.88,15,0
+C02822,2026-11-30,Aguascalientes,Personal,8400.98,0,0
+C02823,2026-11-30,Colima,Consumo,47495.22,15,0
+C02824,2026-11-30,Tlaxcala,Microcredito,12025.6,0,0
+C02825,2026-11-30,Hidalgo,Consumo,1040.36,0,0
+C02826,2026-11-30,Chihuahua,Consumo,4068.51,0,0
+C02827,2026-11-30,Coahuila,Consumo,11595.26,0,0
+C02828,2026-11-30,Morelos,Microcredito,16720.81,0,0
+C02829,2026-11-30,Tamaulipas,Consumo,33777.36,0,0
+C02830,2026-11-30,Jalisco,Personal,16820.2,45,16820.2
+C02831,2026-11-30,Querétaro,Microcredito,3468.06,0,0
+C02832,2026-11-30,Estado de México,Consumo,34791.11,45,34791.11
+C02833,2026-11-30,Coahuila,Consumo,27865.96,0,0
+C02834,2026-11-30,Veracruz,Consumo,20785.36,0,0
+C02835,2026-11-30,Nuevo León,Consumo,4699.34,0,0
+C02836,2026-11-30,Baja California Sur,Consumo,5767.49,15,0
+C02837,2026-11-30,Guerrero,Consumo,31084.67,0,0
+C02838,2026-11-30,Querétaro,Consumo,10258.89,0,0
+C02839,2026-11-30,Baja California,Personal,3113.1,0,0
+C02840,2026-11-30,Zacatecas,Consumo,45131.64,0,0
+C02841,2026-11-30,Durango,Consumo,5906.19,0,0
+C02842,2026-11-30,Campeche,Personal,13196.76,0,0
+C02843,2026-11-30,Tamaulipas,Consumo,11937.88,0,0
+C02844,2026-11-30,Chiapas,Microcredito,5232.82,45,5232.82
+C02845,2026-11-30,Chiapas,Consumo,10645.96,0,0
+C02846,2026-11-30,San Luis Potosí,Personal,36030.96,0,0
+C02847,2026-11-30,Quintana Roo,Personal,3724.53,0,0
+C02848,2026-11-30,Baja California,Microcredito,19164.04,0,0
+C02849,2026-11-30,Baja California Sur,Consumo,30253.03,0,0
+C02850,2026-11-30,Veracruz,Consumo,29868.01,15,0
+C02851,2026-11-30,Oaxaca,Microcredito,19009.79,0,0
+C02852,2026-11-30,Chiapas,Microcredito,412.55,105,412.55
+C02853,2026-11-30,Chiapas,Personal,17766.28,0,0
+C02854,2026-11-30,Nuevo León,Microcredito,16177.89,0,0
+C02855,2026-11-30,Morelos,Microcredito,5668.78,0,0
+C02856,2026-11-30,Ciudad de México,Personal,34027.6,0,0
+C02857,2026-11-30,Sinaloa,Consumo,25221.78,0,0
+C02858,2026-11-30,Baja California Sur,Consumo,13314.62,0,0
+C02859,2026-11-30,Guanajuato,Microcredito,42239.07,0,0
+C02860,2026-11-30,Durango,Personal,24610.93,0,0
+C02861,2026-11-30,Baja California,Microcredito,1960.4,0,0
+C02862,2026-11-30,Chihuahua,Microcredito,22100.76,75,22100.76
+C02863,2026-11-30,Quintana Roo,Consumo,19989.92,0,0
+C02864,2026-11-30,San Luis Potosí,Microcredito,31984.05,0,0
+C02865,2026-11-30,Chiapas,Consumo,24565.25,0,0
+C02866,2026-11-30,Estado de México,Consumo,11649.45,0,0
+C02867,2026-11-30,Oaxaca,Personal,7755.77,0,0
+C02868,2026-11-30,Puebla,Personal,29551.86,75,29551.86
+C02869,2026-11-30,Guerrero,Consumo,14210.35,0,0
+C02870,2026-11-30,Oaxaca,Personal,41348.45,0,0
+C02871,2026-11-30,San Luis Potosí,Consumo,8059.12,45,8059.12
+C02872,2026-11-30,Chiapas,Microcredito,750.51,15,0
+C02873,2026-11-30,Yucatán,Microcredito,17901.91,0,0
+C02874,2026-11-30,Baja California,Personal,7052.34,15,0
+C02875,2026-11-30,Estado de México,Microcredito,6949.81,0,0
+C02876,2026-11-30,Nuevo León,Consumo,8583.91,105,8583.91
+C02877,2026-11-30,Oaxaca,Personal,18416.19,15,0
+C02878,2026-11-30,Puebla,Consumo,28591.01,15,0
+C02879,2026-11-30,Baja California,Consumo,9880.16,0,0
+C02880,2026-11-30,Sonora,Microcredito,6387.03,45,6387.03
+C02881,2026-11-30,San Luis Potosí,Microcredito,3556.98,45,3556.98
+C02882,2026-11-30,Ciudad de México,Consumo,14577.71,0,0
+C02883,2026-11-30,Guanajuato,Personal,16212.97,0,0
+C02884,2026-11-30,Hidalgo,Microcredito,4872.73,0,0
+C02885,2026-11-30,Coahuila,Microcredito,15279.22,0,0
+C02886,2026-11-30,Tabasco,Personal,31489.02,15,0
+C02887,2026-11-30,Tlaxcala,Personal,4194.16,0,0
+C02888,2026-11-30,Hidalgo,Consumo,44822.73,75,44822.73
+C02889,2026-11-30,Tabasco,Personal,53132.56,0,0
+C02890,2026-11-30,Oaxaca,Microcredito,9721.62,45,9721.62
+C02891,2026-11-30,Durango,Microcredito,20190.85,0,0
+C02892,2026-11-30,San Luis Potosí,Personal,5724.36,15,0
+C02893,2026-11-30,Veracruz,Personal,16281.53,15,0
+C02894,2026-11-30,Guanajuato,Personal,21896.51,0,0
+C02895,2026-11-30,Chiapas,Microcredito,40912.44,0,0
+C02896,2026-11-30,San Luis Potosí,Consumo,7626.82,0,0
+C02897,2026-11-30,Estado de México,Personal,3317.62,15,0
+C02898,2026-11-30,Quintana Roo,Consumo,12467.69,0,0
+C02899,2026-11-30,Querétaro,Microcredito,20008.34,15,0
+C02900,2026-11-30,Hidalgo,Personal,5387.41,0,0
+C02901,2026-11-30,Aguascalientes,Microcredito,1952.82,0,0
+C02902,2026-11-30,Nuevo León,Microcredito,4819.7,15,0
+C02903,2026-11-30,Yucatán,Consumo,4835.76,0,0
+C02904,2026-11-30,Durango,Microcredito,33525.51,15,0
+C02905,2026-11-30,Querétaro,Consumo,36481.3,0,0
+C02906,2026-11-30,Puebla,Personal,4465.41,0,0
+C02907,2026-11-30,Tamaulipas,Consumo,2644.94,0,0
+C02908,2026-11-30,Campeche,Personal,16311.84,0,0
+C02909,2026-11-30,Chihuahua,Microcredito,2433.58,0,0
+C02910,2026-11-30,Guanajuato,Microcredito,22756.88,45,22756.88
+C02911,2026-11-30,Durango,Microcredito,1402.97,0,0
+C02912,2026-11-30,San Luis Potosí,Microcredito,34077.73,0,0
+C02913,2026-11-30,Chihuahua,Consumo,8844.86,0,0
+C02914,2026-11-30,Oaxaca,Personal,22822.43,0,0
+C02915,2026-11-30,Oaxaca,Consumo,3940.58,15,0
+C02916,2026-11-30,Estado de México,Personal,26440.69,15,0
+C02917,2026-11-30,Tabasco,Personal,8809.34,45,8809.34
+C02918,2026-11-30,San Luis Potosí,Personal,8627.16,0,0
+C02919,2026-11-30,Estado de México,Personal,38685.01,0,0
+C02920,2026-11-30,Durango,Personal,24205.35,0,0
+C02921,2026-11-30,Estado de México,Consumo,1644.47,105,1644.47
+C02922,2026-11-30,Tamaulipas,Personal,11328.76,15,0
+C02923,2026-11-30,Puebla,Personal,25168.56,0,0
+C02924,2026-11-30,Durango,Consumo,27038.39,75,27038.39
+C02925,2026-11-30,Tamaulipas,Microcredito,4524.86,0,0
+C02926,2026-11-30,Oaxaca,Personal,13472.11,0,0
+C02927,2026-11-30,Puebla,Microcredito,2727.77,15,0
+C02928,2026-11-30,Chiapas,Microcredito,3084.47,0,0
+C02929,2026-11-30,Baja California Sur,Consumo,28464.48,0,0
+C02930,2026-11-30,Chiapas,Microcredito,4808.6,0,0
+C02931,2026-11-30,Jalisco,Personal,5991.64,0,0
+C02932,2026-11-30,Morelos,Microcredito,40573.33,75,40573.33
+C02933,2026-11-30,Jalisco,Microcredito,1794.41,75,1794.41
+C02934,2026-11-30,Baja California,Consumo,6572.06,0,0
+C02935,2026-11-30,Querétaro,Personal,14047.76,0,0
+C02936,2026-11-30,Estado de México,Personal,16375.18,75,16375.18
+C02937,2026-11-30,Tlaxcala,Microcredito,6261.65,0,0
+C02938,2026-11-30,Querétaro,Consumo,5593.04,45,5593.04
+C02939,2026-11-30,Zacatecas,Microcredito,47284.23,0,0
+C02940,2026-11-30,Guerrero,Microcredito,13334.37,0,0
+C02941,2026-11-30,Durango,Personal,14260.66,0,0
+C02942,2026-11-30,Durango,Consumo,3513.4,0,0
+C02943,2026-11-30,Nuevo León,Microcredito,13794.16,0,0
+C02944,2026-11-30,Puebla,Microcredito,4031.85,0,0
+C02945,2026-11-30,Guanajuato,Consumo,5153.14,0,0
+C02946,2026-11-30,Baja California,Personal,10117.21,0,0
+C02947,2026-11-30,Durango,Microcredito,8883.92,0,0
+C02948,2026-11-30,Tamaulipas,Personal,19935.88,105,19935.88
+C02949,2026-11-30,Chiapas,Personal,5926.2,105,5926.2
+C02950,2026-11-30,Sonora,Personal,5138.38,0,0
+C02951,2026-11-30,Querétaro,Consumo,5577.43,0,0
+C02952,2026-11-30,Campeche,Microcredito,12502.72,0,0
+C02953,2026-11-30,Sonora,Microcredito,3285.04,15,0
+C02954,2026-11-30,Michoacán,Microcredito,16091.26,0,0
+C02955,2026-11-30,Michoacán,Consumo,5031.12,0,0
+C02956,2026-11-30,Jalisco,Personal,6538.72,0,0
+C02957,2026-11-30,Morelos,Consumo,960.25,0,0
+C02958,2026-11-30,Baja California,Personal,20213.25,0,0
+C02959,2026-11-30,Quintana Roo,Consumo,50979.62,75,50979.62
+C02960,2026-11-30,Coahuila,Consumo,27050.5,15,0
+C02961,2026-11-30,Tlaxcala,Consumo,10274.02,0,0
+C02962,2026-11-30,Durango,Personal,28845.94,0,0
+C02963,2026-11-30,Colima,Personal,8960.57,45,8960.57
+C02964,2026-11-30,Colima,Consumo,19164.61,15,0
+C02965,2026-11-30,Colima,Consumo,42911.42,15,0
+C02966,2026-11-30,Campeche,Personal,13721.17,45,13721.17
+C02967,2026-11-30,Chiapas,Microcredito,9956.79,105,9956.79
+C02968,2026-11-30,Durango,Personal,7563.56,45,7563.56
+C02969,2026-11-30,Sonora,Microcredito,18062.69,75,18062.69
+C02970,2026-11-30,Tlaxcala,Consumo,4378.45,15,0
+C02971,2026-11-30,Chiapas,Consumo,11695.05,0,0
+C02972,2026-11-30,Baja California,Personal,28806.07,0,0
+C02973,2026-11-30,San Luis Potosí,Consumo,36157.1,15,0
+C02974,2026-11-30,Coahuila,Personal,10698.38,105,10698.38
+C02975,2026-11-30,Nuevo León,Microcredito,7094.74,75,7094.74
+C02976,2026-11-30,Jalisco,Personal,15446.47,15,0
+C02977,2026-11-30,Sinaloa,Consumo,1410.42,75,1410.42
+C02978,2026-11-30,Yucatán,Consumo,23573.69,45,23573.69
+C02979,2026-11-30,Ciudad de México,Personal,3823.29,75,3823.29
+C02980,2026-11-30,Veracruz,Personal,9066.24,0,0
+C02981,2026-11-30,Guanajuato,Personal,20255.0,45,20255.0
+C02982,2026-11-30,Chihuahua,Consumo,25321.3,105,25321.3
+C02983,2026-11-30,Sinaloa,Personal,6705.32,75,6705.32
+C02984,2026-11-30,Hidalgo,Personal,47938.83,45,47938.83
+C02985,2026-11-30,Guanajuato,Consumo,15435.64,0,0
+C02986,2026-11-30,Campeche,Microcredito,42730.84,0,0
+C02987,2026-11-30,Tabasco,Personal,28030.0,45,28030.0
+C02988,2026-11-30,Campeche,Personal,35816.94,0,0
+C02989,2026-11-30,Aguascalientes,Microcredito,42266.41,0,0
+C02990,2026-11-30,Tlaxcala,Personal,9821.9,0,0
+C02991,2026-11-30,Sinaloa,Consumo,6529.06,0,0
+C02992,2026-11-30,Quintana Roo,Consumo,24841.32,0,0
+C02993,2026-11-30,Nayarit,Microcredito,2221.45,15,0
+C02994,2026-11-30,Chiapas,Personal,26517.44,0,0
+C02995,2026-11-30,Baja California Sur,Personal,17423.38,45,17423.38
+C02996,2026-11-30,Guanajuato,Consumo,3959.38,45,3959.38
+C02997,2026-11-30,Nayarit,Consumo,1396.54,45,1396.54
+C02998,2026-11-30,Nuevo León,Microcredito,29673.1,0,0
+C02999,2026-11-30,Morelos,Microcredito,2728.25,0,0
+C03000,2026-11-30,Veracruz,Consumo,2063.06,75,2063.06
+C03001,2026-11-30,Querétaro,Personal,7601.0,0,0
+C03002,2026-11-30,Guanajuato,Consumo,6846.6,0,0
+C03003,2026-11-30,Tlaxcala,Microcredito,17114.71,45,17114.71
+C03004,2026-11-30,Oaxaca,Microcredito,3311.48,0,0
+C03005,2026-11-30,Querétaro,Microcredito,14852.84,0,0
+C03006,2026-11-30,Chihuahua,Consumo,7277.5,45,7277.5
+C03007,2026-11-30,Aguascalientes,Personal,18028.71,0,0
+C03008,2026-11-30,Estado de México,Personal,28023.39,75,28023.39
+C03009,2026-11-30,Aguascalientes,Consumo,21908.76,0,0
+C03010,2026-11-30,Morelos,Consumo,401.85,0,0
+C03011,2026-11-30,Tlaxcala,Consumo,16086.6,0,0
+C03012,2026-11-30,Puebla,Consumo,4005.73,0,0
+C03013,2026-11-30,Guanajuato,Microcredito,7097.32,45,7097.32
+C03014,2026-11-30,Baja California Sur,Microcredito,7311.39,45,7311.39
+C03015,2026-11-30,Morelos,Microcredito,39483.56,15,0
+C03016,2026-11-30,Puebla,Personal,1514.03,15,0
+C03017,2026-11-30,Puebla,Microcredito,27159.76,15,0
+C03018,2026-11-30,Querétaro,Microcredito,17246.96,15,0
+C03019,2026-11-30,Zacatecas,Microcredito,4389.49,0,0
+C03020,2026-11-30,Sonora,Microcredito,51987.8,0,0
+C03021,2026-11-30,Tabasco,Consumo,3186.95,45,3186.95
+C03022,2026-11-30,Tlaxcala,Consumo,17973.92,0,0
+C03023,2026-11-30,Jalisco,Consumo,20952.65,15,0
+C03024,2026-11-30,Tabasco,Consumo,7139.01,45,7139.01
+C03025,2026-11-30,Guerrero,Microcredito,50532.89,0,0
+C03026,2026-11-30,Oaxaca,Microcredito,2339.32,45,2339.32
+C03027,2026-11-30,Nuevo León,Consumo,30127.22,0,0
+C03028,2026-11-30,Chihuahua,Consumo,3134.28,0,0
+C03029,2026-11-30,Nuevo León,Microcredito,2651.02,0,0
+C03030,2026-11-30,Michoacán,Consumo,21680.78,0,0
+C03031,2026-11-30,Baja California Sur,Personal,4735.23,0,0
+C03032,2026-11-30,Aguascalientes,Microcredito,5817.89,15,0
+C03033,2026-11-30,Aguascalientes,Personal,38666.4,0,0
+C03034,2026-11-30,Colima,Consumo,1153.57,0,0
+C03035,2026-11-30,Tlaxcala,Microcredito,2218.73,0,0
+C03036,2026-11-30,Campeche,Microcredito,14296.65,0,0
+C03037,2026-11-30,Zacatecas,Personal,17977.58,0,0
+C03038,2026-11-30,Zacatecas,Personal,24496.6,0,0
+C03039,2026-11-30,Querétaro,Consumo,16491.76,15,0
+C03040,2026-11-30,Nayarit,Personal,18436.37,105,18436.37
+C03041,2026-11-30,Michoacán,Consumo,31092.73,0,0
+C03042,2026-11-30,Michoacán,Personal,43448.96,0,0
+C03043,2026-11-30,Guerrero,Consumo,31897.32,15,0
+C03044,2026-11-30,Baja California Sur,Personal,28129.32,0,0
+C03045,2026-11-30,Sinaloa,Microcredito,9344.83,15,0
+C03046,2026-11-30,Sinaloa,Personal,2402.99,0,0
+C03047,2026-11-30,Morelos,Microcredito,41980.1,0,0
+C03048,2026-11-30,Puebla,Consumo,2425.96,0,0
+C03049,2026-11-30,Yucatán,Consumo,11107.13,75,11107.13
+C03050,2026-11-30,Guanajuato,Personal,31887.98,45,31887.98
+C03051,2026-11-30,Guerrero,Microcredito,2944.29,0,0
+C03052,2026-11-30,Morelos,Consumo,19243.95,15,0
+C03053,2026-11-30,Zacatecas,Microcredito,9270.98,75,9270.98
+C03054,2026-11-30,Ciudad de México,Personal,24577.7,105,24577.7
+C03055,2026-11-30,San Luis Potosí,Consumo,21299.84,0,0
+C03056,2026-11-30,Baja California,Personal,31714.91,15,0
+C03057,2026-11-30,Ciudad de México,Personal,1402.6,0,0
+C03058,2026-11-30,Querétaro,Consumo,8438.55,0,0
+C03059,2026-11-30,Coahuila,Microcredito,27421.22,0,0
+C03060,2026-11-30,Durango,Microcredito,27043.22,15,0
+C03061,2026-11-30,Nuevo León,Microcredito,31741.36,45,31741.36
+C03062,2026-11-30,Querétaro,Consumo,27991.23,15,0
+C03063,2026-11-30,Chiapas,Microcredito,31550.73,75,31550.73
+C03064,2026-11-30,Quintana Roo,Microcredito,4029.18,0,0
+C03065,2026-11-30,Baja California,Personal,4615.57,15,0
+C03066,2026-11-30,Morelos,Microcredito,12575.33,15,0
+C03067,2026-11-30,Oaxaca,Consumo,4137.38,15,0
+C03068,2026-11-30,Jalisco,Consumo,7758.93,75,7758.93
+C03069,2026-11-30,Tamaulipas,Microcredito,12242.18,75,12242.18
+C03070,2026-11-30,Baja California,Microcredito,1786.65,0,0
+C03071,2026-11-30,Nayarit,Consumo,3596.76,45,3596.76
+C03072,2026-11-30,Baja California Sur,Consumo,20989.09,0,0
+C03073,2026-11-30,Tabasco,Personal,19108.07,0,0
+C03074,2026-11-30,Oaxaca,Personal,32098.57,0,0
+C03075,2026-11-30,Guerrero,Microcredito,5999.73,0,0
+C03076,2026-11-30,Oaxaca,Personal,23481.96,0,0
+C03077,2026-11-30,Tlaxcala,Personal,11277.14,45,11277.14
+C03078,2026-11-30,Coahuila,Consumo,26816.01,0,0
+C03079,2026-11-30,Zacatecas,Personal,174.76,75,174.76
+C03080,2026-11-30,Michoacán,Consumo,40023.44,0,0
+C03081,2026-11-30,Sinaloa,Consumo,9307.56,15,0
+C03082,2026-11-30,Yucatán,Microcredito,26027.69,45,26027.69
+C03083,2026-11-30,Estado de México,Microcredito,14111.84,45,14111.84
+C03084,2026-11-30,Chiapas,Personal,19595.96,0,0
+C03085,2026-11-30,Campeche,Personal,24424.19,45,24424.19
+C03086,2026-11-30,Morelos,Microcredito,31232.27,0,0
+C03087,2026-11-30,Jalisco,Personal,20924.94,0,0
+C03088,2026-11-30,Chiapas,Personal,11427.96,0,0
+C03089,2026-11-30,Oaxaca,Microcredito,44644.71,15,0
+C03090,2026-11-30,Colima,Microcredito,6827.95,0,0
+C03091,2026-11-30,Tlaxcala,Personal,1109.0,0,0
+C03092,2026-11-30,Sonora,Personal,8136.6,0,0
+C03093,2026-11-30,Yucatán,Microcredito,16926.16,0,0
+C03094,2026-11-30,Veracruz,Consumo,16321.24,0,0
+C03095,2026-11-30,Estado de México,Microcredito,3748.41,15,0
+C03096,2026-11-30,Sinaloa,Personal,47601.08,45,47601.08
+C03097,2026-11-30,Colima,Consumo,415.25,0,0
+C03098,2026-11-30,Puebla,Consumo,7840.98,0,0
+C03099,2026-11-30,Ciudad de México,Personal,2529.72,0,0
+C03100,2026-11-30,Campeche,Personal,7160.94,0,0
+C03101,2026-11-30,Michoacán,Personal,20527.83,15,0
+C03102,2026-11-30,Baja California,Consumo,8166.45,0,0
+C03103,2026-11-30,Coahuila,Microcredito,17982.87,45,17982.87
+C03104,2026-11-30,Colima,Microcredito,3396.38,75,3396.38
+C03105,2026-11-30,Sonora,Consumo,10684.75,0,0
+C03106,2026-11-30,Morelos,Personal,21651.27,0,0
+C03107,2026-11-30,Querétaro,Personal,13941.37,0,0
+C03108,2026-11-30,Campeche,Consumo,11826.99,0,0
+C03109,2026-11-30,Guerrero,Personal,16123.96,0,0
+C03110,2026-11-30,Guerrero,Consumo,10898.23,0,0
+C03111,2026-11-30,Puebla,Personal,9026.84,0,0
+C03112,2026-11-30,Yucatán,Personal,17446.15,15,0
+C03113,2026-11-30,Oaxaca,Microcredito,22563.72,75,22563.72
+C03114,2026-11-30,Sonora,Microcredito,4016.9,15,0
+C03115,2026-11-30,Querétaro,Consumo,15894.7,0,0
+C03116,2026-11-30,Michoacán,Personal,24798.72,15,0
+C03117,2026-11-30,Nuevo León,Microcredito,3807.47,0,0
+C03118,2026-11-30,Estado de México,Personal,3830.15,0,0
+C03119,2026-11-30,Querétaro,Consumo,7518.26,0,0
+C03120,2026-11-30,Aguascalientes,Microcredito,664.84,0,0
+C03121,2026-11-30,Chiapas,Consumo,4377.64,0,0
+C03122,2026-11-30,Veracruz,Personal,1760.03,0,0
+C03123,2026-11-30,Nayarit,Personal,13342.68,15,0
+C03124,2026-11-30,Aguascalientes,Microcredito,3546.79,15,0
+C03125,2026-11-30,Aguascalientes,Personal,3528.74,0,0
+C03126,2026-11-30,Chihuahua,Personal,11540.41,0,0
+C03127,2026-11-30,Tabasco,Microcredito,11475.99,0,0
+C03128,2026-11-30,Puebla,Microcredito,8023.05,0,0
+C03129,2026-11-30,Sinaloa,Personal,190.52,0,0
+C03130,2026-11-30,Baja California Sur,Personal,18403.55,0,0
+C03131,2026-11-30,Michoacán,Personal,44744.53,0,0
+C03132,2026-11-30,Quintana Roo,Personal,14024.3,45,14024.3
+C03133,2026-11-30,Chiapas,Consumo,11287.99,0,0
+C03134,2026-11-30,Guerrero,Personal,2933.17,0,0
+C03135,2026-11-30,Coahuila,Personal,20765.97,0,0
+C03136,2026-11-30,San Luis Potosí,Consumo,43282.34,0,0
+C03137,2026-11-30,San Luis Potosí,Microcredito,18599.1,0,0
+C03138,2026-11-30,Nayarit,Consumo,8586.2,75,8586.2
+C03139,2026-11-30,Chiapas,Microcredito,4454.01,0,0
+C03140,2026-11-30,Ciudad de México,Consumo,7641.22,105,7641.22
+C03141,2026-11-30,Coahuila,Consumo,7104.32,0,0
+C03142,2026-11-30,Durango,Microcredito,36938.87,0,0
+C03143,2026-11-30,Querétaro,Microcredito,2538.88,0,0
+C03144,2026-11-30,Ciudad de México,Consumo,10362.93,45,10362.93
+C03145,2026-11-30,Baja California,Microcredito,7151.01,0,0
+C03146,2026-11-30,Sinaloa,Personal,2408.74,75,2408.74
+C03147,2026-11-30,Baja California Sur,Personal,15831.02,0,0
+C03148,2026-11-30,Nayarit,Consumo,23272.28,45,23272.28
+C03149,2026-11-30,Chiapas,Microcredito,9219.57,0,0
+C03150,2026-11-30,Michoacán,Consumo,5787.12,0,0
+C03151,2026-11-30,Yucatán,Microcredito,3854.95,0,0
+C03152,2026-11-30,Jalisco,Consumo,11973.34,0,0
+C03153,2026-11-30,Quintana Roo,Consumo,7258.74,15,0
+C03154,2026-11-30,Michoacán,Microcredito,53185.09,15,0
+C03155,2026-11-30,Tlaxcala,Personal,24472.72,0,0
+C03156,2026-11-30,Yucatán,Personal,12486.4,15,0
+C03157,2026-11-30,Aguascalientes,Microcredito,9292.93,0,0
+C03158,2026-11-30,Estado de México,Consumo,14816.24,0,0
+C03159,2026-11-30,Sonora,Personal,9149.73,15,0
+C03160,2026-11-30,Tabasco,Personal,50317.15,0,0
+C03161,2026-11-30,Sinaloa,Consumo,26546.08,0,0
+C03162,2026-11-30,Aguascalientes,Microcredito,35662.47,15,0
+C03163,2026-11-30,Oaxaca,Personal,989.31,0,0
+C03164,2026-11-30,Michoacán,Consumo,7710.3,15,0
+C03165,2026-11-30,Jalisco,Consumo,20233.85,0,0
+C03166,2026-11-30,Tlaxcala,Microcredito,22544.45,0,0
+C03167,2026-11-30,Tamaulipas,Personal,7517.96,15,0
+C03168,2026-11-30,Veracruz,Microcredito,38881.79,0,0
+C03169,2026-11-30,San Luis Potosí,Microcredito,13024.13,0,0
+C03170,2026-11-30,Jalisco,Personal,40896.09,0,0
+C03171,2026-11-30,Baja California Sur,Consumo,1595.15,105,1595.15
+C03172,2026-11-30,Guerrero,Microcredito,2198.89,0,0
+C03173,2026-11-30,Estado de México,Microcredito,12363.69,15,0
+C03174,2026-11-30,Chiapas,Consumo,27218.89,0,0
+C03175,2026-11-30,Coahuila,Microcredito,1918.14,0,0
+C03176,2026-11-30,Tamaulipas,Consumo,29301.12,15,0
+C03177,2026-11-30,Baja California Sur,Personal,8024.17,0,0
+C03178,2026-11-30,Michoacán,Personal,4085.75,0,0
+C03179,2026-11-30,Zacatecas,Personal,25809.38,0,0
+C03180,2026-11-30,Guerrero,Consumo,20527.59,45,20527.59
+C03181,2026-11-30,Sonora,Personal,13716.76,75,13716.76
+C03182,2026-11-30,Veracruz,Personal,10666.3,0,0
+C03183,2026-11-30,Guerrero,Personal,22284.88,0,0
+C03184,2026-11-30,Querétaro,Personal,9422.69,45,9422.69
+C03185,2026-11-30,Baja California,Microcredito,44106.1,0,0
+C03186,2026-11-30,Chiapas,Consumo,19041.19,0,0
+C03187,2026-11-30,Guanajuato,Consumo,28859.12,0,0
+C03188,2026-11-30,Aguascalientes,Microcredito,1020.03,0,0
+C03189,2026-11-30,Hidalgo,Consumo,11014.22,0,0
+C03190,2026-11-30,Jalisco,Microcredito,5437.63,0,0
+C03191,2026-11-30,Ciudad de México,Personal,47103.07,0,0
+C03192,2026-11-30,Durango,Microcredito,2293.55,105,2293.55
+C03193,2026-11-30,Hidalgo,Personal,13783.14,0,0
+C03194,2026-11-30,Puebla,Personal,22285.29,0,0
+C03195,2026-11-30,Ciudad de México,Personal,42519.28,0,0
+C03196,2026-11-30,Quintana Roo,Personal,25810.34,0,0
+C03197,2026-11-30,Quintana Roo,Consumo,4249.95,0,0
+C03198,2026-11-30,Campeche,Personal,1763.98,15,0
+C03199,2026-11-30,Sinaloa,Personal,1838.46,0,0
+C03200,2026-11-30,Michoacán,Personal,2463.75,45,2463.75
+C03201,2026-11-30,Tamaulipas,Microcredito,20280.27,105,20280.27
+C03202,2026-11-30,Aguascalientes,Consumo,11769.45,0,0
+C03203,2026-11-30,Coahuila,Consumo,28392.66,0,0
+C03204,2026-11-30,Chiapas,Personal,1193.94,0,0
+C03205,2026-11-30,Morelos,Microcredito,12926.55,0,0
+C03206,2026-11-30,Tamaulipas,Consumo,39847.91,15,0
+C03207,2026-11-30,Tlaxcala,Consumo,28521.66,0,0
+C03208,2026-11-30,Veracruz,Microcredito,6129.95,0,0
+C03209,2026-11-30,Quintana Roo,Consumo,7826.3,0,0
+C03210,2026-11-30,San Luis Potosí,Microcredito,12772.56,0,0
+C03211,2026-11-30,Querétaro,Personal,973.92,45,973.92
+C03212,2026-11-30,Sinaloa,Personal,15219.43,15,0
+C03213,2026-11-30,Morelos,Microcredito,20233.9,0,0
+C03214,2026-11-30,Querétaro,Personal,17381.22,0,0
+C03215,2026-11-30,Campeche,Consumo,18242.07,0,0
+C03216,2026-11-30,Chiapas,Consumo,14611.88,0,0
+C03217,2026-11-30,Zacatecas,Consumo,13429.03,105,13429.03
+C03218,2026-11-30,Puebla,Consumo,3225.61,0,0
+C03219,2026-11-30,Nayarit,Microcredito,5165.81,0,0
+C03220,2026-11-30,Nuevo León,Personal,19886.93,0,0
+C03221,2026-11-30,Sinaloa,Personal,13317.32,0,0
+C03222,2026-11-30,Quintana Roo,Consumo,37536.95,0,0
+C03223,2026-11-30,Veracruz,Consumo,14966.04,15,0
+C03224,2026-11-30,Zacatecas,Consumo,6752.23,15,0
+C03225,2026-11-30,Quintana Roo,Consumo,39802.6,0,0
+C03226,2026-11-30,Estado de México,Microcredito,23396.81,0,0
+C03227,2026-11-30,Sinaloa,Personal,41901.12,0,0
+C03228,2026-11-30,Jalisco,Microcredito,27477.44,45,27477.44
+C03229,2026-11-30,Guerrero,Microcredito,13887.5,0,0
+C03230,2026-11-30,Hidalgo,Personal,44801.5,0,0
+C03231,2026-11-30,Nuevo León,Microcredito,11850.17,15,0
+C03232,2026-11-30,Baja California,Microcredito,25887.28,0,0
+C03233,2026-11-30,Yucatán,Personal,27780.96,0,0
+C03234,2026-11-30,Colima,Consumo,34995.97,0,0
+C03235,2026-11-30,Puebla,Personal,20323.03,15,0
+C03236,2026-11-30,Sonora,Personal,1623.14,15,0
+C03237,2026-11-30,San Luis Potosí,Microcredito,5340.37,0,0
+C03238,2026-11-30,Campeche,Personal,22377.12,15,0
+C03239,2026-11-30,Hidalgo,Microcredito,506.41,15,0
+C03240,2026-11-30,Tabasco,Consumo,19345.07,0,0
+C03241,2026-11-30,Ciudad de México,Personal,16261.33,75,16261.33
+C03242,2026-11-30,Ciudad de México,Personal,23304.35,0,0
+C03243,2026-11-30,Yucatán,Microcredito,25570.57,0,0
+C03244,2026-11-30,Baja California,Consumo,3215.61,0,0
+C03245,2026-11-30,San Luis Potosí,Personal,15325.82,45,15325.82
+C03246,2026-11-30,Estado de México,Microcredito,14221.93,0,0
+C03247,2026-11-30,Oaxaca,Consumo,44041.36,0,0
+C03248,2026-11-30,Chiapas,Microcredito,1210.7,15,0
+C03249,2026-11-30,Chihuahua,Personal,12996.09,0,0
+C03250,2026-11-30,Chiapas,Personal,12574.48,0,0
+C03251,2026-11-30,Puebla,Microcredito,10550.63,15,0
+C03252,2026-11-30,San Luis Potosí,Microcredito,14189.52,15,0
+C03253,2026-11-30,Zacatecas,Consumo,13030.2,0,0
+C03254,2026-11-30,Ciudad de México,Personal,12414.17,0,0
+C03255,2026-11-30,Aguascalientes,Microcredito,949.0,0,0
+C03256,2026-11-30,Chihuahua,Personal,5584.53,45,5584.53
+C03257,2026-11-30,Colima,Personal,14679.35,75,14679.35
+C03258,2026-11-30,Estado de México,Microcredito,10507.27,0,0
+C03259,2026-11-30,Hidalgo,Microcredito,22615.74,105,22615.74
+C03260,2026-11-30,Coahuila,Microcredito,33331.84,15,0
+C03261,2026-11-30,Oaxaca,Microcredito,1653.58,0,0
+C03262,2026-11-30,Guerrero,Consumo,37934.95,45,37934.95
+C03263,2026-11-30,Estado de México,Microcredito,23154.13,0,0
+C03264,2026-11-30,Oaxaca,Microcredito,2639.01,0,0
+C03265,2026-11-30,Baja California Sur,Microcredito,31144.12,0,0
+C03266,2026-11-30,Yucatán,Consumo,26320.09,45,26320.09
+C03267,2026-11-30,Jalisco,Consumo,8371.55,0,0
+C03268,2026-11-30,Oaxaca,Consumo,23518.06,0,0
+C03269,2026-11-30,Baja California,Microcredito,9531.27,75,9531.27
+C03270,2026-11-30,San Luis Potosí,Microcredito,2303.5,75,2303.5
+C03271,2026-11-30,Guerrero,Microcredito,20025.47,0,0
+C03272,2026-11-30,Estado de México,Consumo,6504.99,0,0
+C03273,2026-11-30,Oaxaca,Microcredito,9855.76,0,0
+C03274,2026-11-30,Colima,Personal,2585.51,0,0
+C03275,2026-11-30,Ciudad de México,Consumo,26719.29,15,0
+C03276,2026-11-30,Coahuila,Consumo,25906.84,45,25906.84
+C03277,2026-11-30,Jalisco,Microcredito,29564.16,0,0
+C03278,2026-11-30,Tamaulipas,Consumo,36506.4,45,36506.4
+C03279,2026-11-30,Chiapas,Microcredito,5372.74,0,0
+C03280,2026-11-30,Querétaro,Microcredito,12675.42,0,0
+C03281,2026-11-30,Nuevo León,Microcredito,4073.33,0,0
+C03282,2026-11-30,Coahuila,Consumo,3341.28,0,0
+C03283,2026-11-30,Aguascalientes,Personal,38239.22,0,0
+C03284,2026-11-30,San Luis Potosí,Personal,7206.43,45,7206.43
+C03285,2026-11-30,Sinaloa,Microcredito,31814.95,0,0
+C03286,2026-11-30,Chihuahua,Personal,9434.43,0,0
+C03287,2026-11-30,Quintana Roo,Consumo,35799.4,0,0
+C03288,2026-11-30,Guerrero,Microcredito,10474.56,0,0
+C03289,2026-11-30,Oaxaca,Consumo,12570.89,0,0
+C03290,2026-11-30,Morelos,Microcredito,20507.15,15,0
+C03291,2026-11-30,Querétaro,Personal,4237.66,105,4237.66
+C03292,2026-11-30,Coahuila,Microcredito,10331.87,0,0
+C03293,2026-11-30,Ciudad de México,Microcredito,4838.42,0,0
+C03294,2026-11-30,Guanajuato,Consumo,14480.61,75,14480.61
+C03295,2026-11-30,San Luis Potosí,Personal,17701.75,0,0
+C03296,2026-11-30,Jalisco,Consumo,6491.44,0,0
+C03297,2026-11-30,Tabasco,Consumo,5871.61,0,0
+C03298,2026-11-30,Querétaro,Personal,4681.9,15,0
+C03299,2026-11-30,Yucatán,Consumo,38114.84,0,0
+C03300,2026-11-30,Nayarit,Consumo,45586.64,75,45586.64
+C03301,2026-11-30,Querétaro,Consumo,10730.34,0,0
+C03302,2026-11-30,Guanajuato,Microcredito,2955.74,105,2955.74
+C03303,2026-11-30,Zacatecas,Microcredito,4278.05,45,4278.05
+C03304,2026-11-30,Coahuila,Consumo,7528.48,0,0
+C03305,2026-11-30,Aguascalientes,Microcredito,8080.44,0,0
+C03306,2026-11-30,Estado de México,Personal,17353.62,0,0
+C03307,2026-11-30,Tamaulipas,Consumo,8643.67,0,0
+C03308,2026-11-30,Michoacán,Consumo,12939.58,0,0
+C03309,2026-11-30,Veracruz,Consumo,27877.86,45,27877.86
+C03310,2026-11-30,Nayarit,Personal,27102.48,0,0
+C03311,2026-11-30,Tamaulipas,Personal,16194.33,45,16194.33
+C03312,2026-11-30,Veracruz,Personal,12323.31,0,0
+C03313,2026-11-30,Nayarit,Personal,1844.71,0,0
+C03314,2026-11-30,San Luis Potosí,Personal,7085.29,0,0
+C03315,2026-11-30,Tabasco,Microcredito,5789.38,15,0
+C03316,2026-11-30,Nuevo León,Microcredito,7939.15,0,0
+C03317,2026-11-30,Sonora,Microcredito,28281.12,45,28281.12
+C03318,2026-11-30,Oaxaca,Microcredito,3373.14,105,3373.14
+C03319,2026-11-30,Oaxaca,Consumo,11137.23,0,0
+C03320,2026-11-30,Aguascalientes,Personal,3441.43,0,0
+C03321,2026-11-30,Campeche,Consumo,11081.97,15,0
+C03322,2026-11-30,Chihuahua,Consumo,27283.66,0,0
+C03323,2026-11-30,Veracruz,Consumo,896.26,0,0
+C03324,2026-11-30,Tabasco,Consumo,15522.24,45,15522.24
+C03325,2026-11-30,Michoacán,Personal,41665.22,0,0
+C03326,2026-11-30,Tabasco,Personal,8737.96,45,8737.96
+C03327,2026-11-30,San Luis Potosí,Personal,36956.72,0,0
+C03328,2026-11-30,Tabasco,Consumo,32479.02,0,0
+C03329,2026-11-30,Querétaro,Microcredito,9278.05,0,0
+C03330,2026-11-30,Sinaloa,Consumo,2380.3,0,0
+C03331,2026-11-30,Sinaloa,Consumo,16673.98,0,0
+C03332,2026-11-30,Nuevo León,Consumo,10272.07,0,0
+C03333,2026-11-30,Colima,Microcredito,3194.48,0,0
+C03334,2026-11-30,Colima,Consumo,4161.9,0,0
+C03335,2026-11-30,Ciudad de México,Consumo,12311.09,0,0
+C03336,2026-11-30,Campeche,Microcredito,50161.56,0,0
+C03337,2026-11-30,Tabasco,Personal,4487.24,0,0
+C03338,2026-11-30,Sonora,Microcredito,19683.78,0,0
+C03339,2026-11-30,Querétaro,Microcredito,20490.2,0,0
+C03340,2026-11-30,Guanajuato,Microcredito,1038.1,0,0
+C03341,2026-11-30,Puebla,Personal,36055.97,105,36055.97
+C03342,2026-11-30,San Luis Potosí,Personal,3771.49,0,0
+C03343,2026-11-30,Campeche,Microcredito,30090.57,0,0
+C03344,2026-11-30,Tamaulipas,Personal,12705.06,45,12705.06
+C03345,2026-11-30,Estado de México,Personal,37139.8,0,0
+C03346,2026-11-30,Aguascalientes,Personal,25294.59,0,0
+C03347,2026-11-30,Querétaro,Consumo,12901.5,45,12901.5
+C03348,2026-11-30,Chihuahua,Personal,1854.97,0,0
+C03349,2026-11-30,Coahuila,Personal,2859.38,75,2859.38
+C03350,2026-11-30,Campeche,Personal,7308.58,0,0
+C03351,2026-11-30,Nayarit,Personal,44101.59,0,0
+C03352,2026-11-30,San Luis Potosí,Microcredito,5679.04,0,0
+C03353,2026-11-30,Morelos,Microcredito,11463.72,0,0
+C03354,2026-11-30,Durango,Consumo,17833.89,0,0
+C03355,2026-11-30,Yucatán,Microcredito,25492.84,15,0
+C03356,2026-11-30,Chihuahua,Microcredito,21365.53,0,0
+C03357,2026-11-30,Morelos,Microcredito,4628.35,0,0
+C03358,2026-11-30,Oaxaca,Microcredito,13674.71,0,0
+C03359,2026-11-30,Coahuila,Consumo,25335.63,0,0
+C03360,2026-11-30,Coahuila,Consumo,6917.61,45,6917.61
+C03361,2026-11-30,San Luis Potosí,Consumo,7230.65,0,0
+C03362,2026-11-30,Colima,Microcredito,31825.41,0,0
+C03363,2026-11-30,Hidalgo,Personal,22846.64,0,0
+C03364,2026-11-30,Hidalgo,Personal,2411.69,15,0
+C03365,2026-11-30,Michoacán,Microcredito,19905.91,75,19905.91
+C03366,2026-11-30,Tlaxcala,Personal,14188.73,0,0
+C03367,2026-11-30,Nuevo León,Personal,7271.33,0,0
+C03368,2026-11-30,Baja California,Microcredito,9306.41,15,0
+C03369,2026-11-30,Colima,Consumo,11985.33,0,0
+C03370,2026-11-30,Zacatecas,Personal,8017.59,0,0
+C03371,2026-11-30,Sonora,Personal,6263.23,0,0
+C03372,2026-11-30,Baja California,Personal,2047.35,0,0
+C03373,2026-11-30,Sonora,Consumo,1460.61,15,0
+C03374,2026-11-30,Nayarit,Consumo,3768.63,45,3768.63
+C03375,2026-11-30,Guerrero,Consumo,19428.47,0,0
+C03376,2026-11-30,Querétaro,Microcredito,17001.66,75,17001.66
+C03377,2026-11-30,Estado de México,Consumo,8439.94,0,0
+C03378,2026-11-30,Ciudad de México,Consumo,37300.32,0,0
+C03379,2026-11-30,Chiapas,Microcredito,1302.08,45,1302.08
+C03380,2026-11-30,Michoacán,Personal,2149.39,45,2149.39
+C03381,2026-11-30,San Luis Potosí,Consumo,16574.73,0,0
+C03382,2026-11-30,Ciudad de México,Consumo,4664.1,15,0
+C03383,2026-11-30,Tlaxcala,Consumo,32345.69,0,0
+C03384,2026-11-30,Durango,Personal,19578.09,0,0
+C03385,2026-11-30,Guanajuato,Personal,10861.24,75,10861.24
+C03386,2026-11-30,Tabasco,Microcredito,1396.11,0,0
+C03387,2026-11-30,Yucatán,Microcredito,5837.09,0,0
+C03388,2026-11-30,Nayarit,Microcredito,10738.14,0,0
+C03389,2026-11-30,Tabasco,Consumo,16422.09,0,0
+C03390,2026-11-30,Colima,Personal,1961.45,0,0
+C03391,2026-11-30,Puebla,Microcredito,3237.98,45,3237.98
+C03392,2026-11-30,Aguascalientes,Microcredito,35874.43,0,0
+C03393,2026-11-30,Morelos,Microcredito,31029.09,105,31029.09
+C03394,2026-11-30,Baja California Sur,Consumo,3506.92,15,0
+C03395,2026-11-30,Yucatán,Personal,5584.77,0,0
+C03396,2026-11-30,Ciudad de México,Personal,330.8,105,330.8
+C03397,2026-11-30,Tabasco,Consumo,5536.77,0,0
+C03398,2026-11-30,Morelos,Microcredito,24124.75,0,0
+C03399,2026-11-30,Campeche,Microcredito,5079.54,0,0
+C03400,2026-11-30,Oaxaca,Consumo,14318.01,0,0
+C03401,2026-11-30,San Luis Potosí,Personal,4019.15,0,0
+C03402,2026-11-30,Hidalgo,Personal,20706.28,0,0
+C03403,2026-11-30,Zacatecas,Personal,6570.37,15,0
+C03404,2026-11-30,Quintana Roo,Personal,21321.37,0,0
+C03405,2026-11-30,Zacatecas,Microcredito,10716.4,15,0
+C03406,2026-11-30,Oaxaca,Personal,29903.68,0,0
+C03407,2026-11-30,San Luis Potosí,Microcredito,27984.67,0,0
+C03408,2026-11-30,Campeche,Microcredito,13024.82,15,0
+C03409,2026-11-30,Tamaulipas,Consumo,3599.62,0,0
+C03410,2026-11-30,Baja California Sur,Personal,5592.1,0,0
+C03411,2026-11-30,Michoacán,Consumo,11345.56,0,0
+C03412,2026-11-30,Sinaloa,Personal,19323.47,105,19323.47
+C03413,2026-11-30,Oaxaca,Microcredito,9293.22,0,0
+C03414,2026-11-30,Colima,Consumo,1575.87,15,0
+C03415,2026-11-30,Quintana Roo,Personal,4988.9,0,0
+C03416,2026-11-30,Tamaulipas,Personal,906.66,0,0
+C03417,2026-11-30,Coahuila,Consumo,28319.75,15,0
+C03418,2026-11-30,Veracruz,Microcredito,41901.08,45,41901.08
+C03419,2026-11-30,Baja California,Consumo,26164.43,0,0
+C03420,2026-11-30,Tabasco,Personal,24516.25,0,0
+C03421,2026-11-30,Querétaro,Microcredito,9689.35,15,0
+C03422,2026-11-30,Querétaro,Personal,4537.28,45,4537.28
+C03423,2026-11-30,Guanajuato,Microcredito,4390.13,0,0
+C03424,2026-11-30,Michoacán,Consumo,2241.4,0,0
+C03425,2026-11-30,Durango,Consumo,18909.18,0,0
+C03426,2026-11-30,Durango,Microcredito,39562.92,45,39562.92
+C03427,2026-11-30,Jalisco,Consumo,1126.21,15,0
+C03428,2026-11-30,Coahuila,Consumo,23748.27,75,23748.27
+C03429,2026-11-30,San Luis Potosí,Consumo,34607.31,0,0
+C03430,2026-11-30,Tamaulipas,Consumo,8664.3,15,0
+C03431,2026-11-30,Michoacán,Microcredito,39720.95,105,39720.95
+C03432,2026-11-30,Morelos,Microcredito,32899.81,0,0
+C03433,2026-11-30,Oaxaca,Consumo,10506.15,15,0
+C03434,2026-11-30,Estado de México,Microcredito,16064.05,0,0
+C03435,2026-11-30,Colima,Microcredito,9105.45,105,9105.45
+C03436,2026-11-30,Veracruz,Consumo,37171.81,45,37171.81
+C03437,2026-11-30,Tabasco,Personal,18818.32,15,0
+C03438,2026-11-30,Aguascalientes,Microcredito,36490.35,0,0
+C03439,2026-11-30,Oaxaca,Consumo,5763.52,0,0
+C03440,2026-11-30,Chihuahua,Consumo,46520.56,45,46520.56
+C03441,2026-11-30,Baja California Sur,Microcredito,12019.78,0,0
+C03442,2026-11-30,Ciudad de México,Consumo,44805.48,15,0
+C03443,2026-11-30,Colima,Consumo,8388.92,15,0
+C03444,2026-11-30,Coahuila,Personal,15184.86,0,0
+C03445,2026-11-30,Oaxaca,Microcredito,1440.7,15,0
+C03446,2026-11-30,Quintana Roo,Consumo,10000.74,15,0
+C03447,2026-11-30,Campeche,Personal,4275.73,0,0
+C03448,2026-11-30,Tlaxcala,Personal,2133.94,0,0
+C03449,2026-11-30,Sonora,Microcredito,7180.44,0,0
+C03450,2026-11-30,Tamaulipas,Microcredito,14399.67,0,0
+C03451,2026-11-30,San Luis Potosí,Microcredito,13481.73,0,0
+C03452,2026-11-30,Veracruz,Consumo,2769.85,0,0
+C03453,2026-11-30,Durango,Microcredito,9771.14,15,0
+C03454,2026-11-30,Querétaro,Consumo,9426.85,0,0
+C03455,2026-11-30,Coahuila,Personal,28279.19,105,28279.19
+C03456,2026-11-30,Yucatán,Consumo,33983.06,45,33983.06
+C03457,2026-11-30,Guanajuato,Consumo,5781.75,45,5781.75
+C03458,2026-11-30,Colima,Microcredito,13147.17,0,0
+C03459,2026-11-30,Durango,Consumo,5716.88,0,0
+C03460,2026-11-30,Michoacán,Microcredito,18141.95,45,18141.95
+C03461,2026-11-30,Jalisco,Microcredito,14945.66,0,0
+C03462,2026-11-30,Puebla,Consumo,41761.57,0,0
+C03463,2026-11-30,Nayarit,Consumo,52243.43,0,0
+C03464,2026-11-30,Hidalgo,Personal,3141.92,0,0
+C03465,2026-11-30,Guanajuato,Consumo,18180.76,0,0
+C03466,2026-11-30,Estado de México,Microcredito,13104.05,45,13104.05
+C03467,2026-11-30,Nayarit,Personal,27662.56,0,0
+C03468,2026-11-30,Durango,Consumo,17769.89,45,17769.89
+C03469,2026-11-30,Durango,Microcredito,1318.32,0,0
+C03470,2026-11-30,Jalisco,Microcredito,49459.36,0,0
+C03471,2026-11-30,Nuevo León,Microcredito,5485.18,0,0
+C03472,2026-11-30,Coahuila,Consumo,35892.52,0,0
+C03473,2026-11-30,Michoacán,Consumo,1886.75,45,1886.75
+C03474,2026-11-30,Oaxaca,Personal,45845.83,15,0
+C03475,2026-11-30,Yucatán,Microcredito,2409.93,0,0
+C03476,2026-11-30,San Luis Potosí,Consumo,3239.81,45,3239.81
+C03477,2026-11-30,Tamaulipas,Personal,12723.07,0,0
+C03478,2026-11-30,Michoacán,Personal,1552.71,75,1552.71
+C03479,2026-11-30,Michoacán,Microcredito,30705.71,0,0
+C03480,2026-11-30,Michoacán,Personal,17241.64,0,0
+C03481,2026-11-30,Chiapas,Microcredito,7776.17,45,7776.17
+C03482,2026-11-30,Veracruz,Microcredito,51668.68,15,0
+C03483,2026-11-30,Tamaulipas,Personal,30127.89,0,0
+C03484,2026-11-30,Tlaxcala,Microcredito,8753.55,75,8753.55
+C03485,2026-11-30,Estado de México,Personal,4267.14,0,0
+C03486,2026-11-30,Querétaro,Consumo,22141.81,0,0
+C03487,2026-11-30,Tabasco,Microcredito,42406.39,15,0
+C03488,2026-11-30,Quintana Roo,Personal,4143.13,0,0
+C03489,2026-11-30,Baja California Sur,Personal,5381.79,0,0
+C03490,2026-11-30,Veracruz,Microcredito,11937.82,105,11937.82
+C03491,2026-11-30,Chiapas,Personal,11066.35,0,0
+C03492,2026-11-30,Guerrero,Consumo,2777.86,0,0
+C03493,2026-11-30,Hidalgo,Personal,3181.97,0,0
+C03494,2026-11-30,Coahuila,Personal,18588.98,15,0
+C03495,2026-11-30,Estado de México,Personal,22345.09,0,0
+C03496,2026-11-30,Estado de México,Consumo,12687.09,0,0
+C03497,2026-11-30,San Luis Potosí,Microcredito,20494.14,0,0
+C03498,2026-11-30,San Luis Potosí,Personal,5363.34,0,0
+C03499,2026-11-30,Campeche,Microcredito,33614.76,0,0
+C03500,2026-11-30,Chihuahua,Consumo,6374.9,0,0

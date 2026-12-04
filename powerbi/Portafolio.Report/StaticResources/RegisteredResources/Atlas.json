@@ -1,0 +1,16 @@
+{
+  "name": "Atlas de datos",
+  "dataColors": [
+    "#186C6C",
+    "#BD5A45",
+    "#635D9D",
+    "#49815E",
+    "#9A5E24",
+    "#4D779D",
+    "#84718D",
+    "#4C7380"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#173B44",
+  "tableAccent": "#186C6C"
+}
